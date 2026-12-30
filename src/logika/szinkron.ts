@@ -38,7 +38,8 @@ export async function szinkronizal({ api, eszkoz, olvas, beolvaszt, aktiv }: Szi
     const sajat = fajlok.find((f) => f.path === sajatUt);
     const jelen = olvas();
     const fent = (sajat && kesz.get(sajat.sha)) ?? uresHaladas();
-    if (kanonikus(fent) === kanonikus(jelen)) return { feltoltve: jelen, hibasFajlok };
+    // Az első alkalommal üres haladást is feltöltünk: így derül ki, hogy a tokennek van-e írási joga.
+    if (sajat && kanonikus(fent) === kanonikus(jelen)) return { feltoltve: jelen, hibasFajlok };
     try {
       await api.ir(sajatUt, adatFajl(jelen), sajat?.sha, `haladás: ${eszkoz}`);
       return { feltoltve: jelen, hibasFajlok };

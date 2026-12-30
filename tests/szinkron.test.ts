@@ -95,9 +95,15 @@ describe('szinkron', () => {
     expect(gh.fajlok.get('progress/rossz-1.json')!.adat).toBe('{"hopp"');
     expect(gh.irasok).toEqual(['progress/a-1.json']);
   });
-  it('üres haladást nem tölt fel, és token törlése után nem ír', async () => {
+  it('első kapcsolódáskor üres haladást is feltölt, de csak egyszer', async () => {
     const gh = hamisGithub();
-    await eszkoz(gh, 'a-1').szinkron();
+    const a = eszkoz(gh, 'a-1');
+    await a.szinkron();
+    await a.szinkron();
+    expect(gh.irasok).toEqual(['progress/a-1.json']);
+  });
+  it('token törlése után nem ír', async () => {
+    const gh = hamisGithub();
     const b = eszkoz(gh, 'b-1', kerdesValasz(uresHaladas(), 'x', false, T0));
     b.aktiv = false;
     expect(await b.szinkron()).toBeNull();
