@@ -92,7 +92,7 @@ A három szakaszcím kötelező.
 
 ## Új tábla vagy téma
 
-- **Tábla:** a képet tedd a `public/tablak` mappába, az adatait a `content/tablak.json` fájlba. A forrás, a szerző és a licenc kitöltése kötelező.
+- **Tábla:** a képet tedd a `public/tablak` mappába, az adatait a `content/tablak.json` fájlba. A forrás, a szerző és a licenc kitöltése kötelező. Saját rajznál a `forras.url` értéke `null`; ami máshonnan származik, annál add meg a linket, és akkor a Források oldalon is megjelenik.
 - **Téma:** új elem a `content/temak.json` fájlban, majd új kérdésfájl és leckék ugyanazzal a `tema` azonosítóval.
 
 ## PDF

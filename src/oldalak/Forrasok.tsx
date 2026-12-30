@@ -24,9 +24,9 @@ export function Forrasok() {
       </section>
       <section className="kartya">
         <h2>Táblaképek szerzői és licencei</h2>
-        <p>A forgalmi helyzetek ábrái saját rajzok.</p>
+        <p>A forgalmi helyzetek és a lent fel nem sorolt táblák saját rajzok, a rendelet ábrái alapján. Szabadon felhasználhatók (CC0). A valódi tábláktól apró részletekben eltérhetnek.</p>
         <ul className="lista licencek">
-          {TABLAK.map((t) => (
+          {TABLAK.filter((t) => t.forras.url).map((t) => (
             <li key={t.id}>
               <img src={t.kep} alt="" loading="lazy" />
               <span>
