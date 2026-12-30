@@ -1,0 +1,5 @@
+[
+  { "id": "elsobbseg", "cim": "Elsőbbség", "leiras": "Jobbkéz-szabály, táblák, kanyarodás, villamos, gyalogosok" },
+  { "id": "sebesseg", "cim": "Sebesség", "leiras": "Sebességhatárok, táblák hatálya, követési távolság" },
+  { "id": "megallas", "cim": "Megállás és várakozás", "leiras": "Fogalmak, tilalmak, távolságok, járda, övezetek" }
+]

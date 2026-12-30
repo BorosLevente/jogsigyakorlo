@@ -1,0 +1,704 @@
+[
+  {
+    "id": "sebesseg-001",
+    "tema": "sebesseg",
+    "szoveg": "Mennyi a személygépkocsi megengedett legnagyobb sebessége lakott területen, ha tábla mást nem jelez?",
+    "valaszok": [
+      {
+        "szoveg": "50 km/óra",
+        "magyarazat": "Lakott területen ez az általános határ."
+      },
+      {
+        "szoveg": "60 km/óra",
+        "magyarazat": "Ennyivel csak akkor mehetsz, ha tábla engedi."
+      },
+      {
+        "szoveg": "40 km/óra",
+        "magyarazat": "Ez például a segédmotoros kerékpárra vonatkozik."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 26. § (1) a) ad)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-002",
+    "tema": "sebesseg",
+    "szoveg": "Mennyi a személygépkocsi megengedett legnagyobb sebessége lakott területen kívül, ha az út nem autópálya és nem autóút?",
+    "valaszok": [
+      {
+        "szoveg": "90 km/óra",
+        "magyarazat": "Az egyéb, lakott területen kívüli útra ez az általános határ."
+      },
+      {
+        "szoveg": "100 km/óra",
+        "magyarazat": "Ilyen általános határ személygépkocsira nincs."
+      },
+      {
+        "szoveg": "110 km/óra",
+        "magyarazat": "Ez az autóút határa."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 26. § (1) a) ac)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-003",
+    "tema": "sebesseg",
+    "szoveg": "Mennyivel haladhatsz legfeljebb személygépkocsival az ezzel a táblával jelölt úton?",
+    "kep": {
+      "tabla": "autout"
+    },
+    "valaszok": [
+      {
+        "szoveg": "110 km/óra",
+        "magyarazat": "A tábla autóutat jelez, ahol 110 km/óra a határ."
+      },
+      {
+        "szoveg": "130 km/óra",
+        "magyarazat": "Ez az autópálya határa."
+      },
+      {
+        "szoveg": "90 km/óra",
+        "magyarazat": "Ez az egyéb, lakott területen kívüli utakra vonatkozik."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 26. § (1) a) ab)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-004",
+    "tema": "sebesseg",
+    "szoveg": "Mennyivel haladhatsz legfeljebb személygépkocsival az ezzel a táblával jelölt úton?",
+    "kep": {
+      "tabla": "autopalya"
+    },
+    "valaszok": [
+      {
+        "szoveg": "130 km/óra",
+        "magyarazat": "A tábla autópályát jelez, ahol 130 km/óra a határ."
+      },
+      {
+        "szoveg": "110 km/óra",
+        "magyarazat": "Ez az autóút határa."
+      },
+      {
+        "szoveg": "Nincs felső határ.",
+        "magyarazat": "Magyarországon az autópályán is van általános sebességhatár."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 26. § (1) a) aa)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-005",
+    "tema": "sebesseg",
+    "szoveg": "Személygépkocsival pótkocsit vontatsz autópályán. Mennyi a megengedett legnagyobb sebességed?",
+    "valaszok": [
+      {
+        "szoveg": "80 km/óra",
+        "magyarazat": "A gépjárműből és pótkocsiból álló szerelvényre autópályán ez a határ."
+      },
+      {
+        "szoveg": "130 km/óra",
+        "magyarazat": "Ez csak pótkocsi nélkül érvényes."
+      },
+      {
+        "szoveg": "100 km/óra",
+        "magyarazat": "Ez a külön feltételeknek megfelelő autóbuszokra vonatkozik."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 26. § (1) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-006",
+    "tema": "sebesseg",
+    "szoveg": "Személygépkocsival pótkocsit vontatsz lakott területen kívül, egyéb úton. Mennyi a határ?",
+    "valaszok": [
+      {
+        "szoveg": "70 km/óra",
+        "magyarazat": "A járműszerelvényre ez az érték vonatkozik."
+      },
+      {
+        "szoveg": "90 km/óra",
+        "magyarazat": "Ez a pótkocsi nélküli személygépkocsi határa."
+      },
+      {
+        "szoveg": "80 km/óra",
+        "magyarazat": "Ez a szerelvény autópályás határa."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 26. § (1) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-007",
+    "tema": "sebesseg",
+    "szoveg": "Hólánc van a gépkocsin. Mennyivel haladhatsz legfeljebb?",
+    "valaszok": [
+      {
+        "szoveg": "50 km/óra",
+        "magyarazat": "A hólánccal felszerelt gépjárműre ez a határ vonatkozik."
+      },
+      {
+        "szoveg": "70 km/óra",
+        "magyarazat": "Ennél alacsonyabb a határ."
+      },
+      {
+        "szoveg": "Hólánccal is az út általános határa érvényes.",
+        "magyarazat": "A hóláncra külön, alacsonyabb határ van."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 26. § (1) d/1.",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-008",
+    "tema": "sebesseg",
+    "szoveg": "Személygépkocsival elromlott járművet vontatsz lakott területen kívül. Mennyi a megengedett legnagyobb sebesség?",
+    "valaszok": [
+      {
+        "szoveg": "40 km/óra",
+        "magyarazat": "Az elromlott járművet vontató gépjárműre mindenhol ez a határ."
+      },
+      {
+        "szoveg": "70 km/óra",
+        "magyarazat": "Ez a pótkocsis szerelvényre vonatkozik, nem az elromlott jármű vontatására."
+      },
+      {
+        "szoveg": "30 km/óra",
+        "magyarazat": "A rendelet ennél nagyobb sebességet enged."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 26. § (1) d); 57. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-009",
+    "tema": "sebesseg",
+    "szoveg": "Mennyivel haladhatsz legfeljebb a táblával jelölt területen?",
+    "kep": {
+      "tabla": "lako-piheno"
+    },
+    "valaszok": [
+      {
+        "szoveg": "20 km/óra",
+        "magyarazat": "A lakó-pihenő övezetben ez a határ."
+      },
+      {
+        "szoveg": "30 km/óra",
+        "magyarazat": "Ez sok korlátozott sebességű övezet értéke, de itt alacsonyabb a határ."
+      },
+      {
+        "szoveg": "10 km/óra",
+        "magyarazat": "Ez a gyalogos övezetben közlekedő, jogosult járművekre vonatkozik."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 39/A. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-010",
+    "tema": "sebesseg",
+    "szoveg": "Elhaladtál e tábla mellett. Feloldó és kiegészítő tábla nincs. Meddig érvényes a korlátozás?",
+    "kep": {
+      "tabla": "sebessegkorlatozas"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A következő útkereszteződés kezdetéig.",
+        "magyarazat": "A tábla hatálya a táblánál kezdődik, és a következő útkereszteződés kezdetéig tart."
+      },
+      {
+        "szoveg": "A lakott terület végéig.",
+        "magyarazat": "Ez csak akkor igaz, ha a táblát a lakott terület kezdetét jelző táblával együtt helyezték ki."
+      },
+      {
+        "szoveg": "Pontosan 500 méterig.",
+        "magyarazat": "Ilyen általános távolság nincs."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 14. § (6)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-011",
+    "tema": "sebesseg",
+    "szoveg": "Ezzel a táblával jelölt övezetben haladsz, és áthaladtál egy kereszteződésen. Mi igaz?",
+    "kep": {
+      "tabla": "ovezet-30"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A korlátozás továbbra is érvényes.",
+        "magyarazat": "Az övezeti tábla az övezet végét jelző tábláig hatályos."
+      },
+      {
+        "szoveg": "A kereszteződés feloldotta a korlátozást.",
+        "magyarazat": "Ez a sima sebességkorlátozó táblára igaz, az övezetire nem."
+      },
+      {
+        "szoveg": "A korlátozás csak akkor érvényes, ha a kereszteződés után megismételték a táblát.",
+        "magyarazat": "Az övezeti táblát nem kell megismételni."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 14. § (1) z/1.",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-012",
+    "tema": "sebesseg",
+    "szoveg": "A „Sebességkorlátozás” táblát a „Lakott terület kezdete” táblával együtt helyezték ki. Meddig érvényes?",
+    "valaszok": [
+      {
+        "szoveg": "A teljes lakott területen.",
+        "magyarazat": "Együttes kihelyezésnél a korlátozás hatálya a teljes lakott területre kiterjed."
+      },
+      {
+        "szoveg": "A következő kereszteződésig.",
+        "magyarazat": "Ez az önállóan kihelyezett táblára érvényes."
+      },
+      {
+        "szoveg": "Az első feloldó tábláig vagy 1 kilométerig.",
+        "magyarazat": "Ilyen távolsági szabály nincs."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 14. § (8)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-013",
+    "tema": "sebesseg",
+    "szoveg": "Lakott területen 70 km/órás „Sebességkorlátozás” tábla áll. Pótkocsit vontatsz személygépkocsival. Mennyivel mehetsz legfeljebb?",
+    "valaszok": [
+      {
+        "szoveg": "50 km/óra",
+        "magyarazat": "A felemelt határ személygépkocsira, motorkerékpárra és legfeljebb 3500 kg-os gépkocsira szól, a járműszerelvényre nem."
+      },
+      {
+        "szoveg": "70 km/óra",
+        "magyarazat": "Ezt pótkocsi nélkül teheted meg."
+      },
+      {
+        "szoveg": "60 km/óra",
+        "magyarazat": "Ilyen köztes érték nincs a rendeletben."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 26. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "sebesseg-014",
+    "tema": "sebesseg",
+    "szoveg": "Lakott területen 70 km/órás „Sebességkorlátozás” tábla áll. Személygépkocsival, pótkocsi nélkül haladsz. Mennyi a határ?",
+    "valaszok": [
+      {
+        "szoveg": "70 km/óra",
+        "magyarazat": "Ha a tábla 50 km/óránál nagyobb sebességet jelez, személygépkocsival legfeljebb azzal haladhatsz."
+      },
+      {
+        "szoveg": "50 km/óra",
+        "magyarazat": "A tábla itt megemeli az általános határt."
+      },
+      {
+        "szoveg": "Legalább 70 km/óra",
+        "magyarazat": "A tábla felső határt jelez, nem kötelező legkisebb sebességet."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 26. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-015",
+    "tema": "sebesseg",
+    "szoveg": "A tábla alatt két nyíl között 300 méteres távolság szerepel, más jelzés nincs. Mennyivel haladhatsz a megjelölt szakaszon?",
+    "kep": {
+      "tabla": "gyermekek"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Legfeljebb 30 km/órával.",
+        "magyarazat": "Ha a „Gyermekek” tábla alatt a szakasz hosszát is jelölik, ott legfeljebb 30 km/óra a megengedett."
+      },
+      {
+        "szoveg": "Legfeljebb 50 km/órával, fokozott figyelemmel.",
+        "magyarazat": "A távolságjelzés miatt a határ ennél alacsonyabb."
+      },
+      {
+        "szoveg": "Legfeljebb 20 km/órával.",
+        "magyarazat": "Ez a lakó-pihenő övezet határa."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 26. § (6)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-016",
+    "tema": "sebesseg",
+    "szoveg": "Mit jelent ez a tábla?",
+    "kep": {
+      "tabla": "legkisebb-sebesseg"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Legalább a jelzett sebességgel kell haladni, ha ez nem veszélyes.",
+        "magyarazat": "A kék, kör alakú tábla a kötelező legkisebb sebességet jelzi."
+      },
+      {
+        "szoveg": "Legfeljebb a jelzett sebességgel szabad haladni.",
+        "magyarazat": "A felső határt piros szegélyű tábla jelzi."
+      },
+      {
+        "szoveg": "A jelzett sebesség csak ajánlott.",
+        "magyarazat": "A tábla utasítást ad, nem ajánlást."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 13. § (1) d)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-017",
+    "tema": "sebesseg",
+    "szoveg": "Melyik korlátozást oldja fel ez a tábla?",
+    "kep": {
+      "tabla": "sebessegkorlatozas-vege"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A „Sebességkorlátozás” táblával jelzettet.",
+        "magyarazat": "A „Sebességkorlátozás vége” tábla a sebességkorlátozó tábla hatályát szünteti meg."
+      },
+      {
+        "szoveg": "Az előzési tilalmat is.",
+        "magyarazat": "Azt az „Előzési tilalom vége” vagy a „Mozgó járművekre vonatkozó tilalmak vége” tábla oldja fel."
+      },
+      {
+        "szoveg": "Az út általános sebességhatárát.",
+        "magyarazat": "Az általános határok a tábla után is érvényesek."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 14. § (7)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-018",
+    "tema": "sebesseg",
+    "szoveg": "Lakott területen kívül, egyéb úton 60-as korlátozás után ez a tábla következik. Mennyivel mehetsz tovább személygépkocsival?",
+    "kep": {
+      "tabla": "tilalmak-vege"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Legfeljebb 90 km/órával.",
+        "magyarazat": "A tábla feloldja a korlátozást, utána az általános határ érvényes."
+      },
+      {
+        "szoveg": "Továbbra is 60 km/órával.",
+        "magyarazat": "A tábla a sebességkorlátozó tábla hatályát is feloldja."
+      },
+      {
+        "szoveg": "Korlátlan sebességgel.",
+        "magyarazat": "Az általános sebességhatár mindig megmarad."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 14. § (7)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-019",
+    "tema": "sebesseg",
+    "szoveg": "Mi a sebesség megválasztásának alapszabálya?",
+    "valaszok": [
+      {
+        "szoveg": "Meg tudj állni a belátott távolságon belül és minden várható akadály előtt.",
+        "magyarazat": "Ezt a sebességhatárokon belül is mindig teljesíteni kell."
+      },
+      {
+        "szoveg": "Mindig a megengedett legnagyobb sebességgel haladj, hogy ne akadályozd a forgalmat.",
+        "magyarazat": "A határ a legnagyobb megengedett sebesség, nem kötelező tempó."
+      },
+      {
+        "szoveg": "Mindig az előtted haladó sebességéhez igazodj.",
+        "magyarazat": "Az ő sebessége lehet túl nagy a te körülményeidhez."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 26. § (4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-020",
+    "tema": "sebesseg",
+    "szoveg": "Jó időben, üres, belátható úton 40 km/órával haladsz ott, ahol 90 a határ, és feltorlódnak mögötted. Szabályos ez?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, ha indokolatlanul lassú tempóddal akadályozod a forgalmat.",
+        "magyarazat": "A rendelet tiltja az indokolatlanul lassú, a forgalmat akadályozó haladást."
+      },
+      {
+        "szoveg": "Igen, lassan haladni mindig szabad.",
+        "magyarazat": "A lassú haladás is lehet szabálytalan, ha indokolatlan és akadályoz másokat."
+      },
+      {
+        "szoveg": "Igen, ha bekapcsolod a vészvillogót.",
+        "magyarazat": "A vészvillogó nem teszi szabályossá az indokolatlan akadályozást."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 26. § (5)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-021",
+    "tema": "sebesseg",
+    "szoveg": "Mekkora követési távolságot kell tartanod személygépkocsival?",
+    "valaszok": [
+      {
+        "szoveg": "Akkorát, hogy az előtted haladó hirtelen fékezésekor is meg tudj állni mögötte.",
+        "magyarazat": "A rendelet ezt a követelményt írja elő, nem egy állandó méterszámot."
+      },
+      {
+        "szoveg": "Mindig pontosan 20 métert.",
+        "magyarazat": "Ilyen állandó érték nincs, a szükséges távolság a sebességtől és a körülményektől függ."
+      },
+      {
+        "szoveg": "Akkorát, hogy más autó ne férjen közétek.",
+        "magyarazat": "Ez veszélyesen kis távolságot jelenthet."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 27. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-022",
+    "tema": "sebesseg",
+    "szoveg": "8 méter hosszú járműszerelvénnyel haladsz lakott területen kívül, forgalmi irányonként egy sávos úton. Előzni szabad, de te nem készülsz rá. Az előtted haladó egy teherautó. Mekkora távolságot tartasz?",
+    "valaszok": [
+      {
+        "szoveg": "Akkorát, hogy egy előző személygépkocsi biztonságosan besorolhasson közétek.",
+        "magyarazat": "7 méternél hosszabb szerelvénynél ez lakott területen kívül külön követelmény."
+      },
+      {
+        "szoveg": "Elég a biztonságos megálláshoz szükséges távolság.",
+        "magyarazat": "Ez az alapszabály, de a 7 méternél hosszabb szerelvényre további előírás vonatkozik."
+      },
+      {
+        "szoveg": "Legfeljebb 10 métert, hogy ne nyúljon meg a sor.",
+        "magyarazat": "Ilyen felső korlát nincs, és ez a távolság kevés."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 27. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-023",
+    "tema": "sebesseg",
+    "szoveg": "Mikor szabad hirtelen fékezéssel lassítanod?",
+    "valaszok": [
+      {
+        "szoveg": "Ha személy- vagy vagyonbiztonság megóvása miatt szükséges.",
+        "magyarazat": "Más okból a hirtelen fékezés tilos."
+      },
+      {
+        "szoveg": "Ha figyelmeztetni akarod a túl közel követő autóst.",
+        "magyarazat": "Ez veszélyes és tilos."
+      },
+      {
+        "szoveg": "Bármikor, ha előtte a tükörbe néztél.",
+        "magyarazat": "A tükörbe nézés nem teszi megengedetté az indokolatlan hirtelen fékezést."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 27. § (3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-024",
+    "tema": "sebesseg",
+    "szoveg": "Olyan kereszteződéshez közeledsz, ahol elsőbbséget kell adnod. Milyen sebességgel közelíted meg?",
+    "valaszok": [
+      {
+        "szoveg": "Olyannal, hogy meg tudd adni az elsőbbséget, és ne téveszd meg a többieket.",
+        "magyarazat": "A rendelet mindkét követelményt kimondja."
+      },
+      {
+        "szoveg": "A megengedett legnagyobbal, majd a kereszteződés előtt erősen fékezel.",
+        "magyarazat": "Ez megtévesztheti az elsőbbségre jogosultat."
+      },
+      {
+        "szoveg": "Kötelezően 30 km/órával.",
+        "magyarazat": "Ilyen általános érték nincs."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 28. § (3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-025",
+    "tema": "sebesseg",
+    "szoveg": "Kijelölt gyalogosátkelőhelyhez közeledsz. Mit ír elő a rendelet?",
+    "valaszok": [
+      {
+        "szoveg": "Fokozott óvatosságot és olyan sebességet, hogy szükség esetén meg tudj állni előtte.",
+        "magyarazat": "A sebességet előre, a gyalogos lelépése előtt kell így megválasztani."
+      },
+      {
+        "szoveg": "Csak akkor kell lassítani, ha már gyalogos van az úttesten.",
+        "magyarazat": "A megállásra a megközelítéskor is készen kell állni."
+      },
+      {
+        "szoveg": "Minden zebra előtt meg kell állni.",
+        "magyarazat": "Megállni csak szükség esetén kell."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 43. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-026",
+    "tema": "sebesseg",
+    "szoveg": "A sebességkorlátozó tábla alatt esőzésre utaló kiegészítő tábla van. Mikor érvényes a korlátozás?",
+    "valaszok": [
+      {
+        "szoveg": "Esőben vagy nedves útburkolatnál.",
+        "magyarazat": "A nedves útburkolat akkor is számít, ha az eső már elállt."
+      },
+      {
+        "szoveg": "Csak amíg ténylegesen esik.",
+        "magyarazat": "Nedves útburkolat esetén is érvényes."
+      },
+      {
+        "szoveg": "Mindig, az eső csak indokolja a táblát.",
+        "magyarazat": "A kiegészítő tábla a megjelölt körülményekre szűkíti a korlátozást."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 14. § (1) d)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-027",
+    "tema": "sebesseg",
+    "szoveg": "Gyalogos övezetben laksz, és a kiegészítő tábla szerinti időszakon kívül behajthatsz. Mennyivel haladhatsz legfeljebb?",
+    "kep": {
+      "tabla": "gyalogos-ovezet"
+    },
+    "valaszok": [
+      {
+        "szoveg": "10 km/óra",
+        "magyarazat": "Az ott lakók járművei a gyalogosok veszélyeztetése nélkül legfeljebb ennyivel közlekedhetnek."
+      },
+      {
+        "szoveg": "20 km/óra",
+        "magyarazat": "Ez a lakó-pihenő övezet határa."
+      },
+      {
+        "szoveg": "30 km/óra",
+        "magyarazat": "Ez itt túl nagy sebesség."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 13. § (1) g/1.",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "sebesseg-028",
+    "tema": "sebesseg",
+    "szoveg": "Legalább milyen átlagsebességgel kell folyamatosan áthaladnod a vasúti átjárón?",
+    "valaszok": [
+      {
+        "szoveg": "5 km/óra",
+        "magyarazat": "Az átjárón megállás nélkül, legalább 5 km/óra átlagsebességgel kell áthaladni."
+      },
+      {
+        "szoveg": "15 km/óra",
+        "magyarazat": "A rendelet ennél kisebb értéket ír elő."
+      },
+      {
+        "szoveg": "Nincs ilyen előírás.",
+        "magyarazat": "Van: a folyamatos áthaladáshoz legkisebb átlagsebesség is tartozik."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 39. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  }
+]

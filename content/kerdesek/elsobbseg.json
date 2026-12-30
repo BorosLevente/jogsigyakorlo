@@ -1,0 +1,752 @@
+[
+  {
+    "id": "elsobbseg-001",
+    "tema": "elsobbseg",
+    "szoveg": "Ki haladhat át elsőként a kereszteződésen?",
+    "kep": {
+      "helyzet": "egyenrangu-jobbrol"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Az A autó.",
+        "magyarazat": "Tábla nélküli kereszteződésben a jobbról érkező járműnek van elsőbbsége, és az A autó tőled jobbra van."
+      },
+      {
+        "szoveg": "Te.",
+        "magyarazat": "Neked az A autó jobbról érkezik, ezért te adsz elsőbbséget."
+      },
+      {
+        "szoveg": "Aki előbb ér a kereszteződéshez.",
+        "magyarazat": "A rendelet az érkezés irányát veszi alapul, nem az érkezés idejét."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 28. § (1) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-002",
+    "tema": "elsobbseg",
+    "szoveg": "Milyen sorrendben haladtok át a kereszteződésen?",
+    "kep": {
+      "helyzet": "egyenrangu-harom"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A, Te, B.",
+        "magyarazat": "Az A autónak jobbról nem érkezik senki, te az A autót engeded el, a B autónak pedig te vagy jobbról."
+      },
+      {
+        "szoveg": "Te, A, B.",
+        "magyarazat": "Az A autó neked jobbról érkezik, ezért előtted halad át."
+      },
+      {
+        "szoveg": "B, Te, A.",
+        "magyarazat": "A B autónak te jobbról érkezel, így ő enged el téged."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 28. § (1) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-003",
+    "tema": "elsobbseg",
+    "szoveg": "Kinek van elsőbbsége ebben a T elágazásban?",
+    "kep": {
+      "helyzet": "t-elagazas"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Neked, mert az A autónak te jobbról érkezel.",
+        "magyarazat": "Tábla nélkül a T elágazásban is a jobbkéz-szabály dönt."
+      },
+      {
+        "szoveg": "Az A autónak, mert egyenesen halad.",
+        "magyarazat": "Az egyenes haladás itt önmagában nem ad elsőbbséget a jobbról érkezővel szemben."
+      },
+      {
+        "szoveg": "Az A autónak, mert te kanyarodsz.",
+        "magyarazat": "A kanyarodás miatt a szemből vagy azonos irányból érkezőknek adsz elsőbbséget, az A autó viszont keresztező irányból jön."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 28. § (1) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-004",
+    "tema": "elsobbseg",
+    "szoveg": "Balra kanyarodsz. Mi a helyes sorrend?",
+    "kep": {
+      "helyzet": "balra-szembol"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Az A autó halad át először, utána kanyarodsz te.",
+        "magyarazat": "Balra kanyarodva elsőbbséget adsz a szemből érkező, egyenesen haladó járműnek."
+      },
+      {
+        "szoveg": "Te kanyarodsz először, az A autó megvár.",
+        "magyarazat": "A balra kanyarodó ad elsőbbséget, nem a szemből egyenesen haladó."
+      },
+      {
+        "szoveg": "Bármelyikőtök indulhat, mert egyenrangú utak találkoznak.",
+        "magyarazat": "Az egyenrangú kereszteződésben is érvényes a balra kanyarodó elsőbbségadási kötelezettsége."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 31. § (5) c) ca)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-005",
+    "tema": "elsobbseg",
+    "szoveg": "Mindketten a jobb oldali utcába kanyarodtok. Kinek van elsőbbsége?",
+    "kep": {
+      "helyzet": "jobbra-szembol-balra"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Neked, mert te jobbra kanyarodsz, az A autó pedig balra.",
+        "magyarazat": "A balra kanyarodó a szemből érkező, jobbra kanyarodó járműnek is elsőbbséget ad."
+      },
+      {
+        "szoveg": "Az A autónak, mert ő nagyobb ívben kanyarodik.",
+        "magyarazat": "A kanyarodás íve nem ad elsőbbséget."
+      },
+      {
+        "szoveg": "Az A autónak, mert neked jobbra kell tartanod.",
+        "magyarazat": "A jobbra tartás nem jelent elsőbbségadási kötelezettséget."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 31. § (5) c) ca)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-006",
+    "tema": "elsobbseg",
+    "szoveg": "Mi a teendőd ebben a helyzetben?",
+    "kep": {
+      "helyzet": "stop-balrol"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A megállás helyén teljesen megállsz, és elengeded az A autót.",
+        "magyarazat": "A STOP tábla megállást és elsőbbségadást is előír a keresztező úton érkezőnek."
+      },
+      {
+        "szoveg": "Lassítasz, és ha jobbról nem jön senki, megállás nélkül kanyarodsz.",
+        "magyarazat": "A táblánál mindig meg kell állni, és a balról érkezőnek is elsőbbséget kell adni."
+      },
+      {
+        "szoveg": "Megállsz, majd az A autó előtt indulsz, mert ő balról jön.",
+        "magyarazat": "A tábla miatt az érkezési irány nem számít: a keresztező úton érkezőnek elsőbbsége van."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 12. § (1) b); 28. § (2) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-007",
+    "tema": "elsobbseg",
+    "szoveg": "Ki haladhat át elsőként a kereszteződésen?",
+    "kep": {
+      "helyzet": "villamos-balrol"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A villamos.",
+        "magyarazat": "Tábla nélküli kereszteződésben a balról érkező villamosnak is elsőbbséget kell adni."
+      },
+      {
+        "szoveg": "Te, mert a villamos balról érkezik.",
+        "magyarazat": "A balról érkező járművek közül a villamos kivétel: neki elsőbbsége van."
+      },
+      {
+        "szoveg": "Te, mert a villamosnak meg kell állnia a kereszteződés előtt.",
+        "magyarazat": "A villamosra nincs ilyen általános megállási kötelezettség."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 28. § (1) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-008",
+    "tema": "elsobbseg",
+    "szoveg": "Ki haladhat át elsőként a kereszteződésen?",
+    "kep": {
+      "helyzet": "villamos-tablaval"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Te, mert a villamos előtt „Elsőbbségadás kötelező” tábla van.",
+        "magyarazat": "A tábla a villamosra is vonatkozik, így neki kell elsőbbséget adnia a keresztező úton érkezőnek."
+      },
+      {
+        "szoveg": "A villamos, mert mindig elsőbbsége van.",
+        "magyarazat": "A villamosnak nincs minden helyzetben elsőbbsége, a táblát neki is be kell tartania."
+      },
+      {
+        "szoveg": "A villamos, mert balról érkezik.",
+        "magyarazat": "Ez csak akkor számítana, ha tábla nem szabályozná az elsőbbséget."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 28. § (2) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-009",
+    "tema": "elsobbseg",
+    "szoveg": "A mentő kék fénnyel és szirénával közeledik. Mi a teendőd?",
+    "kep": {
+      "helyzet": "mento-balrol"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Elsőbbséget adsz neki, bár te haladsz a főútvonalon.",
+        "magyarazat": "A két megkülönböztető jelzést együtt használó gépjárműnek minden helyzetben elsőbbsége van."
+      },
+      {
+        "szoveg": "Áthaladsz, mert a mentő előtt elsőbbségadást előíró tábla van.",
+        "magyarazat": "A megkülönböztető fény- és hangjelzés együtt erősebb a tábláknál."
+      },
+      {
+        "szoveg": "Csak akkor engeded el, ha jobbról érkezik.",
+        "magyarazat": "Az érkezés iránya nem számít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 28. § (2) a); 42. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-010",
+    "tema": "elsobbseg",
+    "szoveg": "Kinek van elsőbbsége?",
+    "kep": {
+      "helyzet": "foldut-jobbrol"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Neked, mert az A autó földútról érkezik.",
+        "magyarazat": "A földútról érkező elsőbbséget ad a szilárd burkolatú úton érkezőnek."
+      },
+      {
+        "szoveg": "Az A autónak, mert jobbról érkezik.",
+        "magyarazat": "A jobbkéz-szabálynál erősebb, hogy ő földútról jön."
+      },
+      {
+        "szoveg": "Az A autónak, mert kanyarodik.",
+        "magyarazat": "A kanyarodás nem ad elsőbbséget."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 28. § (2) c)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-011",
+    "tema": "elsobbseg",
+    "szoveg": "Jobbra kanyarodsz, zebra nincs. A gyalogos át akar menni azon az úttesten, amelyre bekanyarodsz. Mi a szabály?",
+    "kep": {
+      "helyzet": "gyalogos-kanyar"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Elsőbbséget adsz a gyalogosnak.",
+        "magyarazat": "Bekanyarodáskor kijelölt átkelőhely nélkül is elsőbbsége van annak, aki azon az úttesten halad át."
+      },
+      {
+        "szoveg": "A gyalogos vár, mert nincs zebra.",
+        "magyarazat": "Kanyarodó járművel szemben a gyalogosnak zebra nélkül is elsőbbsége van."
+      },
+      {
+        "szoveg": "A gyalogos vár, mert te jobbra kanyarodsz.",
+        "magyarazat": "A szabály a jobbra és a balra kanyarodó járműre is vonatkozik."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 31. § (5) a); 43. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-012",
+    "tema": "elsobbseg",
+    "szoveg": "Kinek kell elsőbbséget adnia ebben a helyzetben?",
+    "kep": {
+      "helyzet": "kerekparos-jobbrol"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Neked a kerékpárosnak.",
+        "magyarazat": "A kerékpár is jármű, ezért jobbról érkezve elsőbbsége van."
+      },
+      {
+        "szoveg": "A kerékpárosnak neked, mert te gépjárművel haladsz.",
+        "magyarazat": "A jármű fajtája itt nem számít, csak az érkezési irány."
+      },
+      {
+        "szoveg": "A kerékpárosnak neked, mert kerékpárúton kellene mennie.",
+        "magyarazat": "A helyzetben nincs kerékpárút, és az elsőbbséget a jobbkéz-szabály dönti el."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 28. § (1) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-013",
+    "tema": "elsobbseg",
+    "szoveg": "Mit jelent ez a tábla?",
+    "kep": {
+      "tabla": "elsobbsegadas"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A keresztező úton érkező járműnek elsőbbséget kell adni.",
+        "magyarazat": "A tábla a keresztező vagy betorkolló úton érkezőkkel szemben ír elő elsőbbségadást."
+      },
+      {
+        "szoveg": "Mindig meg kell állni a tábla előtt.",
+        "magyarazat": "A megállás a STOP táblánál kötelező. Itt csak akkor kell megállni, ha az elsőbbségadás megkívánja."
+      },
+      {
+        "szoveg": "A következő kereszteződésben neked van elsőbbséged.",
+        "magyarazat": "Épp fordítva: neked kell elsőbbséget adnod."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 12. § (1) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-014",
+    "tema": "elsobbseg",
+    "szoveg": "Ezen a táblával jelölt úton haladsz. A keresztező úton „Elsőbbségadás kötelező” tábla áll. Mit jelent ez az elsőbbségre nézve?",
+    "kep": {
+      "tabla": "foutvonal"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A keresztező úton érkezők elsőbbséget adnak neked.",
+        "magyarazat": "A táblájuk miatt nekik kell elsőbbséget adniuk a keresztező úton érkezőnek."
+      },
+      {
+        "szoveg": "A jobbról érkezőknek elsőbbséget kell adnod.",
+        "magyarazat": "A jobbkéz-szabály itt nem érvényes, mert tábla szabályozza az elsőbbséget."
+      },
+      {
+        "szoveg": "Csak lakott területen kívül van elsőbbséged.",
+        "magyarazat": "A tábla lakott területen belül is ugyanazt jelenti."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 11. § (1) e); 28. § (2) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-015",
+    "tema": "elsobbseg",
+    "szoveg": "Mit kell tenned útszűkületben ennél a táblánál?",
+    "kep": {
+      "tabla": "szembejovo-elsobbsege"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Elsőbbséget adsz a szembejövő járműnek.",
+        "magyarazat": "A tábla a szembejövő forgalom elsőbbségét jelzi."
+      },
+      {
+        "szoveg": "Áthaladsz, mert elsőbbséged van.",
+        "magyarazat": "Azt a másik, négyszögletes kék tábla jelzi."
+      },
+      {
+        "szoveg": "Megfordulsz, mert szemből egyirányú a forgalom.",
+        "magyarazat": "A tábla nem behajtási tilalmat, hanem elsőbbséget jelez."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 12. § (1) c)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-016",
+    "tema": "elsobbseg",
+    "szoveg": "Mit jelent ez a tábla?",
+    "kep": {
+      "tabla": "elsobbseg-szembejovovel"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Az útszűkületben elsőbbséged van a szembejövő járművel szemben.",
+        "magyarazat": "A kék tábla neked ad elsőbbséget a szembejövővel szemben."
+      },
+      {
+        "szoveg": "Az útszűkületben a szembejövőnek van elsőbbsége.",
+        "magyarazat": "Azt a piros szegélyű, kör alakú tábla jelzi."
+      },
+      {
+        "szoveg": "Kétirányú forgalmú út kezdődik.",
+        "magyarazat": "A szembejövő forgalomra háromszög alakú veszélyt jelző tábla figyelmeztet."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 12. § (1) d)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-017",
+    "tema": "elsobbseg",
+    "szoveg": "Mire számítasz ennél a táblánál?",
+    "kep": {
+      "tabla": "egyenrangu"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Olyan kereszteződésre, ahol a jobbról érkezőnek van elsőbbsége.",
+        "magyarazat": "A tábla egyenrangú utak kereszteződését jelzi."
+      },
+      {
+        "szoveg": "Olyan kereszteződésre, ahol neked van elsőbbséged.",
+        "magyarazat": "Azt az alárendelt úttal való kereszteződést jelző tábla mutatja."
+      },
+      {
+        "szoveg": "Arra, hogy vasúti átjáró következik.",
+        "magyarazat": "A vasúti átjárót más táblák jelzik."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) t)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-018",
+    "tema": "elsobbseg",
+    "szoveg": "Mit jelez ez a tábla?",
+    "kep": {
+      "tabla": "alarendelt-ut"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Olyan kereszteződést, ahol neked van elsőbbséged a keresztező úton érkezővel szemben.",
+        "magyarazat": "A vastag vonal a te utadat, a vékony az alárendelt utat jelképezi."
+      },
+      {
+        "szoveg": "Olyan kereszteződést, ahol a jobbkéz-szabály érvényes.",
+        "magyarazat": "Azt az egyenrangú utak kereszteződését jelző tábla mutatja."
+      },
+      {
+        "szoveg": "Azt, hogy a következő kereszteződésben csak egyenesen haladhatsz.",
+        "magyarazat": "A kötelező haladási irányt kék, kör alakú tábla írja elő."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) u)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-019",
+    "tema": "elsobbseg",
+    "szoveg": "A lámpa működik és irányítja a forgalmat, mellette „Elsőbbségadás kötelező” tábla van. Mi az irányadó?",
+    "valaszok": [
+      {
+        "szoveg": "A lámpa jelzése.",
+        "magyarazat": "Ha fényjelző készülék irányítja a forgalmat, az elsőbbséget szabályozó táblák nem irányadók."
+      },
+      {
+        "szoveg": "A tábla jelzése.",
+        "magyarazat": "A tábla csak akkor számít, ha a lámpa nem irányítja a forgalmat."
+      },
+      {
+        "szoveg": "Mindkettő: zöldnél is a tábla szerint kell elsőbbséget adni.",
+        "magyarazat": "A lámpa irányítása mellett a tábla nem irányadó."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 9. § (9)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-020",
+    "tema": "elsobbseg",
+    "szoveg": "A rendőr a kereszteződésben szabad utat jelez neked, a lámpa viszont piros. Mit teszel?",
+    "valaszok": [
+      {
+        "szoveg": "A rendőr jelzését követed.",
+        "magyarazat": "A többi jelzés és szabály csak annyiban irányadó, amennyiben nem ellentétes a rendőr jelzésével."
+      },
+      {
+        "szoveg": "Megvárod a zöldet.",
+        "magyarazat": "A rendőr jelzése erősebb a lámpánál."
+      },
+      {
+        "szoveg": "Megállsz, mert ellentétes jelzéseknél a tiltó érvényes.",
+        "magyarazat": "Nincs ilyen szabály: a rendőr jelzése dönt."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 6. § (3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-021",
+    "tema": "elsobbseg",
+    "szoveg": "Körforgalomban haladsz, és villamos keresztezi a körforgalmat. Kinek van elsőbbsége?",
+    "valaszok": [
+      {
+        "szoveg": "A villamosnak.",
+        "magyarazat": "Körforgalomban haladva a körforgalmat keresztező villamosnak elsőbbséget kell adni."
+      },
+      {
+        "szoveg": "Neked, mert a körforgalomban haladsz.",
+        "magyarazat": "A keresztező villamossal szemben ez nem ad elsőbbséget."
+      },
+      {
+        "szoveg": "Annak, aki jobbról érkezik.",
+        "magyarazat": "A villamosnak itt az érkezési iránytól függetlenül elsőbbsége van."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 28. § (2) d)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-022",
+    "tema": "elsobbseg",
+    "szoveg": "Sávot váltasz. Kinek kell elsőbbséget adnod?",
+    "valaszok": [
+      {
+        "szoveg": "Az azonos irányban haladó, irányt nem változtató járműveknek.",
+        "magyarazat": "Aki irányt változtat, elsőbbséget ad az irányt nem változtatónak."
+      },
+      {
+        "szoveg": "Senkinek, ha időben indexelsz.",
+        "magyarazat": "Az irányjelzés csak a szándékodat mutatja, elsőbbséget nem ad."
+      },
+      {
+        "szoveg": "Csak a jobb oldali sávban haladóknak.",
+        "magyarazat": "A szabály minden irányt nem változtató járműre vonatkozik."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 29. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-023",
+    "tema": "elsobbseg",
+    "szoveg": "A járda mellől, az úttest széléről indulsz el. Mi a szabály?",
+    "valaszok": [
+      {
+        "szoveg": "Elsőbbséget adsz az úttesten haladó járműveknek és gyalogosoknak.",
+        "magyarazat": "Az elinduló jármű vezetője ad elsőbbséget az úttesten haladóknak."
+      },
+      {
+        "szoveg": "Az úttesten haladóknak be kell engedniük, ha indexelsz.",
+        "magyarazat": "Az index nem ad elsőbbséget személygépkocsinak."
+      },
+      {
+        "szoveg": "Csak a járműveknek adsz elsőbbséget, a gyalogosoknak nem.",
+        "magyarazat": "A rendelet az úttesten haladó gyalogosokat is említi."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 24. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-024",
+    "tema": "elsobbseg",
+    "szoveg": "Lakott területen a menetrend szerinti busz a megállóból indulást jelez. Mit teszel?",
+    "valaszok": [
+      {
+        "szoveg": "Lassítással, szükség esetén megállással segíted az elindulását, ha ez hirtelen fékezés nélkül megy.",
+        "magyarazat": "Lakott területen ez a kötelességed. A busz vezetőjének is meg kell győződnie az elindulás veszélytelenségéről."
+      },
+      {
+        "szoveg": "Továbbhaladsz, mert az elinduló ad elsőbbséget.",
+        "magyarazat": "Lakott területen a buszra külön szabály vonatkozik."
+      },
+      {
+        "szoveg": "Mindenképp megállsz, akár vészfékezéssel is.",
+        "magyarazat": "Csak akkor kell segíteni, ha hirtelen fékezés nélkül megteheted."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 24. § (3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-025",
+    "tema": "elsobbseg",
+    "szoveg": "Két sáv halad egy irányba. A melletted lévő sávban egy autó áll a zebra előtt. Mit teszel?",
+    "valaszok": [
+      {
+        "szoveg": "Megállsz, és csak akkor mész tovább, ha biztosan nem sérted meg gyalogos elsőbbségét.",
+        "magyarazat": "A zebra előtt álló jármű mellett meg kell állni, mert eltakarhatja a gyalogost."
+      },
+      {
+        "szoveg": "Lassítva továbbhaladsz, ha nem látsz gyalogost.",
+        "magyarazat": "A megállás akkor is kötelező, ha nem látsz senkit."
+      },
+      {
+        "szoveg": "Dudálsz, és továbbhaladsz.",
+        "magyarazat": "A hangjelzés nem pótolja a megállást."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 43. § (3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-026",
+    "tema": "elsobbseg",
+    "szoveg": "A villamos olyan megállóban áll, ahol az utasok az úttestről szállnak fel és le. Mit teszel?",
+    "valaszok": [
+      {
+        "szoveg": "Megállsz, és csak a villamos elindulása után mész tovább.",
+        "magyarazat": "Ilyen megállónál a rendelet ezt kifejezetten előírja."
+      },
+      {
+        "szoveg": "Lépésben elhaladsz mellette, ha nincs leszálló utas.",
+        "magyarazat": "A villamos elindulásáig várni kell."
+      },
+      {
+        "szoveg": "Megállsz, majd ha becsukódtak az ajtók, továbbmész.",
+        "magyarazat": "Nem az ajtók záródása, hanem a villamos elindulása számít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 35. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-027",
+    "tema": "elsobbseg",
+    "szoveg": "Az úttest egy sávra szűkül, jól belátható, tábla nincs. Szemből jármű jön. Kinek van elsőbbsége?",
+    "valaszok": [
+      {
+        "szoveg": "Annak, aki irányváltoztatás nélkül tud továbbhaladni.",
+        "magyarazat": "A másik járműnek lassítással, szükség esetén megállással kell biztosítania az áthaladását."
+      },
+      {
+        "szoveg": "A nagyobb járműnek.",
+        "magyarazat": "A jármű mérete nem dönti el az elsőbbséget."
+      },
+      {
+        "szoveg": "Annak, aki előbb ér a szűkülethez.",
+        "magyarazat": "A rendelet nem az érkezés sorrendjét, hanem az irányváltoztatást nézi."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 32. § (3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-028",
+    "tema": "elsobbseg",
+    "szoveg": "A főútvonal a kereszteződésben balra kanyarodik, te egyenesen letérsz róla. Kinek adsz elsőbbséget?",
+    "valaszok": [
+      {
+        "szoveg": "A főútvonalon továbbhaladó járműnek.",
+        "magyarazat": "A kanyarodó főútvonalról letérő jármű ad elsőbbséget a főútvonalon továbbhaladónak."
+      },
+      {
+        "szoveg": "Senkinek, mert főútvonalról érkezel.",
+        "magyarazat": "A főútvonalon továbbhaladóval szemben a letérőnek kell elsőbbséget adnia."
+      },
+      {
+        "szoveg": "Senkinek, mert egyenesen haladsz.",
+        "magyarazat": "Bár egyenesen mész, a főútvonalról letérsz, és ez számít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 31. § (8) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elsobbseg-029",
+    "tema": "elsobbseg",
+    "szoveg": "Megszűnik a forgalmi sávod, a sávokat terelővonal választja el. Kinek van elsőbbsége?",
+    "valaszok": [
+      {
+        "szoveg": "Annak, aki terelővonal átlépése nélkül haladhat tovább.",
+        "magyarazat": "Felfestett sávoknál a rendelet ezt mondja ki."
+      },
+      {
+        "szoveg": "Annak, aki elöl jár.",
+        "magyarazat": "A rendelet nem ezt a feltételt szabja."
+      },
+      {
+        "szoveg": "Mindig a jobb oldali sávban haladónak.",
+        "magyarazat": "A jobb oldali sáv csak akkor számít, ha nincs felfestés, és mindkét jármű irányt változtat."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 36. § (7)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  }
+]

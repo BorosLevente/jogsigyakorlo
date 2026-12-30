@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.local
+.env*
+# Jogvédett anyag, PDF és token soha nem kerülhet ebbe a nyilvános repóba.
+*.pdf
+*.PDF

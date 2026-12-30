@@ -1,0 +1,728 @@
+[
+  {
+    "id": "megallas-001",
+    "tema": "megallas",
+    "szoveg": "A vezető a járműnél marad, de nincs ki- vagy beszállás, és nem is rakodnak. Legfeljebb meddig számít ez megállásnak?",
+    "valaszok": [
+      {
+        "szoveg": "5 percig",
+        "magyarazat": "Egyéb okból legfeljebb 5 percig tart a megállás, ha a vezető a járműnél marad."
+      },
+      {
+        "szoveg": "3 percig",
+        "magyarazat": "A rendelet ennél hosszabb időt ad."
+      },
+      {
+        "szoveg": "10 percig",
+        "magyarazat": "5 perc után ez már várakozás."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 1. számú függelék III. d)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-002",
+    "tema": "megallas",
+    "szoveg": "„Várakozni tilos” tábla mellett leállítod az autót, és két percre bemész egy üzletbe. Szabályos ez?",
+    "kep": {
+      "tabla": "varakozni-tilos"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem, mert ez várakozás.",
+        "magyarazat": "Az 5 perces szabály csak akkor érvényes, ha a vezető a járműnél marad."
+      },
+      {
+        "szoveg": "Igen, mert 5 percnél rövidebb ideig tart.",
+        "magyarazat": "A rövid idő nem elég, a járműnél is kellene maradnod."
+      },
+      {
+        "szoveg": "Igen, ha bekapcsolod a vészvillogót.",
+        "magyarazat": "A vészvillogó nem teszi szabályossá a várakozást."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 1. számú függelék III. d)–e)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-003",
+    "tema": "megallas",
+    "szoveg": "Folyamatosan bútort raksz ki az autóból, ez 12 percig tart. Minek számít?",
+    "valaszok": [
+      {
+        "szoveg": "Megállásnak",
+        "magyarazat": "A folyamatos fel- és lerakáshoz szükséges idő megállás, akkor is, ha 5 percnél hosszabb."
+      },
+      {
+        "szoveg": "Várakozásnak, mert 5 percnél tovább tart.",
+        "magyarazat": "Az 5 perces határ az egyéb okból történő megállásra vonatkozik."
+      },
+      {
+        "szoveg": "Egyiknek sem, mert munkavégzés.",
+        "magyarazat": "A rendelet a rakodást a megállás fogalmába sorolja."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 1. számú függelék III. d)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-004",
+    "tema": "megallas",
+    "szoveg": "Mit tilt ez a tábla?",
+    "kep": {
+      "tabla": "megallni-tilos"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A megállást és a várakozást is.",
+        "magyarazat": "A tábla mellett mindkettő tilos, kivéve a forgalmi vagy műszaki okból szükséges megállást."
+      },
+      {
+        "szoveg": "Csak a várakozást.",
+        "magyarazat": "Azt az egy átlós vonalú tábla tiltja."
+      },
+      {
+        "szoveg": "Csak a megállást, várakozni szabad.",
+        "magyarazat": "Ahol megállni tilos, ott várakozni sem szabad."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 15. § (1) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-005",
+    "tema": "megallas",
+    "szoveg": "Ennél a táblánál kiteszed az utasodat, majd azonnal továbbmész. Szabályos ez?",
+    "kep": {
+      "tabla": "varakozni-tilos"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Igen, mert ez megállás.",
+        "magyarazat": "A tábla csak a várakozást tiltja, a kiszálláshoz szükséges megállást nem."
+      },
+      {
+        "szoveg": "Nem, itt megállni sem szabad.",
+        "magyarazat": "Azt a két átlós vonalú „Megállni tilos” tábla tiltaná."
+      },
+      {
+        "szoveg": "Csak akkor, ha az utas mozgáskorlátozott.",
+        "magyarazat": "A kiszálláshoz szükséges megállás bárkinek megengedett."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 15. § (1) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-006",
+    "tema": "megallas",
+    "szoveg": "Nincs kiegészítő tábla. Meddig érvényes ennek a táblának a tilalma?",
+    "kep": {
+      "tabla": "megallni-tilos"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A táblától a következő útkereszteződésig.",
+        "magyarazat": "Ezt csak kiegészítő vagy ellenkező értelmű tábla rövidítheti."
+      },
+      {
+        "szoveg": "A tábla előtt és után 50–50 méterig.",
+        "magyarazat": "Ilyen általános távolság nincs."
+      },
+      {
+        "szoveg": "A lakott terület végéig.",
+        "magyarazat": "A tábla hatálya a következő útkereszteződésnél véget ér."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 15. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-007",
+    "tema": "megallas",
+    "szoveg": "A tábla az úttest jobb oldalán áll. Az úttest melyik oldalára vonatkozik?",
+    "kep": {
+      "tabla": "varakozni-tilos"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Csak a jobb oldalára.",
+        "magyarazat": "A megállási és várakozási tilalom az úttestnek arra az oldalára terjed ki, ahol a táblát elhelyezték."
+      },
+      {
+        "szoveg": "Mindkét oldalára.",
+        "magyarazat": "A túloldalra csak az ott elhelyezett tábla vonatkozik."
+      },
+      {
+        "szoveg": "A jobb oldalra és a mellette lévő járdára, a túloldalon pedig a várakozásra.",
+        "magyarazat": "Ilyen megosztás nincs, a túloldalra a tábla nem hat ki."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 10. § (6)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-008",
+    "tema": "megallas",
+    "szoveg": "Milyen távolságon belül tilos megállni az útkereszteződésnél, az úttestek széleinek metszéspontjától mérve?",
+    "valaszok": [
+      {
+        "szoveg": "5 méter",
+        "magyarazat": "Ezen a távolságon belül tilos megállni, ha közúti jelzés mást nem mutat."
+      },
+      {
+        "szoveg": "3 méter",
+        "magyarazat": "Ez a záróvonal mellett szabadon hagyandó hely szélessége."
+      },
+      {
+        "szoveg": "15 méter",
+        "magyarazat": "Ez a megállóhelyet jelző tábla előtti távolság."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 40. § (5) d)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-009",
+    "tema": "megallas",
+    "szoveg": "Személygépkocsival legalább mekkora távolságot kell szabadon hagynod a zebra előtt?",
+    "valaszok": [
+      {
+        "szoveg": "5 métert",
+        "magyarazat": "Személygépkocsival a gyalogosátkelőhely előtt 5 méteren belül tilos megállni."
+      },
+      {
+        "szoveg": "15 métert",
+        "magyarazat": "Ez az egyéb, például nagyobb járművekre vonatkozik."
+      },
+      {
+        "szoveg": "30 métert",
+        "magyarazat": "Ez a vasúti átjárónál előírt távolság."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 40. § (5) e)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-010",
+    "tema": "megallas",
+    "szoveg": "Buszmegállót jelző tábla közelében állnál meg személygépkocsival, útburkolati jel nincs. Hol tilos?",
+    "kep": {
+      "tabla": "buszmegallo"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A tábla előtt 15 méteren, utána 5 méteren belül.",
+        "magyarazat": "A busz beállásához a tábla előtt kell nagyobb hely."
+      },
+      {
+        "szoveg": "A tábla előtt 5 méteren, utána 15 méteren belül.",
+        "magyarazat": "Fordítva: előtte hosszabb a tiltott szakasz."
+      },
+      {
+        "szoveg": "A tábla előtt és után is 10 méteren belül.",
+        "magyarazat": "A két távolság eltér egymástól."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 40. § (5) h)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-011",
+    "tema": "megallas",
+    "szoveg": "A vasúti átjárótól milyen távolságon belül tilos megállni?",
+    "valaszok": [
+      {
+        "szoveg": "30 méter",
+        "magyarazat": "Az átjáróban és attól 30 méteren belül tilos megállni."
+      },
+      {
+        "szoveg": "15 méter",
+        "magyarazat": "Ez a megállóhelyet jelző tábla előtti távolság."
+      },
+      {
+        "szoveg": "50 méter",
+        "magyarazat": "A rendelet ennél kisebb távolságot ad meg."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 40. § (5) g)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-012",
+    "tema": "megallas",
+    "szoveg": "Az úttest közepén záróvonal van. Megállnál az úttest szélén, és a járműved és a záróvonal között 2,5 méter maradna. Megállhatsz?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, mert legalább 3 méternek kell maradnia.",
+        "magyarazat": "Kisebb helynél a többi jármű csak a záróvonalat átlépve férne el."
+      },
+      {
+        "szoveg": "Igen, mert egy személygépkocsi elfér ott.",
+        "magyarazat": "A rendelet legalább 3 métert ír elő, a tényleges elférés nem elég."
+      },
+      {
+        "szoveg": "Igen, ha a járműnél maradsz.",
+        "magyarazat": "Ilyen helyen megállni is tilos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 40. § (5) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-013",
+    "tema": "megallas",
+    "szoveg": "Egyirányú úton a bal oldalon állnál meg, tábla nincs. Mi a feltétele?",
+    "kep": {
+      "tabla": "egyiranyu"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A jármű mellett az úttest jobb széléig legalább 5,5 méter maradjon.",
+        "magyarazat": "Ez a feltétel biztosítja a többi jármű elhaladását."
+      },
+      {
+        "szoveg": "A jármű mellett legalább 3 méter maradjon.",
+        "magyarazat": "Ez a záróvonalra és a szemközt álló járműre vonatkozó érték."
+      },
+      {
+        "szoveg": "Egyirányú úton sem szabad a bal oldalon megállni.",
+        "magyarazat": "A rendelet ezt feltétellel megengedi."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 40. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-014",
+    "tema": "megallas",
+    "szoveg": "A járdára felállva állnál meg személygépkocsival. Melyik esetben szabályos?",
+    "valaszok": [
+      {
+        "szoveg": "Ha tábla vagy útburkolati jel megengedi, legfeljebb a járda felét foglalod el, és legalább 1,5 méter marad a gyalogosoknak.",
+        "magyarazat": "A feltételeknek együtt kell teljesülniük, és a tengelyterhelés sem haladhatja meg az 1000 kg-ot."
+      },
+      {
+        "szoveg": "Ha 1,5 méter marad a gyalogosoknak, tábla nem kell.",
+        "magyarazat": "Személygépkocsinak a táblával vagy útburkolati jellel adott engedély is kell."
+      },
+      {
+        "szoveg": "Ha tábla megengedi, a járda teljes szélességét is elfoglalhatod.",
+        "magyarazat": "Legfeljebb a járda felét foglalhatod el."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 40. § (8)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-015",
+    "tema": "megallas",
+    "szoveg": "Lakott területen kívül, ezzel a táblával jelölt út úttestjén várakoznál. Szabad?",
+    "kep": {
+      "tabla": "foutvonal"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem, ott az úttesten várakozni tilos.",
+        "magyarazat": "Lakott területen kívül a főútvonal úttestjén tilos várakozni."
+      },
+      {
+        "szoveg": "Igen, ha az út jobb szélén állsz.",
+        "magyarazat": "A tilalom az úttest szélére is vonatkozik."
+      },
+      {
+        "szoveg": "Igen, de legfeljebb 5 percig.",
+        "magyarazat": "Az 5 perces szabály a megállásra vonatkozik, a várakozás itt tilos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 41. § (2) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-016",
+    "tema": "megallas",
+    "szoveg": "Kapubejárat elé állnál várakozni. Mikor szabad?",
+    "valaszok": [
+      {
+        "szoveg": "Ha az ingatlannal rendelkezni jogosult hozzájárult.",
+        "magyarazat": "Hozzájárulás nélkül tilos úgy várakozni, hogy akadályozod a be- vagy kihajtást."
+      },
+      {
+        "szoveg": "Ha kiírod a telefonszámodat a szélvédőre.",
+        "magyarazat": "A telefonszám nem pótolja a hozzájárulást."
+      },
+      {
+        "szoveg": "Éjszaka mindig.",
+        "magyarazat": "A tilalom napszaktól független."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 41. § (2) c)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-017",
+    "tema": "megallas",
+    "szoveg": "A járdán tábla engedi a megállást. Várakozhatsz helyette mellette az úttesten?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, az úttesten ott tilos várakozni.",
+        "magyarazat": "Ahol a járdán a megállás megengedett, az úttesten tilos várakozni."
+      },
+      {
+        "szoveg": "Igen, szabadon választhatsz.",
+        "magyarazat": "A rendelet ilyenkor az úttesten tiltja a várakozást."
+      },
+      {
+        "szoveg": "Igen, ha a járda tele van.",
+        "magyarazat": "A tilalom akkor is érvényes, ha a járdán nincs hely."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 41. § (2) e)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-018",
+    "tema": "megallas",
+    "szoveg": "Kiszálláshoz megállhatsz személygépkocsival az autóbuszöbölben?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, ott megállni is tilos.",
+        "magyarazat": "A kivételek között a személytaxi szerepel, a magánhasználatú személygépkocsi nem."
+      },
+      {
+        "szoveg": "Igen, ha éppen nem jön busz.",
+        "magyarazat": "A tilalom akkor is érvényes, ha nincs busz a közelben."
+      },
+      {
+        "szoveg": "Igen, legfeljebb 5 percre.",
+        "magyarazat": "Az öbölben a megállás is tilos, az időtartam nem számít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 40. § (5) i)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-019",
+    "tema": "megallas",
+    "szoveg": "Be nem látható kanyarban megállnál, hogy telefonálj. Szabad?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, ott megállni tilos.",
+        "magyarazat": "A többiek nem vennék észre időben a járművedet."
+      },
+      {
+        "szoveg": "Igen, bekapcsolt vészvillogóval.",
+        "magyarazat": "A vészvillogó nem oldja fel a tilalmat."
+      },
+      {
+        "szoveg": "Igen, ha legfeljebb 5 percig tart.",
+        "magyarazat": "A tilalom a rövid megállásra is vonatkozik."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 40. § (5) c)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-020",
+    "tema": "megallas",
+    "szoveg": "Hol tilos megállni az alábbiak közül?",
+    "valaszok": [
+      {
+        "szoveg": "Hídon",
+        "magyarazat": "A hídon, aluljáróban, alagútban, valamint ezek be- és kijáratánál tilos megállni."
+      },
+      {
+        "szoveg": "Lakott területen főútvonal szélén, ha tábla és más szabály nem tiltja.",
+        "magyarazat": "Lakott területen a főútvonal önmagában nem tiltja a megállást."
+      },
+      {
+        "szoveg": "Egyirányú út jobb szélén, ha tábla és más szabály nem tiltja.",
+        "magyarazat": "Az egyirányú út jobb szélén általában szabad megállni."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 40. § (5) f)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-021",
+    "tema": "megallas",
+    "szoveg": "T elágazásnál a becsatlakozó úttal szemben állnál meg. Mit mond a rendelet?",
+    "valaszok": [
+      {
+        "szoveg": "Szabad, ha a többi jármű bekanyarodását nem akadályozod.",
+        "magyarazat": "Az úttorkolattal szemben megálló járműre a kereszteződés tilalma ezzel a feltétellel nem vonatkozik."
+      },
+      {
+        "szoveg": "Tilos, mert a kereszteződéstől 5 méteren belül vagy.",
+        "magyarazat": "Az úttorkolattal szemközti megállás feltételes kivétel."
+      },
+      {
+        "szoveg": "Mindig szabad, akkor is, ha akadályozod a kanyarodást.",
+        "magyarazat": "A kivétel csak akkor érvényes, ha nem akadályozol mást."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 40. § (5) d)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-022",
+    "tema": "megallas",
+    "szoveg": "Hogyan kell főszabály szerint megállni az úttesten?",
+    "valaszok": [
+      {
+        "szoveg": "A menetirány szerinti jobb szélen, azzal párhuzamosan, egy sorban.",
+        "magyarazat": "A megállást irányjelzéssel is jelezni kell."
+      },
+      {
+        "szoveg": "Bármelyik oldalon, ha nem akadályozol másokat.",
+        "magyarazat": "Kétirányú úton a bal oldal főszabály szerint nem megengedett."
+      },
+      {
+        "szoveg": "A jobb szélen, akár két sorban is.",
+        "magyarazat": "Személygépkocsival csak egy sorban szabad megállni."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 40. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-023",
+    "tema": "megallas",
+    "szoveg": "Az úttest szélén folytonos sárga vonal fut. Mire hívja fel a figyelmet?",
+    "valaszok": [
+      {
+        "szoveg": "Megállási tilalomra.",
+        "magyarazat": "A folytonos vonal jogszabályból vagy tábláról eredő megállási tilalomra figyelmeztet."
+      },
+      {
+        "szoveg": "Várakozási tilalomra, megállni szabad.",
+        "magyarazat": "Ezt a szaggatott vonal jelzi."
+      },
+      {
+        "szoveg": "Fizetős parkolóra.",
+        "magyarazat": "A díjfizetést tábla jelzi."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 18. § (1) m), (2) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-024",
+    "tema": "megallas",
+    "szoveg": "Tárcsa használatához kötött helyen parkolsz. Mit kell beállítani a tárcsán?",
+    "valaszok": [
+      {
+        "szoveg": "A várakozás megkezdésének időpontját.",
+        "magyarazat": "A tárcsát gépkocsinál a szélvédő mögött kell elhelyezni."
+      },
+      {
+        "szoveg": "Az indulás tervezett időpontját.",
+        "magyarazat": "A rendelet a kezdési időpont jelzését írja elő."
+      },
+      {
+        "szoveg": "Semmit, elég kitenni a rendszámot.",
+        "magyarazat": "A tárcsán a kezdés idejét kell mutatni."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 41. § (5)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-025",
+    "tema": "megallas",
+    "szoveg": "Lejárt a tárcsás várakozási időd. Az autó elmozdítása nélkül átállíthatod a tárcsát?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, ez tilos.",
+        "magyarazat": "A tárcsa jelzését a jármű eltávozása nélkül megváltoztatni tilos."
+      },
+      {
+        "szoveg": "Igen, egyszer.",
+        "magyarazat": "Egyszer sem szabad."
+      },
+      {
+        "szoveg": "Igen, ha van szabad hely a közelben.",
+        "magyarazat": "A szabad helyek száma nem számít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 41. § (5)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-026",
+    "tema": "megallas",
+    "szoveg": "Mikor hagyhatod őrizetlenül a járművet?",
+    "valaszok": [
+      {
+        "szoveg": "Ha gondoskodtál róla, hogy ne indulhasson el magától, és illetéktelen se tudja elindítani.",
+        "magyarazat": "Mindkét feltételnek teljesülnie kell."
+      },
+      {
+        "szoveg": "Ha a motor jár, de az ajtók zárva vannak.",
+        "magyarazat": "Az elgurulás és az illetéktelen elindítás ellen is gondoskodni kell."
+      },
+      {
+        "szoveg": "Ha látod az üzlet ablakából.",
+        "magyarazat": "A rálátás nem pótolja a biztosítást."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 41. § (7)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-027",
+    "tema": "megallas",
+    "szoveg": "Mikor nyithatod ki a vezetőajtót a forgalom felőli oldalon?",
+    "valaszok": [
+      {
+        "szoveg": "Ha ezzel nem veszélyezteted a közlekedést, a személy- és vagyonbiztonságot.",
+        "magyarazat": "Kinyitás előtt győződj meg róla, hogy nem jön például kerékpáros."
+      },
+      {
+        "szoveg": "Bármikor, ha a jármű szabályosan áll.",
+        "magyarazat": "A szabályos megállás nem jogosít veszélyes ajtónyitásra."
+      },
+      {
+        "szoveg": "Csak ha a vészvillogót bekapcsoltad.",
+        "magyarazat": "Ez nem feltétel, a veszélytelenség viszont igen."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 40. § (7)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-028",
+    "tema": "megallas",
+    "szoveg": "Ebben az övezetben haladsz, járda nincs. Hol várakozhatsz?",
+    "kep": {
+      "tabla": "lako-piheno"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Csak az erre kijelölt területen.",
+        "magyarazat": "Járda nélküli útnál a rendelet ezt kifejezetten előírja."
+      },
+      {
+        "szoveg": "Bárhol az út jobb szélén.",
+        "magyarazat": "Ilyen útnál csak kijelölt helyen szabad várakozni."
+      },
+      {
+        "szoveg": "Sehol, várakozni tilos.",
+        "magyarazat": "A kijelölt területen szabad."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 39/A. § (3) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-029",
+    "tema": "megallas",
+    "szoveg": "Autópályán haladsz, és fontos hívásod érkezik. Megállhatsz a leállósávon, hogy felvedd?",
+    "kep": {
+      "tabla": "autopalya"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem, a leállósávon telefonálás miatt tilos megállni.",
+        "magyarazat": "A vezető a leállósávot műszaki hiba miatt akkor használhatja, ha a jármű továbbhaladásra képtelen."
+      },
+      {
+        "szoveg": "Igen, legfeljebb 5 percre.",
+        "magyarazat": "Az 5 perces szabály nem ad kivételt a leállósáv tilalma alól."
+      },
+      {
+        "szoveg": "Igen, bekapcsolt vészvillogóval.",
+        "magyarazat": "A vészvillogó nem teszi megengedetté a megállást."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 37. § (4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  }
+]
