@@ -45,7 +45,7 @@ export function githubApi({ token, repo }: Kapcsolat, lekeres: typeof fetch = (.
         ...opciok,
         cache: 'no-store',
         signal: AbortSignal.timeout(ido),
-        headers: { Authorization: `Bearer ${token}`, Accept: accept },
+        headers: { Authorization: `Bearer ${token}`, Accept: accept, ...(opciok.body ? { 'Content-Type': 'application/json' } : {}) },
       });
     } catch {
       throw new GithubHiba('halozat');
