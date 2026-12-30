@@ -1,0 +1,494 @@
+[
+  {
+    "id": "autopalya-001",
+    "tema": "autopalya",
+    "szoveg": "Melyik jármű hajthat fel erre az útra?",
+    "kep": {
+      "tabla": "autopalya"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Az a gépjármű, amely sík úton legalább 60 km/órával képes haladni.",
+        "magyarazat": "Más jármű közlekedése itt tilos."
+      },
+      {
+        "szoveg": "Minden jármű, amelyiknek van rendszáma.",
+        "magyarazat": "A feltétel a gépjármű és a legalább 60 km/órás képesség."
+      },
+      {
+        "szoveg": "Csak az a gépjármű, amely legalább 130 km/órára képes.",
+        "magyarazat": "A 130 km/óra a megengedett legnagyobb sebesség, nem feltétel."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 37. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-002",
+    "tema": "autopalya",
+    "szoveg": "Elhagytad az autópályán a kijáratodat. Mit teszel?",
+    "valaszok": [
+      {
+        "szoveg": "Továbbmész a következő kijáratig.",
+        "magyarazat": "Autópályán tolatni és megfordulni tilos."
+      },
+      {
+        "szoveg": "A leállósávon visszatolatsz.",
+        "magyarazat": "A hátramenet a leállósávon is tilos."
+      },
+      {
+        "szoveg": "Az elválasztó sávon átfordulsz.",
+        "magyarazat": "Az elválasztó sávra ráhajtani tilos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 37. § (3) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-003",
+    "tema": "autopalya",
+    "szoveg": "Melyik esetben állhatsz meg a leállósávon személyautóval?",
+    "valaszok": [
+      {
+        "szoveg": "Ha az autó műszaki hiba miatt nem tud továbbmenni.",
+        "magyarazat": "Pihenni, telefonálni, térképet nézni itt tilos."
+      },
+      {
+        "szoveg": "Ha elfáradtál, és pár percet pihennél.",
+        "magyarazat": "Pihenésre a pihenőhely való."
+      },
+      {
+        "szoveg": "Ha az utasod telefonálni szeretne.",
+        "magyarazat": "Ez nem szerepel a kivételek között."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 37. § (4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-004",
+    "tema": "autopalya",
+    "szoveg": "Kétsávos irányú autópályán áll a kocsisor. A belső, bal szélső sávban vagy. Hová húzódsz?",
+    "valaszok": [
+      {
+        "szoveg": "Szorosan a sáv bal szélére.",
+        "magyarazat": "A többi sávban jobbra kell húzódni, így folyosó marad a mentőknek."
+      },
+      {
+        "szoveg": "A sáv jobb szélére.",
+        "magyarazat": "Ezzel éppen a folyosót zárnád el."
+      },
+      {
+        "szoveg": "Középen maradsz, és vársz.",
+        "magyarazat": "A folyosó kialakítása torlódásnál kötelező."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 37. § (8)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-005",
+    "tema": "autopalya",
+    "szoveg": "Három sáv van egy irányban, torlódásban a középső sávban állsz. Hová húzódsz?",
+    "valaszok": [
+      {
+        "szoveg": "A sávodon belül jobbra, amennyire lehet.",
+        "magyarazat": "Csak a bal szélső sávban lévők húzódnak balra, mindenki más jobbra."
+      },
+      {
+        "szoveg": "Balra, a belső sáv felé.",
+        "magyarazat": "Ezzel szűkítenéd a folyosót."
+      },
+      {
+        "szoveg": "A leállósávra.",
+        "magyarazat": "A leállósávot ilyenkor sem vehetik igénybe a sávban haladók."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 37. § (8)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-006",
+    "tema": "autopalya",
+    "szoveg": "Ki használhatja az autópálya-torlódásban kialakított középső folyosót?",
+    "valaszok": [
+      {
+        "szoveg": "Például a megkülönböztető jelzést használó és az úttisztítást végző jármű.",
+        "magyarazat": "A folyosó a rendeletben felsorolt járművek továbbhaladására szolgál."
+      },
+      {
+        "szoveg": "A motoros, a taxi és aki siet.",
+        "magyarazat": "A folyosó nem gyorsítósáv."
+      },
+      {
+        "szoveg": "Bárki, aki a következő kijáratnál lehajtana.",
+        "magyarazat": "Kihajtáshoz a folyosó nem vehető igénybe."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 37. § (8)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-007",
+    "tema": "autopalya",
+    "szoveg": "Mire vonatkozik még az autópálya járműveinek korlátozása az autópályán kívül?",
+    "valaszok": [
+      {
+        "szoveg": "A ráhajtásra szolgáló útra is, az előjelző táblától kezdve.",
+        "magyarazat": "Aki az autópályán nem közlekedhet, a ráhajtó úton sem közlekedhet."
+      },
+      {
+        "szoveg": "Az autópálya melletti pihenőhelyek környékének összes útjára.",
+        "magyarazat": "Ilyen szabály nincs."
+      },
+      {
+        "szoveg": "Csak magára az autópályára.",
+        "magyarazat": "A ráhajtó út is beletartozik."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 37. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-008",
+    "tema": "autopalya",
+    "szoveg": "Közlekedhet itt gyalogos a leállósávon?",
+    "kep": {
+      "tabla": "autopalya"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem, az autópályán a leállósávon is tilos.",
+        "magyarazat": "A gyalogosnak autópályán közlekedni és áthaladni is tilos."
+      },
+      {
+        "szoveg": "Igen, a forgalommal szemben.",
+        "magyarazat": "Ez a lakott területen kívüli egyéb utakra vonatkozik."
+      },
+      {
+        "szoveg": "Igen, fényvisszaverő mellényben.",
+        "magyarazat": "A mellény nem teszi megengedetté."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 21. § (9) e)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-009",
+    "tema": "autopalya",
+    "szoveg": "Autópályán veszélyt nem okozó műszaki hibát észlelsz, az autó mozog. Mit teszel?",
+    "valaszok": [
+      {
+        "szoveg": "A legközelebbi lehajtónál letérsz.",
+        "magyarazat": "A hiba elhárításának helyéig fokozott óvatossággal mehetsz, de az autópályát el kell hagyni."
+      },
+      {
+        "szoveg": "Az autópályán mész tovább az úti célodig.",
+        "magyarazat": "A legközelebbi lehajtónál le kell térni."
+      },
+      {
+        "szoveg": "Megfordulsz, és hazamész.",
+        "magyarazat": "Megfordulni autópályán tilos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 56. § (3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-010",
+    "tema": "autopalya",
+    "szoveg": "Autópályán egy elromlott autót vontatsz. Meddig maradhatsz az autópályán?",
+    "valaszok": [
+      {
+        "szoveg": "A legközelebbi lehajtóig.",
+        "magyarazat": "Vontatással az autópályáról a legközelebbi lehajtásra szolgáló úton le kell térni."
+      },
+      {
+        "szoveg": "Bármeddig, ha tartod a 80 km/órát.",
+        "magyarazat": "Vontatáskor 40 km/óra a határ, és le is kell térni."
+      },
+      {
+        "szoveg": "Az első benzinkútig.",
+        "magyarazat": "A rendelet a legközelebbi lehajtót írja elő."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 57. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-011",
+    "tema": "autopalya",
+    "szoveg": "A gyorsítósávból felhajtva használhatod a leállósávot további gyorsításra, ha nem sikerült besorolni?",
+    "valaszok": [
+      {
+        "szoveg": "Csak a besoroláshoz, ha közúti jelzés nem tiltja.",
+        "magyarazat": "A leállósávon a felsorolt járműveken kívül a forgalmi sávokba besorolni kívánók haladhatnak."
+      },
+      {
+        "szoveg": "Igen, akár a következő kijáratig.",
+        "magyarazat": "A leállósáv nem folyamatos haladásra való."
+      },
+      {
+        "szoveg": "Nem, ott soha senki nem haladhat.",
+        "magyarazat": "A besorolni kívánó jármű haladhat rajta."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 37. § (5)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-012",
+    "tema": "autopalya",
+    "szoveg": "Autópályán három sáv van egy irányban. Melyik járművel hajthatsz a harmadik, legbelső sávra?",
+    "valaszok": [
+      {
+        "szoveg": "Személygépkocsival és motorkerékpárral.",
+        "magyarazat": "A harmadik és további sávokra más járművel főszabály szerint nem szabad ráhajtani."
+      },
+      {
+        "szoveg": "Bármilyen gépjárművel.",
+        "magyarazat": "Bármely gépjármű legfeljebb a második sávot használhatja."
+      },
+      {
+        "szoveg": "Csak autóbusszal.",
+        "magyarazat": "Az autóbusz nem szerepel a kivételek között."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 36. § (3); 37. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-013",
+    "tema": "autopalya",
+    "szoveg": "Kétsávos irányú autópályán megelőztél egy járművet, a jobb sáv hosszan szabad. Mit teszel?",
+    "valaszok": [
+      {
+        "szoveg": "Visszatérsz a jobb sávba.",
+        "magyarazat": "Az előzés befejezése után a külső sávba vissza kell térni."
+      },
+      {
+        "szoveg": "A bal sávban maradsz, mert gyorsabban haladsz.",
+        "magyarazat": "A gyorsabb haladás önmagában nem jogosít a belső sávra."
+      },
+      {
+        "szoveg": "A két sáv között haladsz.",
+        "magyarazat": "A terelővonalon folyamatosan haladni tilos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 36. § (2); 37. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-014",
+    "tema": "autopalya",
+    "szoveg": "Kétsávos irányú autópályán több járművet előzöl egymás után. Mikor maradhatsz a belső sávban?",
+    "valaszok": [
+      {
+        "szoveg": "Ha nem akadályozod a mögötted gyorsabban haladókat.",
+        "magyarazat": "Több jármű előzésekor a belső sávban maradhatsz, de a gyorsabbakat el kell engedni."
+      },
+      {
+        "szoveg": "Ha pontosan 130 km/órával haladsz, akkor mindig.",
+        "magyarazat": "Ha mögötted gyorsabban haladnak, el kell engedned őket."
+      },
+      {
+        "szoveg": "Soha, minden jármű után vissza kell sorolni.",
+        "magyarazat": "Több jármű előzésekor a belső sávban maradhatsz."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 36. § (2); 37. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-015",
+    "tema": "autopalya",
+    "szoveg": "Lakott területen kívül ezt a táblát hagyod el, más tábla nincs. Mennyivel haladhatsz tovább személygépkocsival?",
+    "kep": {
+      "tabla": "autopalya-vege"
+    },
+    "valaszok": [
+      {
+        "szoveg": "90 km/órával",
+        "magyarazat": "Az autópálya után az egyéb útra vonatkozó határ érvényes."
+      },
+      {
+        "szoveg": "130 km/órával",
+        "magyarazat": "Ez csak autópályán érvényes."
+      },
+      {
+        "szoveg": "110 km/órával",
+        "magyarazat": "Ez autóúton érvényes."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 26. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-016",
+    "tema": "autopalya",
+    "szoveg": "Megfordulhatsz ezen az úton, ha teljesen üres?",
+    "kep": {
+      "tabla": "autout"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem, autóúton megfordulni tilos.",
+        "magyarazat": "A tilalom autópályára és autóútra is érvényes."
+      },
+      {
+        "szoveg": "Igen, ha nincs elválasztó sáv.",
+        "magyarazat": "Az út kialakításától függetlenül tilos."
+      },
+      {
+        "szoveg": "Igen, kereszteződésben.",
+        "magyarazat": "A megfordulás az autóúton mindenhol tilos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 37. § (3)–(4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-017",
+    "tema": "autopalya",
+    "szoveg": "Az autóút melletti földedről hajtanál fel autóval az autóútra. Szabad?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, útmenti ingatlanról tilos ráhajtani.",
+        "magyarazat": "Autópályára és autóútra csak az arra szolgáló úton lehet felhajtani."
+      },
+      {
+        "szoveg": "Igen, ha elsőbbséget adsz.",
+        "magyarazat": "Az elsőbbségadás ezen nem változtat."
+      },
+      {
+        "szoveg": "Igen, ha a leállósávra kanyarodsz.",
+        "magyarazat": "A leállósávra sem szabad így ráhajtani."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 37. § (3) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-018",
+    "tema": "autopalya",
+    "szoveg": "Lakott területen kívül elromlott az autód, és a leállósávon áll. Mit kell kitenned?",
+    "valaszok": [
+      {
+        "szoveg": "Elakadást jelző háromszöget a jármű mögé.",
+        "magyarazat": "Úgy kell elhelyezni, hogy a többi vezető kellő távolságból észlelje a járművet."
+      },
+      {
+        "szoveg": "Elakadást jelző háromszöget a jármű elé.",
+        "magyarazat": "A mögötted érkezőket kell figyelmeztetni."
+      },
+      {
+        "szoveg": "Semmit, ha a vészvillogó megy.",
+        "magyarazat": "A vészvillogó kiegészíti, nem helyettesíti a háromszöget."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 56. § (6)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-019",
+    "tema": "autopalya",
+    "szoveg": "Autópályán, éjszaka kiszállsz az elromlott autóból. Mit kell viselned?",
+    "valaszok": [
+      {
+        "szoveg": "Fényvisszaverő mellényt vagy ruházatot.",
+        "magyarazat": "Lakott területen kívül éjszaka és korlátozott látási viszonyoknál kötelező az úttesten, leállósávon és útpadkán tartózkodónak."
+      },
+      {
+        "szoveg": "Semmi különöset, ha a vészvillogó megy.",
+        "magyarazat": "A villogó nem mentesít a mellény alól."
+      },
+      {
+        "szoveg": "Csak zseblámpát kell vinned.",
+        "magyarazat": "A rendelet fényvisszaverő mellényt vagy ruházatot ír elő."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 21. § (12)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-020",
+    "tema": "autopalya",
+    "szoveg": "Az „Autópálya” tábla alatt távolságot látsz. Mit jelent?",
+    "valaszok": [
+      {
+        "szoveg": "Az autópálya ennyi távolságra kezdődik.",
+        "magyarazat": "Ez előjelzés, az autópálya a megadott távolságra kezdődik."
+      },
+      {
+        "szoveg": "Az autópálya ilyen hosszú.",
+        "magyarazat": "A kiegészítő tábla az előjelzett tábla távolságát adja meg."
+      },
+      {
+        "szoveg": "Ennyi távolságot kell tartanod az előtted haladótól.",
+        "magyarazat": "A követési távolságot külön tilalmi tábla adja meg."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 11. § (3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  }
+]

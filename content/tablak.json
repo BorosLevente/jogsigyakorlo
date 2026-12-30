@@ -1052,5 +1052,311 @@
       "licenc": "szabadon felhasználható (CC0)",
       "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
     }
+  },
+  {
+    "id": "atjaro-kezdete",
+    "abra": "98–99",
+    "nev": "Vasúti átjáró kezdete",
+    "csoport": "veszély",
+    "jelentes": "A vasúti átjáró kezdetét jelzi. Ha meg kell állni, a jelzés vagy a megállás vonala előtt kell.",
+    "hataly": "A vasúti átjáróra vonatkozik, amelynél áll.",
+    "jogszabalyhely": "KRESZ 16. § (4) a); 39. § (3)",
+    "kep": "tablak/atjaro-kezdete.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 98–99. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "tobbvaganyu-atjaro",
+    "abra": "99/a",
+    "nev": "Két- vagy többvágányú vasúti átjáró kezdete",
+    "csoport": "veszély",
+    "jelentes": "Olyan vasúti átjáró kezdetét jelzi, amelyben két vagy több vágány van. Az első vonat mögött másik is jöhet.",
+    "hataly": "A vasúti átjáróra vonatkozik, amelynél áll.",
+    "jogszabalyhely": "KRESZ 16. § (4) a); 39. § (3)",
+    "kep": "tablak/tobbvaganyu-atjaro.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 99/a. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "atjaro-elojelzo",
+    "abra": "100",
+    "nev": "Vasúti átjárót előjelző tábla (háromsávos)",
+    "csoport": "veszély",
+    "jelentes": "Vasúti átjáróhoz közeledsz. Utána kétsávos, majd egysávos tábla következik, amelyek három egyenlő részre osztják az utat.",
+    "hataly": "A veszélyt jelző táblától a vasúti átjáróig tartó szakaszra utal. Nincs minden átjáró előtt.",
+    "jogszabalyhely": "KRESZ 16. § (4) b)",
+    "kep": "tablak/atjaro-elojelzo.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 100. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "terelovonal",
+    "abra": "–",
+    "nev": "Terelővonal",
+    "csoport": "útburkolati jel",
+    "jelentes": "A felezővonalat vagy a sávokat jelöli. Átléphető, de folyamatosan haladni rajta nem szabad.",
+    "hataly": "A jelölt helyen érvényes.",
+    "jogszabalyhely": "KRESZ 18. § (1) b)",
+    "kep": "tablak/terelovonal.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 18. §-ának szövege alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "zarovonal",
+    "abra": "–",
+    "nev": "Záróvonal",
+    "csoport": "útburkolati jel",
+    "jelentes": "Járművel sem átlépni, sem érinteni nem szabad.",
+    "hataly": "A jelölt helyen érvényes.",
+    "jogszabalyhely": "KRESZ 18. § (1) c)",
+    "kep": "tablak/zarovonal.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 18. §-ának szövege alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "zaro-terelo",
+    "abra": "–",
+    "nev": "Záróvonal mellette terelővonallal",
+    "csoport": "útburkolati jel",
+    "jelentes": "A terelővonal felőli oldalról előzéshez vagy bekanyarodáshoz átléphető, a záróvonal felől nem.",
+    "hataly": "A jelölt helyen érvényes.",
+    "jogszabalyhely": "KRESZ 18. § (1) c)",
+    "kep": "tablak/zaro-terelo.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 18. §-ának szövege alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "elsobbseg-haromszog",
+    "abra": "153",
+    "nev": "Elsőbbségadásra figyelmeztető jel",
+    "csoport": "útburkolati jel",
+    "jelentes": "Az „Elsőbbségadás kötelező” táblából eredő kötelezettségre hívja fel a figyelmet a megállás vonala előtt.",
+    "hataly": "A jelölt helyen érvényes.",
+    "jogszabalyhely": "KRESZ 18. § (1) h)",
+    "kep": "tablak/elsobbseg-haromszog.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 153. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "kotelezo-megallas-vonala",
+    "abra": "154",
+    "nev": "Kötelező megállás helyét jelző vonal",
+    "csoport": "útburkolati jel",
+    "jelentes": "A STOP tábla miatt itt kell megállni, akkor is, ha nem jön senki.",
+    "hataly": "A jelölt helyen érvényes.",
+    "jogszabalyhely": "KRESZ 18. § (1) i)",
+    "kep": "tablak/kotelezo-megallas-vonala.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 154. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "elojelzo-nyil",
+    "abra": "149",
+    "nev": "Előjelző nyíl",
+    "csoport": "útburkolati jel",
+    "jelentes": "A sávból a következő kereszteződésnél csak a nyíl irányába szabad továbbhaladni.",
+    "hataly": "A következő útkereszteződésig.",
+    "jogszabalyhely": "KRESZ 18. § (1) e)",
+    "kep": "tablak/elojelzo-nyil.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 149. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "terelonyil",
+    "abra": "151",
+    "nev": "Terelőnyíl",
+    "csoport": "útburkolati jel",
+    "jelentes": "A sávot a jelzett irányban el kell hagyni, a sávváltás szabályai szerint.",
+    "hataly": "A jelölt helyen érvényes.",
+    "jogszabalyhely": "KRESZ 18. § (1) f)",
+    "kep": "tablak/terelonyil.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 151. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "zebra-jel",
+    "abra": "152",
+    "nev": "Gyalogosátkelőhely",
+    "csoport": "útburkolati jel",
+    "jelentes": "Kijelölt gyalogosátkelőhely, az áthaladó gyalogosnak elsőbbsége van.",
+    "hataly": "A jelölt helyen érvényes.",
+    "jogszabalyhely": "KRESZ 18. § (1) g); 43. § (1)",
+    "kep": "tablak/zebra-jel.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 152. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "elzart-terulet",
+    "abra": "157",
+    "nev": "Járműforgalom elől elzárt terület",
+    "csoport": "útburkolati jel",
+    "jelentes": "A jelzett területre járművel ráhajtani tilos.",
+    "hataly": "A jelölt helyen érvényes.",
+    "jogszabalyhely": "KRESZ 18. § (1) k)",
+    "kep": "tablak/elzart-terulet.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 157. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "x-jel",
+    "abra": "158/j",
+    "nev": "X-jel",
+    "csoport": "útburkolati jel",
+    "jelentes": "A megjelölt területen várakozni tilos, például kapubejárat vagy tűzcsap miatt.",
+    "hataly": "A jelölt helyen érvényes.",
+    "jogszabalyhely": "KRESZ 18. § (1) s)",
+    "kep": "tablak/x-jel.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 158/j. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "megallasi-tilalom-vonal",
+    "abra": "–",
+    "nev": "Megállási tilalmat jelző vonal",
+    "csoport": "útburkolati jel",
+    "jelentes": "Az úttest vagy a járda szélén futó folytonos sárga vonal megállási tilalomra hívja fel a figyelmet.",
+    "hataly": "A vonal mentén.",
+    "jogszabalyhely": "KRESZ 18. § (1) m), (2) b)",
+    "kep": "tablak/megallasi-tilalom-vonal.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 18. §-ának szövege alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "varakozasi-tilalom-vonal",
+    "abra": "–",
+    "nev": "Várakozási tilalmat jelző vonal",
+    "csoport": "útburkolati jel",
+    "jelentes": "Az úttest vagy a járda szélén futó szaggatott sárga vonal várakozási tilalomra hívja fel a figyelmet.",
+    "hataly": "A vonal mentén.",
+    "jogszabalyhely": "KRESZ 18. § (1) n), (2) b)",
+    "kep": "tablak/varakozasi-tilalom-vonal.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 18. §-ának szövege alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "busz-sav",
+    "abra": "–",
+    "nev": "Autóbusz forgalmi sáv",
+    "csoport": "útburkolati jel",
+    "jelentes": "A sávban csak a rendeletben felsorolt járművek haladhatnak. Más jármű csak keresztezheti, vagy kanyarodásra készülve hajthat rá.",
+    "hataly": "A megjelölt forgalmi sávra vonatkozik.",
+    "jogszabalyhely": "KRESZ 18. § (1) d); 36. § (8)",
+    "kep": "tablak/busz-sav.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 18. §-ának szövege alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "sarga-racs",
+    "abra": "158/e",
+    "nev": "Különösen veszélyes hely",
+    "csoport": "útburkolati jel",
+    "jelentes": "Különösen veszélyes helyre, elsősorban vasúti átjáróra vagy kereszteződésre hívja fel a figyelmet.",
+    "hataly": "A jelölt helyen érvényes.",
+    "jogszabalyhely": "KRESZ 18. § (3)",
+    "kep": "tablak/sarga-racs.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 158/e. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "kerekpar-nyom",
+    "abra": "158/k",
+    "nev": "Kerékpáros nyom",
+    "csoport": "útburkolati jel",
+    "jelentes": "A kerékpárosoknak ajánlott útfelületet jelzi. Fokozottan számítani kell rájuk.",
+    "hataly": "A jelölt helyen érvényes.",
+    "jogszabalyhely": "KRESZ 18. § (9)",
+    "kep": "tablak/kerekpar-nyom.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 158/k. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
   }
 ]

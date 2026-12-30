@@ -1,0 +1,530 @@
+[
+  {
+    "id": "vezetes-001",
+    "tema": "vezetes",
+    "szoveg": "Mennyi alkohol lehet az autóvezető szervezetében?",
+    "valaszok": [
+      {
+        "szoveg": "Semennyi.",
+        "magyarazat": "Szeszes ital fogyasztásából származó alkohol nem lehet a szervezetében."
+      },
+      {
+        "szoveg": "Egy pohár sörnek megfelelő mennyiség.",
+        "magyarazat": "Magyarországon nincs megengedett mennyiség."
+      },
+      {
+        "szoveg": "Amennyivel még jól érzi magát.",
+        "magyarazat": "A közérzet nem számít, a szabály zéró tolerancia."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 4. § (1) c)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vezetes-002",
+    "tema": "vezetes",
+    "szoveg": "Olyan gyógyszert szedsz, amelyik álmosít és rontja a figyelmet. Vezethetsz?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, amíg a hatása rontja a vezetési képességedet.",
+        "magyarazat": "Vezetési képességre hátrányosan ható szer alatt vezetni tilos. Kérdezd meg az orvost vagy a gyógyszerészt."
+      },
+      {
+        "szoveg": "Igen, mert orvos írta fel.",
+        "magyarazat": "A recept nem mentesít."
+      },
+      {
+        "szoveg": "Igen, ha közben kávét iszol.",
+        "magyarazat": "A kávé nem szünteti meg a szer hatását."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 4. § (1) b)–c)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vezetes-003",
+    "tema": "vezetes",
+    "szoveg": "Egy ismerősöd ivott, és elkérné az autódat. Odaadhatod?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, az autót ilyen állapotú embernek átengedni tilos.",
+        "magyarazat": "Az üzemben tartó és a vezető is felel azért, kinek adja át a járművet."
+      },
+      {
+        "szoveg": "Igen, mert ő felel magáért.",
+        "magyarazat": "A rendelet az átengedést is tiltja."
+      },
+      {
+        "szoveg": "Igen, ha csak a szomszéd utcáig megy.",
+        "magyarazat": "A távolság nem számít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 4. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vezetes-004",
+    "tema": "vezetes",
+    "szoveg": "Autóvezetés közben kézbe vett telefonon beszélnél. Szabad?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, menet közben kézben tartott mobil nem használható.",
+        "magyarazat": "Kihangosítva is elvonja a figyelmet, ezért inkább állj meg szabályos helyen."
+      },
+      {
+        "szoveg": "Igen, lakott területen kívül.",
+        "magyarazat": "A tilalom mindenhol érvényes."
+      },
+      {
+        "szoveg": "Igen, legfeljebb egy percig.",
+        "magyarazat": "Időkorlát nem teszi szabályossá."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 3. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vezetes-005",
+    "tema": "vezetes",
+    "szoveg": "Éjszaka tompított fénnyel haladsz kivilágítatlan úton. Hogyan választod meg a sebességet?",
+    "valaszok": [
+      {
+        "szoveg": "Úgy, hogy a belátott távolságon belül meg tudj állni.",
+        "magyarazat": "Ha csak 40 métert látsz, annyin belül kell tudnod megállni."
+      },
+      {
+        "szoveg": "A megengedett legnagyobb sebességgel, mert üres az út.",
+        "magyarazat": "A sebességhatár csak felső korlát."
+      },
+      {
+        "szoveg": "Az előtted haladóval azonos sebességgel, közvetlenül mögötte.",
+        "magyarazat": "A követési távolságot is tartani kell."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 26. § (4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vezetes-006",
+    "tema": "vezetes",
+    "szoveg": "Mihez kell igazítanod a vezetést?",
+    "valaszok": [
+      {
+        "szoveg": "A forgalomhoz, az időjáráshoz, a látáshoz, az úthoz, a járműhöz, az utasokhoz és a rakományhoz.",
+        "magyarazat": "A rendelet ezeket együtt sorolja fel."
+      },
+      {
+        "szoveg": "Csak a sebességhatárhoz.",
+        "magyarazat": "A sebességhatár csak a felső korlát."
+      },
+      {
+        "szoveg": "Csak a mögötted haladók elvárásához.",
+        "magyarazat": "Mások türelmetlensége nem ok a kockázatra."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 25. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vezetes-007",
+    "tema": "vezetes",
+    "szoveg": "Mi alapján választod meg a követési távolságot autóval?",
+    "valaszok": [
+      {
+        "szoveg": "Az előtted haladó hirtelen fékezésekor is meg tudj állni mögötte.",
+        "magyarazat": "Esőben, hóban és nagyobb sebességnél ehhez nagyobb távolság kell."
+      },
+      {
+        "szoveg": "Mindig pontosan egy autóhossz.",
+        "magyarazat": "Ez a legtöbb sebességnél kevés."
+      },
+      {
+        "szoveg": "Amennyi mellett senki sem sorol be eléd.",
+        "magyarazat": "A besorolók miatt nem csökkenthető a távolság."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 27. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vezetes-008",
+    "tema": "vezetes",
+    "szoveg": "Az úttesten bizonytalanul, botladozva közlekedő idős embert látsz. Mi a helyes?",
+    "valaszok": [
+      {
+        "szoveg": "Lassítasz, és fokozottan ügyelsz rá, szükség esetén megállsz.",
+        "magyarazat": "A saját biztonságára felismerhetően ügyelni nem képes személyt fokozottan védeni kell."
+      },
+      {
+        "szoveg": "Dudálsz, és tartod a sebességet.",
+        "magyarazat": "A dudálás megijesztheti, a balesetveszélyt nem szünteti meg."
+      },
+      {
+        "szoveg": "Gyorsan elhaladsz mellette.",
+        "magyarazat": "A gyorsítás növeli a veszélyt."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 43. § (4) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vezetes-009",
+    "tema": "vezetes",
+    "szoveg": "Mikor használhatsz dudát lakott területen?",
+    "valaszok": [
+      {
+        "szoveg": "Csak balesetveszélykor, a baleset megelőzésére.",
+        "magyarazat": "Lakott területen kívül előzési szándék jelzésére is használható."
+      },
+      {
+        "szoveg": "Köszönésre és türelmetlenség jelzésére.",
+        "magyarazat": "Ezek nem megengedett célok."
+      },
+      {
+        "szoveg": "Bármikor nappal.",
+        "magyarazat": "A napszak nem számít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 30. §",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vezetes-010",
+    "tema": "vezetes",
+    "szoveg": "Balesetet szenvedtél, az utasod megsérült. Mi az első kötelességed?",
+    "valaszok": [
+      {
+        "szoveg": "Azonnal megállsz, segítesz, és mindent megteszel a további balesetek elkerüléséért.",
+        "magyarazat": "A helyszínt biztosítani és a sérültnek segítséget nyújtani kell."
+      },
+      {
+        "szoveg": "Félrehúzódsz, és felhívod a biztosítódat.",
+        "magyarazat": "Előbb a sérült és a helyszín biztonsága a fontos."
+      },
+      {
+        "szoveg": "Lefényképezed az autókat, és továbbmész.",
+        "magyarazat": "Személyi sérülésnél a helyszínt csak rendőri engedéllyel lehet elhagyni."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 58. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vezetes-011",
+    "tema": "vezetes",
+    "szoveg": "Személyi sérüléses baleset történt. Mikor hagyhatod el a helyszínt?",
+    "valaszok": [
+      {
+        "szoveg": "Csak az intézkedő rendőr engedélyével.",
+        "magyarazat": "A rendőrséget haladéktalanul értesíteni kell, és a nyomokat lehetőség szerint meg kell őrizni."
+      },
+      {
+        "szoveg": "Ha adatot cseréltetek.",
+        "magyarazat": "Az adatcsere csak a sérülés nélküli esetben elég."
+      },
+      {
+        "szoveg": "Ha a mentő elvitte a sérültet.",
+        "magyarazat": "A mentő távozása nem ad engedélyt."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 58. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vezetes-012",
+    "tema": "vezetes",
+    "szoveg": "Parkoláskor megkarcoltál egy autót, a tulajdonosa nincs ott. Mit teszel?",
+    "valaszok": [
+      {
+        "szoveg": "Otthagyod a személyi adataidat és a biztosítód nevét.",
+        "magyarazat": "Emellett a biztosítónak is be kell jelenteni a kárt."
+      },
+      {
+        "szoveg": "Elmész, mert senki sem sérült meg.",
+        "magyarazat": "Az adatokat ilyenkor is hátra kell hagyni."
+      },
+      {
+        "szoveg": "Csak annyit írsz, hogy bocsánat.",
+        "magyarazat": "A személyi adatok és a biztosító neve kötelező."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 58. § (3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vezetes-013",
+    "tema": "vezetes",
+    "szoveg": "Nem voltál részese egy személyi sérüléses balesetnek, csak odaértél. Van kötelességed?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, a tőled elvárható segítséget meg kell adnod.",
+        "magyarazat": "Az elsősegélycsomagodat is használnod vagy átadnod kell."
+      },
+      {
+        "szoveg": "Nincs, a balesetben részt vevők dolga.",
+        "magyarazat": "A rendelet a nem érintett vezetőket is kötelezi."
+      },
+      {
+        "szoveg": "Csak akkor, ha orvos vagy.",
+        "magyarazat": "Mindenkitől a tőle elvárható segítség kell."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 58. § (5)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vezetes-014",
+    "tema": "vezetes",
+    "szoveg": "Baleset után rendőrre vártok. Ihatsz egy sört a várakozás alatt?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, a rendőri intézkedésig szeszes italt fogyasztani tilos.",
+        "magyarazat": "A tilalom a balesetben érintett vezetőre vonatkozik."
+      },
+      {
+        "szoveg": "Igen, mert már nem vezetsz.",
+        "magyarazat": "Az intézkedés végéig tilos."
+      },
+      {
+        "szoveg": "Igen, ha nem te okoztad.",
+        "magyarazat": "A tilalom az okozástól független."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 58. § (4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vezetes-015",
+    "tema": "vezetes",
+    "szoveg": "Mögötted szirénázó, kék fénnyel haladó mentő közeledik. Mi a teendőd?",
+    "valaszok": [
+      {
+        "szoveg": "Félrehúzódsz, és ha kell, megállsz, hogy továbbhaladhasson.",
+        "magyarazat": "Minden helyzetben elsőbbséget kell adni neki."
+      },
+      {
+        "szoveg": "Gyorsítasz, hogy ne tartsd fel.",
+        "magyarazat": "Ezzel új veszélyhelyzetet okozhatsz."
+      },
+      {
+        "szoveg": "Azonnal satufékkel megállsz a sávodban.",
+        "magyarazat": "A hirtelen fékezés balesetet okozhat, és elállod az útját."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 42. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vezetes-016",
+    "tema": "vezetes",
+    "szoveg": "Zöld a lámpa, de a kereszteződés túloldalán áll a sor. Behajtasz?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, ha előreláthatólag nem tudod elhagyni a kereszteződést a zöld alatt.",
+        "magyarazat": "Így nem zárod el a keresztforgalmat."
+      },
+      {
+        "szoveg": "Igen, mert zöld jelzésed van.",
+        "magyarazat": "A zöld sem jogosít behajtásra, ha beragadnál."
+      },
+      {
+        "szoveg": "Igen, ha mögötted dudálnak.",
+        "magyarazat": "Mások türelmetlensége nem változtat a szabályon."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 9. § (7)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vezetes-017",
+    "tema": "vezetes",
+    "szoveg": "Mit kell vezetés közben magadnál tartanod főszabály szerint?",
+    "valaszok": [
+      {
+        "szoveg": "A jármű hatósági engedélyét.",
+        "magyarazat": "Jogszabály ettől eltérően is rendelkezhet. A külföldön kiállított vezetői engedélyt is magadnál kell tartani."
+      },
+      {
+        "szoveg": "Az adásvételi szerződést.",
+        "magyarazat": "Ezt a rendelet nem írja elő."
+      },
+      {
+        "szoveg": "Az utolsó szervizszámlát.",
+        "magyarazat": "Ez nem kötelező okmány."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 5. § (4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vezetes-018",
+    "tema": "vezetes",
+    "szoveg": "50 km/órával haladsz. Kb. mekkora utat teszel meg 1 másodperc alatt, amíg csak reagálsz?",
+    "valaszok": [
+      {
+        "szoveg": "Kb. 14 métert",
+        "magyarazat": "50 km/óra osztva 3,6-del: 13,9 méter másodpercenként."
+      },
+      {
+        "szoveg": "Kb. 5 métert",
+        "magyarazat": "Ennyi 18 km/óránál lenne."
+      },
+      {
+        "szoveg": "Kb. 50 métert",
+        "magyarazat": "Ennyi 180 km/óránál lenne."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: A járművezetés emberi tényezői",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "vezetes-019",
+    "tema": "vezetes",
+    "szoveg": "Kétszeresére növeled a sebességed. Azonos lassulás mellett hogyan változik a fékút?",
+    "valaszok": [
+      {
+        "szoveg": "Kb. a négyszeresére nő.",
+        "magyarazat": "A fékút a sebesség négyzetével arányos."
+      },
+      {
+        "szoveg": "A kétszeresére nő.",
+        "magyarazat": "A reakcióút nő kétszeresére, a fékút ennél jobban."
+      },
+      {
+        "szoveg": "Nem változik, csak a reakcióidő nő.",
+        "magyarazat": "A fékút a sebességgel erősen nő."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: A jármű és az út kapcsolata",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "vezetes-020",
+    "tema": "vezetes",
+    "szoveg": "Hosszú úton egyre nehezebben tartod nyitva a szemed. Mi a leghelyesebb?",
+    "valaszok": [
+      {
+        "szoveg": "Szabályos helyen megállsz és pihensz.",
+        "magyarazat": "A fáradtságot csak pihenés szünteti meg."
+      },
+      {
+        "szoveg": "Lehúzod az ablakot, és gyorsabban mész, hogy hamarabb odaérj.",
+        "magyarazat": "A friss levegő rövid ideig hat, a gyorsítás növeli a kockázatot."
+      },
+      {
+        "szoveg": "Felhangosítod a zenét, és továbbmész.",
+        "magyarazat": "A hangos zene nem pótolja a pihenést."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: A járművezetés emberi tényezői",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "vezetes-021",
+    "tema": "vezetes",
+    "szoveg": "Vízen futás közben úgy érzed, elvesztetted a tapadást. Mit teszel?",
+    "valaszok": [
+      {
+        "szoveg": "Finoman leveszed a lábad a gázról, és egyenesen tartod a kormányt.",
+        "magyarazat": "A sebesség csökkenésével a kerekek újra tapadhatnak. A hirtelen mozdulat megcsúszást okozhat."
+      },
+      {
+        "szoveg": "Erősen fékezel, és elrántod a kormányt.",
+        "magyarazat": "Így a tapadás visszatértekor megpördülhet az autó."
+      },
+      {
+        "szoveg": "Gyorsítasz, hogy átjuss a vízen.",
+        "magyarazat": "A nagyobb sebesség növeli a vízen futást."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: A jármű és az út kapcsolata",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "vezetes-022",
+    "tema": "vezetes",
+    "szoveg": "Melyik vezetési mód fogyaszt kevesebb üzemanyagot?",
+    "valaszok": [
+      {
+        "szoveg": "Előrelátó, egyenletes haladás kevés gyorsítással és fékezéssel.",
+        "magyarazat": "A fékezéskor elvész a gyorsításra használt energia."
+      },
+      {
+        "szoveg": "Gyakori erős gyorsítás és fékezés.",
+        "magyarazat": "Ez növeli a fogyasztást."
+      },
+      {
+        "szoveg": "Mindig a legalacsonyabb sebességfokozatban haladás.",
+        "magyarazat": "A magas fordulat növeli a fogyasztást."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Tüzelőanyag (üzemanyag) takarékosság",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  }
+]

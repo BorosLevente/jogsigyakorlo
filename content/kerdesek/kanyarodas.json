@@ -1,0 +1,497 @@
+[
+  {
+    "id": "kanyarodas-001",
+    "tema": "kanyarodas",
+    "szoveg": "Jobbra kanyarodnál, sávjelölés nincs. Hová sorolsz be a kereszteződés előtt?",
+    "valaszok": [
+      {
+        "szoveg": "Az úttest jobb szélére.",
+        "magyarazat": "Útburkolati jel nélkül jobbra kanyarodáshoz a jobb szélre kell húzódni."
+      },
+      {
+        "szoveg": "A felezővonal mellé.",
+        "magyarazat": "Oda balra kanyarodáshoz kell besorolni."
+      },
+      {
+        "szoveg": "Bárhová, ha jelzel.",
+        "magyarazat": "Az irányjelzés mellett a besorolás is kötelező."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 31. § (1) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-002",
+    "tema": "kanyarodas",
+    "szoveg": "Kétirányú, osztatlan úton balra kanyarodnál, sávjelölés nincs. Hová sorolsz be?",
+    "valaszok": [
+      {
+        "szoveg": "Az úttest felezővonala mellé.",
+        "magyarazat": "Osztottpályás vagy egyirányú úton viszont a bal szélre kellene."
+      },
+      {
+        "szoveg": "Az úttest jobb szélére.",
+        "magyarazat": "Oda jobbra kanyarodáshoz sorolsz."
+      },
+      {
+        "szoveg": "Az úttest bal szélére.",
+        "magyarazat": "Ez csak egyirányú és osztottpályás úton helyes."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 31. § (1) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-003",
+    "tema": "kanyarodas",
+    "szoveg": "Ezen az úton haladsz, sávjelölés nincs. Balra kanyarodnál. Hová sorolsz be?",
+    "kep": {
+      "tabla": "egyiranyu"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Az úttest bal szélére.",
+        "magyarazat": "Egyirányú úton nincs szembejövő forgalom, ezért a bal szélre kell húzódni."
+      },
+      {
+        "szoveg": "Az úttest közepére.",
+        "magyarazat": "A felezővonal mellé kétirányú úton kell sorolni."
+      },
+      {
+        "szoveg": "Az úttest jobb szélére, hogy nagy ívben fordulj.",
+        "magyarazat": "A jobb szélről mások útját kereszteznéd."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 31. § (1) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-004",
+    "tema": "kanyarodas",
+    "szoveg": "Milyen ívben kell bekanyarodni, ha jelzés mást nem mutat?",
+    "valaszok": [
+      {
+        "szoveg": "Jobbra kis ívben, balra nagy ívben.",
+        "magyarazat": "Így a jármű a bekanyarodás után a jobb oldalon marad."
+      },
+      {
+        "szoveg": "Jobbra nagy ívben, balra kis ívben.",
+        "magyarazat": "Így a kanyarodás a szembejövő oldalra vinne."
+      },
+      {
+        "szoveg": "Mindkét irányba kis ívben.",
+        "magyarazat": "Balra kis ívben a szembejövők sávjába hajtanál."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 31. § (3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-005",
+    "tema": "kanyarodas",
+    "szoveg": "Balra kanyarodsz, a szembejövő autó egyenesen halad. Mit teszel?",
+    "kep": {
+      "helyzet": "balra-szembol"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Elsőbbséget adsz a szembejövőnek.",
+        "magyarazat": "Balra kanyarodva a szemből egyenesen haladó és a jobbra kanyarodó járműnek is elsőbbséget kell adni."
+      },
+      {
+        "szoveg": "Te haladsz először, mert balra jelzel.",
+        "magyarazat": "Az irányjelzés nem ad elsőbbséget."
+      },
+      {
+        "szoveg": "Az halad először, aki előbb ért oda.",
+        "magyarazat": "Az érkezési sorrend nem számít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 31. § (5) c)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-006",
+    "tema": "kanyarodas",
+    "szoveg": "Balra kanyarodsz. Szemből egy autó jobbra, ugyanabba az utcába kanyarodik. Kinek van elsőbbsége?",
+    "valaszok": [
+      {
+        "szoveg": "A szembejövő, jobbra kanyarodó autónak.",
+        "magyarazat": "A balra kanyarodó a szemből érkező jobbra kanyarodónak is elsőbbséget ad."
+      },
+      {
+        "szoveg": "Neked, mert te is kanyarodsz, és nagyobb ívben haladsz.",
+        "magyarazat": "Az ív nagysága nem befolyásolja az elsőbbséget."
+      },
+      {
+        "szoveg": "Egyikőtöknek sem, egyszerre fordulhattok be.",
+        "magyarazat": "A rendelet a balra kanyarodót kötelezi elsőbbségadásra."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 31. § (5) c)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-007",
+    "tema": "kanyarodas",
+    "szoveg": "Jobbra kanyarodsz, melletted jobbra kerékpársáv fut, rajta egyenesen haladó kerékpáros érkezik. Kinek van elsőbbsége?",
+    "valaszok": [
+      {
+        "szoveg": "A kerékpárosnak.",
+        "magyarazat": "Jobbra kanyarodva a kerékpársávon érkező járműnek elsőbbséget kell adni. Nézz a jobb tükörbe és a holttérbe."
+      },
+      {
+        "szoveg": "Neked, mert te az úttesten haladsz.",
+        "magyarazat": "A kerékpársáv is az úttest része."
+      },
+      {
+        "szoveg": "Neked, ha előbb jeleztél.",
+        "magyarazat": "Az irányjelzés nem ad elsőbbséget."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 31. § (5) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-008",
+    "tema": "kanyarodas",
+    "szoveg": "Balra kanyarodsz. Az úttest bal oldala mellett kerékpárút fut, rajta kerékpáros közeledik a kereszteződéshez. Kinek van elsőbbsége?",
+    "valaszok": [
+      {
+        "szoveg": "A kerékpárosnak.",
+        "magyarazat": "Balra kanyarodva az attól balra eső kerékpárúton érkezőnek elsőbbséget kell adni."
+      },
+      {
+        "szoveg": "Neked, mert a kerékpárút nem az úttest része.",
+        "magyarazat": "A rendelet kifejezetten említi az úttest melletti kerékpárutat."
+      },
+      {
+        "szoveg": "Annak, aki jobbról érkezik.",
+        "magyarazat": "Itt a bekanyarodás külön szabálya érvényes."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 31. § (5) c)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-009",
+    "tema": "kanyarodas",
+    "szoveg": "Mikor kezded és meddig adod az irányjelzést kanyarodáskor?",
+    "valaszok": [
+      {
+        "szoveg": "Kellő időben a művelet előtt, a befejezéséig folyamatosan.",
+        "magyarazat": "Az irányjelzésnek a művelet végéig folyamatosnak kell lennie."
+      },
+      {
+        "szoveg": "A kanyarodás megkezdésekor, két villanásig.",
+        "magyarazat": "Ez késői és túl rövid."
+      },
+      {
+        "szoveg": "Csak akkor, ha jön valaki.",
+        "magyarazat": "Az irányjelzés nem függ a forgalomtól."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 29. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-010",
+    "tema": "kanyarodas",
+    "szoveg": "Mikor kell indexelned a körforgalomnál?",
+    "kep": {
+      "tabla": "korforgalom"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A körforgalomból való kihajtáskor.",
+        "magyarazat": "A körforgalmú útra való behajtást nem kell jelezni, a letérést igen."
+      },
+      {
+        "szoveg": "Csak a behajtáskor.",
+        "magyarazat": "A behajtás kivételt képez az irányjelzés alól."
+      },
+      {
+        "szoveg": "Sem behajtáskor, sem kihajtáskor.",
+        "magyarazat": "A letérést irányjelzéssel jelezni kell."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 29. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-011",
+    "tema": "kanyarodas",
+    "szoveg": "Merre haladsz a körforgalomban?",
+    "kep": {
+      "tabla": "korforgalom"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Úgy, hogy a közép a bal oldaladon legyen.",
+        "magyarazat": "Az út által körbezárt terület a vezetőtől balra esik."
+      },
+      {
+        "szoveg": "Úgy, hogy a közép a jobb oldaladon legyen.",
+        "magyarazat": "Így a forgalommal szemben haladnál."
+      },
+      {
+        "szoveg": "Bármelyik irányban, a rövidebb úton.",
+        "magyarazat": "A körforgalom egyirányú."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 13. § (1) c)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-012",
+    "tema": "kanyarodas",
+    "szoveg": "Melyik helyen tilos megfordulni?",
+    "valaszok": [
+      {
+        "szoveg": "Vasúti átjáróban",
+        "magyarazat": "Megfordulni tilos autópályán, autóúton, vasúti átjáróban, egyirányú és körforgalmú úton is."
+      },
+      {
+        "szoveg": "Lakott területen lévő kétirányú úton",
+        "magyarazat": "Itt meg szabad fordulni, ha nem akadályozol másokat, és jelzés nem tiltja."
+      },
+      {
+        "szoveg": "Lakott területen kívüli kétirányú mellékúton",
+        "magyarazat": "Önmagában ez nem tiltott hely."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 33. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-013",
+    "tema": "kanyarodas",
+    "szoveg": "Beállsz egy várakozóhelyre, ehhez kicsit hátra kell tolatnod, és rövid ideig feltartasz egy autót. Szabályos?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, ha senkit sem veszélyeztetsz.",
+        "magyarazat": "A beálláshoz szükséges hátramenet rövid ideig akadályozhatja a járműforgalmat."
+      },
+      {
+        "szoveg": "Nem, tolatással soha nem akadályozhatsz senkit.",
+        "magyarazat": "A beállás kivétel, veszélyeztetés nélkül megengedett."
+      },
+      {
+        "szoveg": "Igen, és a mögötted lévőnek kötelező hátratolatnia.",
+        "magyarazat": "Ilyen kötelezettség nincs."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 33. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-014",
+    "tema": "kanyarodas",
+    "szoveg": "Ezen az úton túlmentél a keresett házon. Visszatolathatsz 50 métert?",
+    "kep": {
+      "tabla": "egyiranyu"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem, itt csak a beálláshoz szükséges tolatás megengedett.",
+        "magyarazat": "Egyirányú úton hátramenet csak az úttest széléhez vagy várakozóhelyre való beálláshoz végezhető."
+      },
+      {
+        "szoveg": "Igen, mert a jármű eleje a menetirányba néz.",
+        "magyarazat": "A tolatás ettől még tilos."
+      },
+      {
+        "szoveg": "Igen, ha bekapcsolod a vészvillogót.",
+        "magyarazat": "A villogó nem teszi szabályossá."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 33. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-015",
+    "tema": "kanyarodas",
+    "szoveg": "A biztonság miatt irányító személyre van szükséged a tolatáshoz. Hol álljon?",
+    "valaszok": [
+      {
+        "szoveg": "Ahol folyamatosan látja a jármű mögötti területet, és kapcsolatban van veled.",
+        "magyarazat": "A rendelet mindkét feltételt előírja."
+      },
+      {
+        "szoveg": "Közvetlenül a jármű mögött, takarásban.",
+        "magyarazat": "Így elveszíted vele a kapcsolatot, és veszélyben van."
+      },
+      {
+        "szoveg": "Az autóban, melletted ülve.",
+        "magyarazat": "Onnan nem látja folyamatosan a jármű mögötti területet."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 33. § (3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-016",
+    "tema": "kanyarodas",
+    "szoveg": "Keskeny úton nem fértek el egymás mellett a szembejövővel. Kinek kell hátratolatnia?",
+    "valaszok": [
+      {
+        "szoveg": "Annak, aki könnyebben meg tudja tenni.",
+        "magyarazat": "A járművek adottságait és a körülményeket kell figyelembe venni."
+      },
+      {
+        "szoveg": "Mindig annak, aki lefelé halad.",
+        "magyarazat": "A rendelet nem ad ilyen általános szabályt."
+      },
+      {
+        "szoveg": "Mindig a kisebb járműnek.",
+        "magyarazat": "Nem a méret, hanem a könnyebb végrehajthatóság dönt."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 32. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-017",
+    "tema": "kanyarodas",
+    "szoveg": "Egysávos irányokkal rendelkező úton balra kanyarodnál. Miről kell még meggyőződnöd a szembejövőkön kívül?",
+    "valaszok": [
+      {
+        "szoveg": "Arról, hogy balról nem kezdték-e már meg az előzésedet.",
+        "magyarazat": "Nézz a bal tükörbe és a holttérbe a kanyarodás előtt."
+      },
+      {
+        "szoveg": "Arról, hogy a mögötted lévő is balra kanyarodik-e.",
+        "magyarazat": "Ezt a rendelet nem írja elő."
+      },
+      {
+        "szoveg": "Arról, hogy működik-e a jobb oldali index.",
+        "magyarazat": "Ennek itt nincs szerepe."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 31. § (6)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-018",
+    "tema": "kanyarodas",
+    "szoveg": "Balra kanyarodsz, és veled azonos irányból villamos érkezik, egyenesen halad tovább. Kinek van elsőbbsége?",
+    "valaszok": [
+      {
+        "szoveg": "A villamosnak.",
+        "magyarazat": "Bekanyarodáskor az azonos irányból érkező villamosnak elsőbbséget kell adni."
+      },
+      {
+        "szoveg": "Neked, mert előtte vagy.",
+        "magyarazat": "Kanyarodva keresztezed a villamos útját, ezért te adsz elsőbbséget."
+      },
+      {
+        "szoveg": "Neked, ha jelzel.",
+        "magyarazat": "Az irányjelzés nem ad elsőbbséget."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 31. § (5) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-019",
+    "tema": "kanyarodas",
+    "szoveg": "Két sáv vezet a körforgalomhoz, besorolást jelző tábla és nyíl nincs. Az első kijáratnál kihajtanál. Melyik sávból hajtasz be?",
+    "valaszok": [
+      {
+        "szoveg": "A jobb szélső sávból.",
+        "magyarazat": "Aki az első kihajtási lehetőségnél letér, annak a jobb szélső sávból kell bekanyarodnia."
+      },
+      {
+        "szoveg": "A bal szélső sávból.",
+        "magyarazat": "Onnan kihajtáskor kereszteznéd a külső sávot."
+      },
+      {
+        "szoveg": "Bármelyikből.",
+        "magyarazat": "Az első kijáratnál való letéréshez a rendelet meghatározza a sávot."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 36. § (10)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-020",
+    "tema": "kanyarodas",
+    "szoveg": "A lámpa piros, mellette a kiegészítő lámpa jobbra mutató zöld nyilat ad. Jobbra kanyarodhatsz?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, a nyíl irányában továbbhaladhatsz.",
+        "magyarazat": "A kiegészítő zöld nyíl a lámpa más jelzésétől függetlenül szabad utat ad. Az áthaladó gyalogosnak elsőbbsége van."
+      },
+      {
+        "szoveg": "Nem, a piros minden irányban tilt.",
+        "magyarazat": "A kiegészítő zöld nyíl a jelzett irányban engedi a továbbhaladást."
+      },
+      {
+        "szoveg": "Csak akkor, ha előbb megállsz.",
+        "magyarazat": "A megállást ilyenkor a rendelet nem írja elő."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 9. § (5)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  }
+]

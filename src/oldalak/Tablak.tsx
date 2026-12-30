@@ -54,7 +54,7 @@ export function Tablak() {
       <section>
         <div className="sor allapot"><span>{index + 1}/{pakli.length}</span><button className="csendes" onClick={() => setPakli(null)}>Kilépés</button></div>
         <div className="kartya tanulo">
-          <img src={t.kep} alt={`KRESZ-tábla, ${t.abra}. ábra`} className={fordult ? 'kicsi' : ''} />
+          <img src={t.kep} alt={t.abra === "–" ? "Útburkolati jel" : `KRESZ-jelzés, ${t.abra}. ábra`} className={fordult ? 'kicsi' : ''} />
           {fordult && <Hatlap t={t} />}
         </div>
         {fordult ? (
@@ -108,7 +108,7 @@ function Hatlap({ t, nevNelkul }: { t: Tabla; nevNelkul?: boolean }) {
       {!nevNelkul && <h2>{t.nev}</h2>}
       <p><strong>Jelentés:</strong> {t.jelentes}</p>
       <p><strong>Hatály:</strong> {t.hataly}</p>
-      <p className="halvany">{t.jogszabalyhely}, {t.abra}. ábra</p>
+      <p className="halvany">{t.jogszabalyhely}{t.abra !== "–" && `, ${t.abra}. ábra`}</p>
     </div>
   );
 }

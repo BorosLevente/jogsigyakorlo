@@ -1,0 +1,485 @@
+[
+  {
+    "id": "kerekpar-001",
+    "tema": "kerekpar",
+    "szoveg": "Hogyan haladhatnak a kerékpárosok az úttesten, ha többen vannak?",
+    "valaszok": [
+      {
+        "szoveg": "Csak egy sorban.",
+        "magyarazat": "Az útpadkán, az úttesten és a járdán is egy sorban kell haladni."
+      },
+      {
+        "szoveg": "Legfeljebb kettesével egymás mellett.",
+        "magyarazat": "Egymás mellett haladni nem szabad."
+      },
+      {
+        "szoveg": "Tetszőlegesen, ha nem akadályoznak senkit.",
+        "magyarazat": "Az egysoros haladás mindig kötelező."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 54. § (3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-002",
+    "tema": "kerekpar",
+    "szoveg": "Lakott területen kívül, főútvonalon előtted halad egy kerékpáros, és balra szeretne menni. Mit kell tennie?",
+    "valaszok": [
+      {
+        "szoveg": "Leszáll, és tolva, gyalogosként megy át.",
+        "magyarazat": "Lakott területen kívül a főútvonalról kerékpárral balra kanyarodni tilos."
+      },
+      {
+        "szoveg": "Karral jelez, és a felezővonal mellé sorol.",
+        "magyarazat": "Itt a balra bekanyarodás tilos."
+      },
+      {
+        "szoveg": "Az úttest közepén megvárja, amíg átmehet.",
+        "magyarazat": "A balra kanyarodás itt kerékpárral nem engedett."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 54. § (4) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-003",
+    "tema": "kerekpar",
+    "szoveg": "Mit kell viselnie a kerékpárosnak éjszaka lakott területen kívül?",
+    "valaszok": [
+      {
+        "szoveg": "Kerékpáros fényvisszaverő mellényt vagy ruházatot.",
+        "magyarazat": "Emellett elöl fehér, hátul piros lámpa és fényvisszaverő is kell."
+      },
+      {
+        "szoveg": "Motorkerékpár-bukósisakot.",
+        "magyarazat": "A bukósisak a kerékpárosnak nem kötelező."
+      },
+      {
+        "szoveg": "Semmit, ha ég a lámpája.",
+        "magyarazat": "A lámpa mellett a mellény is kötelező."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 54. § (6) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-004",
+    "tema": "kerekpar",
+    "szoveg": "Milyen színű fényt kell adnia a kerékpár lámpáinak?",
+    "valaszok": [
+      {
+        "szoveg": "Elöl fehéret, hátul pirosat.",
+        "magyarazat": "A fény lehet folyamatos vagy villogó."
+      },
+      {
+        "szoveg": "Elöl sárgát, hátul fehéret.",
+        "magyarazat": "Hátrafelé piros fény kötelező."
+      },
+      {
+        "szoveg": "Elöl és hátul is pirosat.",
+        "magyarazat": "Előre fehér fény kell."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 54. § (6) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-005",
+    "tema": "kerekpar",
+    "szoveg": "Kerékpársáv fut a sávod mellett. Szabad autóval haladnod rajta?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, a kerékpársávon autóval nem haladhatsz.",
+        "magyarazat": "A sávot a párhuzamos közlekedésnél figyelmen kívül kell hagyni. Jobbra kanyarodáshoz jelzés engedheti az igénybevételét."
+      },
+      {
+        "szoveg": "Igen, ha nincs rajta kerékpáros.",
+        "magyarazat": "A sáv üresen sem használható haladásra."
+      },
+      {
+        "szoveg": "Igen, csúcsidőben.",
+        "magyarazat": "Ilyen kivétel nincs."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 25. § (3); 31. § (3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-006",
+    "tema": "kerekpar",
+    "szoveg": "Közlekedhetsz ezen az úton autóval?",
+    "kep": {
+      "tabla": "kerekparut"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem, a kerékpárút a kerékpároké.",
+        "magyarazat": "Lakott területen kívül kétkerekű segédmotoros is használhatja, autó soha."
+      },
+      {
+        "szoveg": "Igen, 30 km/óráig.",
+        "magyarazat": "A 30 km/óra az ott közlekedhető járművek határa."
+      },
+      {
+        "szoveg": "Igen, ha nincs mellette járda.",
+        "magyarazat": "A járdának nincs köze az autók behajtásához."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 13. § (1) e); 26. § (1) d/2.",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-007",
+    "tema": "kerekpar",
+    "szoveg": "Hány éves kortól közlekedhet valaki kis teljesítményű motoros rollerrel?",
+    "valaszok": [
+      {
+        "szoveg": "14 éves kortól",
+        "magyarazat": "A nagy teljesítményű motoros rollernél 16 év a határ."
+      },
+      {
+        "szoveg": "12 éves kortól",
+        "magyarazat": "A 12 év a főútvonalon kerékpározás határa."
+      },
+      {
+        "szoveg": "18 éves kortól",
+        "magyarazat": "A 18 év a sisakviselésnél számít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 54/A. § (3); 54/B. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-008",
+    "tema": "kerekpar",
+    "szoveg": "Mennyivel haladhat legfeljebb egy saját, kis teljesítményű motoros roller?",
+    "valaszok": [
+      {
+        "szoveg": "25 km/órával",
+        "magyarazat": "Az alkalmazáson át bérelt rollerre 20 km/óra a határ."
+      },
+      {
+        "szoveg": "40 km/órával",
+        "magyarazat": "Ennyivel a lakott területi kerékpáros haladhat."
+      },
+      {
+        "szoveg": "10 km/órával",
+        "magyarazat": "Ennyi a járdán kerékpározók határa."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 54/A. § (4) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-009",
+    "tema": "kerekpar",
+    "szoveg": "Alkalmazáson keresztül bérelt motoros rollerrel mész. Mennyi a megengedett legnagyobb sebességed?",
+    "valaszok": [
+      {
+        "szoveg": "20 km/óra",
+        "magyarazat": "A digitális platformon bérelt rollerre alacsonyabb határ érvényes."
+      },
+      {
+        "szoveg": "25 km/óra",
+        "magyarazat": "Ez a nem bérelt, kis teljesítményű roller határa."
+      },
+      {
+        "szoveg": "30 km/óra",
+        "magyarazat": "Ennyivel motoros rollerrel nem haladhatsz."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 54/A. § (5)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-010",
+    "tema": "kerekpar",
+    "szoveg": "Egy sör után kis teljesítményű motoros rollerrel mennél haza. Szabad?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, a rolleres szervezetében nem lehet alkohol.",
+        "magyarazat": "A tilalom a kis teljesítményű rollerre is érvényes."
+      },
+      {
+        "szoveg": "Igen, mert a roller nem autó.",
+        "magyarazat": "A rendelet a rollerre külön is előírja a tilalmat."
+      },
+      {
+        "szoveg": "Igen, ha biztonságosan tudod vezetni.",
+        "magyarazat": "Ez a kerékpárosra vonatkozó szabály, a rolleresre nem."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 54/A. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-011",
+    "tema": "kerekpar",
+    "szoveg": "Szállíthatsz utast motoros rolleren?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, motoros rollerrel tilos személyt szállítani.",
+        "magyarazat": "Utánfutót vontatni is tilos."
+      },
+      {
+        "szoveg": "Igen, ha mindketten sisakot viseltek.",
+        "magyarazat": "A sisak nem teszi szabályossá."
+      },
+      {
+        "szoveg": "Igen, 10 év alatti gyermeket.",
+        "magyarazat": "A gyermek szállítása is tilos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 54/C. §",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-012",
+    "tema": "kerekpar",
+    "szoveg": "Kinek kötelező a sisak kis teljesítményű motoros rolleren?",
+    "valaszok": [
+      {
+        "szoveg": "Annak, aki még nem töltötte be a 18. életévét.",
+        "magyarazat": "Becsatolt kerékpáros fejvédő vagy motoros bukósisak kell."
+      },
+      {
+        "szoveg": "Csak annak, aki lakott területen kívül halad.",
+        "magyarazat": "A kötelezettség az életkortól függ."
+      },
+      {
+        "szoveg": "Senkinek.",
+        "magyarazat": "18 év alatt kötelező."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 54/A. § (4) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-013",
+    "tema": "kerekpar",
+    "szoveg": "Mi igaz a nagy teljesítményű motoros rollerre?",
+    "valaszok": [
+      {
+        "szoveg": "16 éves kortól használható, és motoros bukósisak kötelező hozzá.",
+        "magyarazat": "A bukósisak életkortól függetlenül kötelező."
+      },
+      {
+        "szoveg": "14 éves kortól használható, sisak nélkül.",
+        "magyarazat": "A 14 év a kis teljesítményű rollerre igaz."
+      },
+      {
+        "szoveg": "18 éves kortól használható, kerékpáros sisakkal.",
+        "magyarazat": "16 év a határ, és motorkerékpár-bukósisak kell."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 54/B. § (2)–(3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-014",
+    "tema": "kerekpar",
+    "szoveg": "Mitől nagy teljesítményű egy motoros roller?",
+    "valaszok": [
+      {
+        "szoveg": "Sík úton önerejéből gyorsabban tud haladni 25 km/óránál.",
+        "magyarazat": "A képesség számít, nem az, hogy éppen mennyivel halad."
+      },
+      {
+        "szoveg": "A motorja 300 wattnál erősebb.",
+        "magyarazat": "A 300 watt a kerékpár segédmotorjának határa."
+      },
+      {
+        "szoveg": "Két embert is elbír.",
+        "magyarazat": "A teherbírás nem szempont, utast szállítani tilos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 1. számú függelék II. r/5., r/6.",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-015",
+    "tema": "kerekpar",
+    "szoveg": "Mikor mehet kerékpáros a járdán?",
+    "valaszok": [
+      {
+        "szoveg": "Lakott területen, ha az úttest kerékpározásra alkalmatlan, legfeljebb 10 km/órával.",
+        "magyarazat": "A 12 év alatti gyermek főútvonal mentén is a járdát használhatja. A gyalogosokat nem zavarhatja."
+      },
+      {
+        "szoveg": "Bármikor, legfeljebb 20 km/órával.",
+        "magyarazat": "A járda csak kivételesen használható, és 10 km/óra a határ."
+      },
+      {
+        "szoveg": "Soha.",
+        "magyarazat": "A rendelet két esetben megengedi."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 54. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-016",
+    "tema": "kerekpar",
+    "szoveg": "Piros lámpánál állsz. Előrejöhet melletted jobbról egy kerékpáros?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, ha van elég hely, és nem akadályozza az irányt változtatókat.",
+        "magyarazat": "Indulás előtt ezért nézz a jobb tükörbe."
+      },
+      {
+        "szoveg": "Nem, mögötted kell megállnia.",
+        "magyarazat": "A rendelet megengedi az előresorolást."
+      },
+      {
+        "szoveg": "Csak balról jöhet előre.",
+        "magyarazat": "Kerékpárral az úttest szélén, jobbról szabad előrehaladni."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 36. § (12)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-017",
+    "tema": "kerekpar",
+    "szoveg": "Állnak a járművek a lámpánál. Hol haladhat előre a kétkerekű motorkerékpár?",
+    "valaszok": [
+      {
+        "szoveg": "Az álló járművek mellett vagy között, ha elég hely van.",
+        "magyarazat": "Az irányváltoztatást jelzőket közben nem akadályozhatja."
+      },
+      {
+        "szoveg": "Csak jobbról, az úttest szélén.",
+        "magyarazat": "Ez a kerékpárosra vonatkozik."
+      },
+      {
+        "szoveg": "Sehol, a sorban kell maradnia.",
+        "magyarazat": "Az előresorolás megengedett."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 36. § (12)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-018",
+    "tema": "kerekpar",
+    "szoveg": "Hány éves kortól kerékpározhat valaki főútvonalon?",
+    "valaszok": [
+      {
+        "szoveg": "12 éves kortól",
+        "magyarazat": "A 12. életévét be nem töltött személynek főútvonalon tilos kerékpározni."
+      },
+      {
+        "szoveg": "14 éves kortól",
+        "magyarazat": "A 14 év a kis teljesítményű rollerre vonatkozik."
+      },
+      {
+        "szoveg": "16 éves kortól",
+        "magyarazat": "16 éves kortól utast lehet szállítani kerékpáron."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 54. § (7) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-019",
+    "tema": "kerekpar",
+    "szoveg": "Kerékpárost előzöl. Mire kell ügyelned?",
+    "valaszok": [
+      {
+        "szoveg": "Megfelelő oldaltávolságot tartasz.",
+        "magyarazat": "A kerékpáros kibillenhet vagy kikerülhet egy kátyút, ezért hagyj bő helyet."
+      },
+      {
+        "szoveg": "Elég, ha épp nem érsz hozzá.",
+        "magyarazat": "Megfelelő oldaltávolság kötelező."
+      },
+      {
+        "szoveg": "Dudálsz előtte, hogy húzódjon le.",
+        "magyarazat": "Lakott területen ez tilos, és megijesztheted."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 34. § (1) d)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-020",
+    "tema": "kerekpar",
+    "szoveg": "Mennyivel haladhat legfeljebb egy kerékpáros lakott területen kívül, kerékpáros sisakban, utas nélkül?",
+    "valaszok": [
+      {
+        "szoveg": "50 km/órával",
+        "magyarazat": "Sisak nélkül 40 km/óra a határ."
+      },
+      {
+        "szoveg": "40 km/órával",
+        "magyarazat": "Ennyi sisak nélkül vagy lakott területen."
+      },
+      {
+        "szoveg": "25 km/órával",
+        "magyarazat": "Ez a kis teljesítményű roller határa."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 26. § (1) d), da), db)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  }
+]

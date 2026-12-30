@@ -1,0 +1,524 @@
+[
+  {
+    "id": "burkolat-001",
+    "tema": "burkolat",
+    "szoveg": "Mit jelent ez a jel az úttesten?",
+    "kep": {
+      "tabla": "zarovonal"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem lépheted át, és nem is érintheted a járművel.",
+        "magyarazat": "A záróvonalat járművel sem átlépni, sem érinteni nem szabad."
+      },
+      {
+        "szoveg": "Rámehetsz, csak teljesen átlépni tilos.",
+        "magyarazat": "Az érintés is tilos."
+      },
+      {
+        "szoveg": "Előzéskor átlépheted, ha nem jön szembe senki.",
+        "magyarazat": "A tilalom szembejövő forgalom nélkül is érvényes."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 18. § (1) c)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-002",
+    "tema": "burkolat",
+    "szoveg": "Mit tilt ez a vonal?",
+    "kep": {
+      "tabla": "terelovonal"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Azt, hogy a járművel folyamatosan rajta haladj.",
+        "magyarazat": "A terelővonal átléphető, de folyamatosan haladni rajta nem szabad."
+      },
+      {
+        "szoveg": "Azt, hogy átlépd.",
+        "magyarazat": "Az átlépést a záróvonal tiltja."
+      },
+      {
+        "szoveg": "Azt, hogy megelőzz egy másik járművet.",
+        "magyarazat": "A terelővonal önmagában nem tiltja az előzést."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 18. § (1) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-003",
+    "tema": "burkolat",
+    "szoveg": "A jobb oldali vonal a te oldaladon szaggatott. Előzéshez átlépheted a két vonalat?",
+    "kep": {
+      "tabla": "zaro-terelo"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Igen, az előzés szabályainak megtartásával.",
+        "magyarazat": "A záróvonal a mellette lévő terelővonal felől átléphető."
+      },
+      {
+        "szoveg": "Nem, mert a záróvonal mindkét irányból tilt.",
+        "magyarazat": "A terelővonal felőli oldalról az átlépés megengedett."
+      },
+      {
+        "szoveg": "Csak lakott területen kívül.",
+        "magyarazat": "A rendelet nem tesz ilyen különbséget."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 18. § (1) c)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-004",
+    "tema": "burkolat",
+    "szoveg": "Haladás közben a terelővonal szaggatásai között egyre rövidebbek a térközök. Mire figyelmeztet ez?",
+    "valaszok": [
+      {
+        "szoveg": "A terelővonal záróvonalban folytatódik.",
+        "magyarazat": "A sűrűsödő vonal előre jelzi a záróvonalat, ezért időben fejezd be az előzést."
+      },
+      {
+        "szoveg": "Autópálya következik.",
+        "magyarazat": "Az autópályát tábla jelzi."
+      },
+      {
+        "szoveg": "Megállási tilalom kezdődik.",
+        "magyarazat": "Azt sárga vonal jelölheti az úttest szélén."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 18. § (1) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-005",
+    "tema": "burkolat",
+    "szoveg": "Hol kell megállnod, ha a STOP táblánál ezt a jelet látod?",
+    "kep": {
+      "tabla": "kotelezo-megallas-vonala"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A keresztvonalnál, akkor is, ha nem jön senki.",
+        "magyarazat": "A vonal azt a helyet jelzi, ahol a STOP tábla miatt meg kell állni."
+      },
+      {
+        "szoveg": "A vonalon túl, a keresztező út széle mellett.",
+        "magyarazat": "A megállás helye a vonal."
+      },
+      {
+        "szoveg": "Sehol, ha belátod a keresztező utat.",
+        "magyarazat": "A STOP tábla mindig megállásra kötelez."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 18. § (1) i)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-006",
+    "tema": "burkolat",
+    "szoveg": "Mire hívja fel a figyelmet ez a jel?",
+    "kep": {
+      "tabla": "elsobbseg-haromszog"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Elsőbbséget kell adnod.",
+        "magyarazat": "A háromszög az „Elsőbbségadás kötelező” tábla jelzésére figyelmeztet a megállás vonala előtt."
+      },
+      {
+        "szoveg": "Elsőbbséged van.",
+        "magyarazat": "Éppen fordítva: neked kell elsőbbséget adni."
+      },
+      {
+        "szoveg": "Itt tilos megállni.",
+        "magyarazat": "A jel az elsőbbségadásról szól."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 18. § (1) h)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-007",
+    "tema": "burkolat",
+    "szoveg": "Mit jelent ez a nyíl a sávodban a kereszteződés előtt?",
+    "kep": {
+      "tabla": "elojelzo-nyil"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Ebből a sávból csak a nyíl irányába haladhatsz tovább.",
+        "magyarazat": "Az előjelző nyíl megmutatja, merre szabad továbbhaladni a következő kereszteződésnél."
+      },
+      {
+        "szoveg": "A sávot el kell hagynod a nyíl irányába.",
+        "magyarazat": "Azt a terelőnyíl jelzi."
+      },
+      {
+        "szoveg": "Ez csak ajánlás.",
+        "magyarazat": "A jel meghatározza a megengedett irányt."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 18. § (1) e)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-008",
+    "tema": "burkolat",
+    "szoveg": "Ilyen ferde nyilakat látsz a sávodban, sorban egymás után. Mi a teendőd?",
+    "kep": {
+      "tabla": "terelonyil"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A sávváltás szabályai szerint átmész a jelzett irányban lévő sávba.",
+        "magyarazat": "A terelőnyíl azt jelzi, hogy a sávot el kell hagyni. Sávváltáskor te adsz elsőbbséget."
+      },
+      {
+        "szoveg": "A következő kereszteződésben bekanyarodsz a nyíl irányába.",
+        "magyarazat": "Azt az előjelző nyíl mutatja."
+      },
+      {
+        "szoveg": "Azonnal átmész, mert ilyenkor elsőbbséged van.",
+        "magyarazat": "A sávváltás általános szabályai érvényesek, elsőbbséget nem kapsz."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 18. § (1) f)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-009",
+    "tema": "burkolat",
+    "szoveg": "Ráhajthatsz erre a területre, ha üres, és előzni szeretnél?",
+    "kep": {
+      "tabla": "elzart-terulet"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem, járművel ráhajtani tilos.",
+        "magyarazat": "Ez a járműforgalom elől elzárt terület."
+      },
+      {
+        "szoveg": "Igen, legfeljebb 20 km/órával.",
+        "magyarazat": "A rendelet nem ad ilyen kivételt."
+      },
+      {
+        "szoveg": "Igen, ha nem jön szembe senki.",
+        "magyarazat": "A tilalom a forgalomtól független."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 18. § (1) k)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-010",
+    "tema": "burkolat",
+    "szoveg": "Mit tilt ez a jel?",
+    "kep": {
+      "tabla": "x-jel"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A várakozást a megjelölt területen.",
+        "magyarazat": "Az X-jel azt mutatja, hogy a területet szabadon kell hagyni, például kapubejárat vagy tűzcsap miatt."
+      },
+      {
+        "szoveg": "Az áthaladást a megjelölt területen.",
+        "magyarazat": "Az áthaladást az elzárt terület jele tiltja."
+      },
+      {
+        "szoveg": "Az előzést a megjelölt területen.",
+        "magyarazat": "A jel a várakozásról szól."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 18. § (1) s)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-011",
+    "tema": "burkolat",
+    "szoveg": "Az úttest szélén sárga szaggatott vonal van. Mire hívja fel a figyelmet?",
+    "kep": {
+      "tabla": "varakozasi-tilalom-vonal"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Várakozási tilalomra",
+        "magyarazat": "A szaggatott vonal a várakozás, a folytonos a megállás tilalmára figyelmeztet."
+      },
+      {
+        "szoveg": "Megállási tilalomra",
+        "magyarazat": "Azt folytonos vonal jelöli."
+      },
+      {
+        "szoveg": "Kerékpársávra",
+        "magyarazat": "A kerékpársávot az úttesten belül választja el vonal."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 18. § (1) n)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-012",
+    "tema": "burkolat",
+    "szoveg": "Személyautóval jobbra kanyarodnál, a jobb szélen ez a sáv fut. Ráhajthatsz?",
+    "kep": {
+      "tabla": "busz-sav"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Igen, a bekanyarodásra felkészüléshez.",
+        "magyarazat": "Más jármű a sáv keresztezéséhez és a bekanyarodásra felkészüléshez ráhajthat a buszsávra."
+      },
+      {
+        "szoveg": "Nem, semmilyen esetben sem.",
+        "magyarazat": "A rendelet két kivételt ismer: a keresztezést és a bekanyarodásra felkészülést."
+      },
+      {
+        "szoveg": "Igen, folyamatosan is haladhatsz rajta, ha nincs busz.",
+        "magyarazat": "Folyamatosan csak a rendeletben felsorolt járművek haladhatnak itt."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 18. § (1) d); 36. § (8)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-013",
+    "tema": "burkolat",
+    "szoveg": "Útépítésnél az úttesten sárga és fehér terelővonal is van, eltérő vonalvezetéssel. Mire utal a sárga?",
+    "valaszok": [
+      {
+        "szoveg": "Az úttest vagy egy részének lezárása miatt megváltozott forgalmi rendre.",
+        "magyarazat": "A sárga színű jel az ideiglenes forgalmi rendre hívhatja fel a figyelmet."
+      },
+      {
+        "szoveg": "Buszsávra.",
+        "magyarazat": "A buszsávot „BUSZ” felirat jelzi."
+      },
+      {
+        "szoveg": "Régi, már nem érvényes jelre.",
+        "magyarazat": "Éppen a sárga jelzi a változást."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 18. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-014",
+    "tema": "burkolat",
+    "szoveg": "Milyen vonal választja el a kerékpársávot az úttest többi részétől?",
+    "valaszok": [
+      {
+        "szoveg": "Sárga vonal, amely a kereszteződésnél szaggatott.",
+        "magyarazat": "A kereszteződéseken kívül folytonos, a kereszteződésnél és bizonyos várakozóhelyeknél szaggatott."
+      },
+      {
+        "szoveg": "Fehér vonal, amely mindenhol folytonos.",
+        "magyarazat": "A kerékpársáv elválasztó vonala sárga."
+      },
+      {
+        "szoveg": "Kék vonal, amely mindenhol szaggatott.",
+        "magyarazat": "Kék elválasztó vonalat a rendelet nem ismer."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 18. § (4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-015",
+    "tema": "burkolat",
+    "szoveg": "Nyitott kerékpársáv mellett haladsz egy keskeny úton, és szemből busz jön. Ráhajthatsz a nyitott kerékpársávra?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, ha az egymás melletti elhaladáshoz szükséges, az irányváltoztatás szabályai szerint.",
+        "magyarazat": "A nyitott kerékpársávot ilyenkor más jármű is igénybe veheti."
+      },
+      {
+        "szoveg": "Nem, a nyitott kerékpársávra autó soha nem hajthat rá.",
+        "magyarazat": "Ez a hagyományos kerékpársávra jellemző, a nyitottra nem."
+      },
+      {
+        "szoveg": "Igen, és folyamatosan haladhatsz rajta.",
+        "magyarazat": "Csak az elhaladáshoz szükséges esetben vehető igénybe."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 18. § (10)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-016",
+    "tema": "burkolat",
+    "szoveg": "Mit jelez ez a jel az úttesten?",
+    "kep": {
+      "tabla": "kerekpar-nyom"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A kerékpárosoknak ajánlott útfelületet, ahol fokozottan számítani kell rájuk.",
+        "magyarazat": "Ez a kerékpáros nyom. Nem zárja ki a többi járművet."
+      },
+      {
+        "szoveg": "Olyan sávot, amelyre csak kerékpáros hajthat.",
+        "magyarazat": "A kizárólagos sáv a kerékpársáv."
+      },
+      {
+        "szoveg": "Helyet, ahol tilos kerékpározni.",
+        "magyarazat": "A jel éppen a kerékpárosok haladását segíti."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 18. § (9)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-017",
+    "tema": "burkolat",
+    "szoveg": "Mit jelöl ez az útburkolati jel?",
+    "kep": {
+      "tabla": "zebra-jel"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Kijelölt gyalogosátkelőhelyet",
+        "magyarazat": "Az áthaladó gyalogosnak itt elsőbbsége van."
+      },
+      {
+        "szoveg": "Járműforgalom elől elzárt területet",
+        "magyarazat": "Az más rajzolatú, ferde csíkozású jel."
+      },
+      {
+        "szoveg": "Várakozóhelyet",
+        "magyarazat": "A várakozóhelyet az állás körvonala jelzi."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 18. § (1) g)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-018",
+    "tema": "burkolat",
+    "szoveg": "Mit jelez ez a sárga jel az útkereszteződés területén?",
+    "kep": {
+      "tabla": "sarga-racs"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Különösen veszélyes helyet.",
+        "magyarazat": "A szaggatott vonallal körülhatárolt sárga jel vasúti átjáró vagy kereszteződés területére hívhatja fel a figyelmet."
+      },
+      {
+        "szoveg": "Buszmegállót.",
+        "magyarazat": "A buszmegálló jele más."
+      },
+      {
+        "szoveg": "Taxik várakozóhelyét.",
+        "magyarazat": "A taxiállomást más jel mutatja."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 18. § (3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-019",
+    "tema": "burkolat",
+    "szoveg": "A járdán fehér folytonos vonalat látsz. Mit jelez?",
+    "valaszok": [
+      {
+        "szoveg": "Meddig vehetik igénybe a járművek várakozáshoz a járda úttest felőli részét.",
+        "magyarazat": "A vonal a várakozáshoz használható rész határa."
+      },
+      {
+        "szoveg": "A gyalogosok és a kerékpárosok területének határát.",
+        "magyarazat": "Azt sárga vonal jelöli a gyalog- és kerékpárúton."
+      },
+      {
+        "szoveg": "Azt, hogy a járdán tilos megállni.",
+        "magyarazat": "A jel a járdán várakozás határát mutatja."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 18. § (5)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-020",
+    "tema": "burkolat",
+    "szoveg": "Lakott területen kívül több keresztirányú sárga vonal következik egymás után. Mire számíts?",
+    "valaszok": [
+      {
+        "szoveg": "Sebességkorlátozásra vagy megállási kötelezettségre.",
+        "magyarazat": "A keresztvonalak a veszélyes helyet jelzik előre."
+      },
+      {
+        "szoveg": "Gyalogosátkelőhelyre, amelyen gyalogosok haladnak.",
+        "magyarazat": "A zebra csíkjai a menetiránnyal párhuzamosak."
+      },
+      {
+        "szoveg": "Autópálya kezdetére.",
+        "magyarazat": "Azt jelzőtábla mutatja."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 18. § (1) p)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  }
+]

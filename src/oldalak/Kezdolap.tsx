@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { KERDESEK, LECKEK, TABLAK, TEMAK, VIZSGA } from '../tartalom';
+import { ELSOSEGELY, KERDESEK, LECKEK, TABLAK, TEMAK, VIZSGA } from '../tartalom';
 import { esedekesE } from '../logika/leitner';
 import { hatralevoMs, idoSzoveg, lejart } from '../logika/vizsga';
 import { allapotTar, haladasTar, kapcsolatTar, vizsgaTar } from '../logika/tarolo';
@@ -14,6 +14,7 @@ export function Kezdolap() {
   const most = Date.now();
   const kerdesDb = KERDESEK.filter((k) => esedekesE(h.kerdesek[k.id], most)).length;
   const tablaDb = TABLAK.filter((t) => esedekesE(h.tablak[t.id], most)).length;
+  const segelyDb = ELSOSEGELY.tetelek.filter((t) => esedekesE(h.tablak[t.id], most)).length;
   const vizsgak = [...h.vizsgak].sort((a, b) => b.vege - a.vege).slice(0, 5);
 
   return (
@@ -31,12 +32,13 @@ export function Kezdolap() {
       )}
       <section className="kartya">
         <h2>Mai ismétlések</h2>
-        {kerdesDb + tablaDb === 0 ? (
+        {kerdesDb + tablaDb + segelyDb === 0 ? (
           <p>Mára nincs ismétlésed. Az elrontott kérdések és a megnézett táblák itt térnek majd vissza.</p>
         ) : (
           <div className="gombsor">
             {kerdesDb > 0 && <Link className="gomb" to="/kviz?mod=mai">{kerdesDb} kérdés</Link>}
             {tablaDb > 0 && <Link className="gomb" to="/tablak?mod=mai">{tablaDb} tábla</Link>}
+            {segelyDb > 0 && <Link className="gomb" to="/elsosegely?mod=mai">{segelyDb} elsősegély</Link>}
           </div>
         )}
       </section>

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "vilagitas-001",
+    "tema": "vilagitas",
+    "szoveg": "Éjszaka autóval haladsz. Milyen világítás az alapvető kötelező?",
+    "valaszok": [
+      {
+        "szoveg": "Helyzetjelző lámpák és tompított fényszóró.",
+        "magyarazat": "Éjszaka és korlátozott látási viszonyoknál a gépjárművet ezekkel kell kivilágítani."
+      },
+      {
+        "szoveg": "Csak helyzetjelző lámpák.",
+        "magyarazat": "A tompított fényszóró is kötelező."
+      },
+      {
+        "szoveg": "Csak nappali menetjelző lámpa.",
+        "magyarazat": "A nappali menetjelző nem éjszakai világítás."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 44. § (1)–(2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vilagitas-002",
+    "tema": "vilagitas",
+    "szoveg": "Lakott területen kívül, napsütésben haladsz autóval. Milyen világítás kell?",
+    "valaszok": [
+      {
+        "szoveg": "Nappali menetjelző lámpa vagy tompított fényszóró.",
+        "magyarazat": "Lakott területen kívül nappal, jó látási viszonyoknál is kötelező."
+      },
+      {
+        "szoveg": "Semmilyen, mert nappal van.",
+        "magyarazat": "Lakott területen kívül nappal is ki kell világítani a gépkocsit."
+      },
+      {
+        "szoveg": "Csak távolsági fényszóró.",
+        "magyarazat": "A rendelet nappali menetjelzőt vagy tompított fényt ír elő."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 44. § (8)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vilagitas-003",
+    "tema": "vilagitas",
+    "szoveg": "Lakott területen, nappal, jó látási viszonyoknál autóval haladsz. Kötelező a világítás?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, a rendelet ezt gépkocsira csak lakott területen kívül írja elő.",
+        "magyarazat": "Bekapcsolni ettől még szabad. Motorkerékpárra lakott területen is kötelező."
+      },
+      {
+        "szoveg": "Igen, minden gépkocsira mindig kötelező.",
+        "magyarazat": "Az általános nappali kötelezettség a lakott területen kívüli utakra szól."
+      },
+      {
+        "szoveg": "Igen, de csak helyzetjelző kell.",
+        "magyarazat": "Ilyen kötelezettség lakott területen nappal nincs."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 44. § (8)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vilagitas-004",
+    "tema": "vilagitas",
+    "szoveg": "Használhatod a távolsági fényszórót lakott területen folyamatosan?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, csak rövid fényjelzésre.",
+        "magyarazat": "A tompított fényszóró helyett távolságit csak lakott területen kívül szabad használni."
+      },
+      {
+        "szoveg": "Igen, ha nincs közvilágítás.",
+        "magyarazat": "A rendelet nem ad ilyen kivételt."
+      },
+      {
+        "szoveg": "Igen, 30 km/óra alatt.",
+        "magyarazat": "A sebesség nem számít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 44. § (3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vilagitas-005",
+    "tema": "vilagitas",
+    "szoveg": "Lakott területen kívül éjszaka távolsági fénnyel haladsz, szemből autó jön. Mit teszel?",
+    "valaszok": [
+      {
+        "szoveg": "Időben tompítottra váltasz.",
+        "magyarazat": "Tilos a távolsági fény olyan távolságon belül, ahonnan elvakíthatod a szembejövőt."
+      },
+      {
+        "szoveg": "A távolságit hagyod, és lehúzódsz jobbra.",
+        "magyarazat": "A lehúzódás nem szünteti meg a vakítást."
+      },
+      {
+        "szoveg": "Teljesen lekapcsolod a világítást.",
+        "magyarazat": "Éjszaka tilos világítás nélkül haladni."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 44. § (3) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vilagitas-006",
+    "tema": "vilagitas",
+    "szoveg": "Éjszaka lakott területen kívül egy autót követsz közelről. Használhatod a távolsági fényszórót?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, mert a tükrön át elvakítod az előtted haladót.",
+        "magyarazat": "A tilalom a követésre is vonatkozik."
+      },
+      {
+        "szoveg": "Igen, mert hátulról nem vakíthatod el.",
+        "magyarazat": "A visszapillantó tükrön át igen."
+      },
+      {
+        "szoveg": "Igen, ha legalább 30 métert tartasz.",
+        "magyarazat": "A vakítás lehetősége dönt, nem egy fix távolság."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 44. § (3) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vilagitas-007",
+    "tema": "vilagitas",
+    "szoveg": "Éjszaka az úttal párhuzamos vasúti pályán szemből vonat jön. Mi a szabály a távolsági fényre?",
+    "valaszok": [
+      {
+        "szoveg": "Le kell váltani, ha elvakíthatja a vonat vezetőjét.",
+        "magyarazat": "A tilalom a párhuzamos vasúti pályán és vízi úton haladó jármű vezetőjére is kiterjed."
+      },
+      {
+        "szoveg": "Maradhat, mert a vonat nem az úton halad.",
+        "magyarazat": "A rendelet a párhuzamos vasúti pályát külön említi."
+      },
+      {
+        "szoveg": "Maradhat, ha közben nem jön szembe autó.",
+        "magyarazat": "A vonatvezetőt sem szabad elvakítani."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 44. § (3) c)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vilagitas-008",
+    "tema": "vilagitas",
+    "szoveg": "Mikor használhatod a ködfényszórót és a hátsó ködlámpát?",
+    "valaszok": [
+      {
+        "szoveg": "Ha a látási viszonyok indokolják.",
+        "magyarazat": "Jó látásnál zavaró, ezért tilos."
+      },
+      {
+        "szoveg": "Éjszaka mindig.",
+        "magyarazat": "Az éjszaka önmagában nem elég indok."
+      },
+      {
+        "szoveg": "Lakott területen kívül bármikor.",
+        "magyarazat": "A hely nem számít, csak a látási viszonyok."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 44. § (4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vilagitas-009",
+    "tema": "vilagitas",
+    "szoveg": "Sűrű köd volt, a hátsó ködlámpát bekapcsoltad. A köd felszállt. Mi a teendőd?",
+    "valaszok": [
+      {
+        "szoveg": "Kikapcsolod a hátsó ködlámpát.",
+        "magyarazat": "Csak addig használható, amíg a látási viszonyok indokolják."
+      },
+      {
+        "szoveg": "Bekapcsolva hagyod reggelig.",
+        "magyarazat": "Tiszta időben indokolatlan, és zavarja a mögötted haladót."
+      },
+      {
+        "szoveg": "Csak lakott területen kapcsolod ki.",
+        "magyarazat": "A szabály mindenhol egyforma."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 44. § (4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vilagitas-010",
+    "tema": "vilagitas",
+    "szoveg": "Hogyan adhatsz fényjelzést?",
+    "valaszok": [
+      {
+        "szoveg": "A távolsági fényszóró felvillantásával, ha senkit sem vakítasz el.",
+        "magyarazat": "A közlekedés többi résztvevőjét a fényjelzés sem vakíthatja el."
+      },
+      {
+        "szoveg": "A ködfényszóró villogtatásával.",
+        "magyarazat": "A rendelet a távolsági fényszórót említi."
+      },
+      {
+        "szoveg": "A hátsó ködlámpa felkapcsolásával.",
+        "magyarazat": "A ködlámpa nem jelzésre szolgál."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 44. § (6)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vilagitas-011",
+    "tema": "vilagitas",
+    "szoveg": "Használhatsz menet közben keresőlámpát?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, mozgó járművön tilos.",
+        "magyarazat": "A munkahely-megvilágító lámpára is ez a szabály."
+      },
+      {
+        "szoveg": "Igen, lakott területen kívül.",
+        "magyarazat": "A tilalom mindenhol érvényes."
+      },
+      {
+        "szoveg": "Igen, ha házszámot keresel.",
+        "magyarazat": "Mozgó járművön erre sem használható."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 44. § (5)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vilagitas-012",
+    "tema": "vilagitas",
+    "szoveg": "Mikor kell a motorkerékpárnak tompított fényszóróval haladnia?",
+    "valaszok": [
+      {
+        "szoveg": "Mindig, nappal és jó látási viszonyoknál is.",
+        "magyarazat": "Ez lakott területen és azon kívül is igaz."
+      },
+      {
+        "szoveg": "Csak éjszaka.",
+        "magyarazat": "A motorkerékpárnál nappal is kötelező."
+      },
+      {
+        "szoveg": "Csak lakott területen kívül.",
+        "magyarazat": "A motorkerékpárnál lakott területen is kötelező."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 44. § (7)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vilagitas-013",
+    "tema": "vilagitas",
+    "szoveg": "Éjszaka az úttesten parkolnál, ahol nincs közvilágítás és más fény sem. Ki kell világítani az autót?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, lakott területen kis autónál elég az úttest közepe felőli oldal lámpája.",
+        "magyarazat": "Ez a legfeljebb 6 méter hosszú, 2 méter széles, pótkocsi nélküli gépjárműre vonatkozik."
+      },
+      {
+        "szoveg": "Nem, álló járművet soha nem kell kivilágítani.",
+        "magyarazat": "Az úttesten álló járművet fény hiányában ki kell világítani."
+      },
+      {
+        "szoveg": "Igen, tompított fényszóróval.",
+        "magyarazat": "Álló járművön a tompított fény csak erős ködben vagy sűrű hóesésben szabad."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 45. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vilagitas-014",
+    "tema": "vilagitas",
+    "szoveg": "Éjszaka jól megvilágított utcában parkolsz az úttesten. Kell helyzetjelzőt hagynod?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, mert közvilágítás van.",
+        "magyarazat": "Az álló járművet nem kell kivilágítani, ha közvilágítás vagy más fény megvilágítja."
+      },
+      {
+        "szoveg": "Igen, minden éjszaka kötelező.",
+        "magyarazat": "A közvilágítás kivételt jelent."
+      },
+      {
+        "szoveg": "Igen, de csak a hátsó lámpát.",
+        "magyarazat": "Megvilágított helyen nincs ilyen kötelezettség."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 45. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vilagitas-015",
+    "tema": "vilagitas",
+    "szoveg": "Éjszaka autóval várakozol az úttest szélén, tiszta időben. Égve hagyhatod a tompított fényszórót?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, álló járművön csak erős ködben vagy sűrű hóesésben szabad.",
+        "magyarazat": "A forgalmi okból megálló járműre ez nem vonatkozik."
+      },
+      {
+        "szoveg": "Igen, így jobban látszol.",
+        "magyarazat": "Az álló jármű tompított fénye vakíthat, ezért tilos."
+      },
+      {
+        "szoveg": "Igen, de csak a vezető jelenlétében.",
+        "magyarazat": "A jelenlét nem változtat a szabályon."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 45. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vilagitas-016",
+    "tema": "vilagitas",
+    "szoveg": "Mit nevez a rendelet éjszakának?",
+    "valaszok": [
+      {
+        "szoveg": "Az esti szürkület kezdetétől a reggeli szürkület megszűnéséig tartó időt.",
+        "magyarazat": "Tehát a szürkület is éjszakának számít."
+      },
+      {
+        "szoveg": "A 22 és 6 óra közötti időt.",
+        "magyarazat": "A rendelet nem órához köti."
+      },
+      {
+        "szoveg": "A naplemente utáni első órától napkeltéig tartó időt.",
+        "magyarazat": "Már az esti szürkület kezdetétől éjszaka van."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 1. számú függelék III. g)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vilagitas-017",
+    "tema": "vilagitas",
+    "szoveg": "Nappal sűrű eső esik, alig látsz. Milyen világítás kell az autóra lakott területen?",
+    "valaszok": [
+      {
+        "szoveg": "Helyzetjelző lámpák és tompított fényszóró.",
+        "magyarazat": "Ez korlátozott látási viszony, ilyenkor ugyanaz a szabály, mint éjszaka."
+      },
+      {
+        "szoveg": "Elég a nappali menetjelző lámpa.",
+        "magyarazat": "Korlátozott látásnál a tompított fényszóró kötelező."
+      },
+      {
+        "szoveg": "Semmi, mert lakott területen nappal nem kell világítani.",
+        "magyarazat": "Korlátozott látásnál lakott területen is kötelező."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 1. számú függelék III. h); 44. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vilagitas-018",
+    "tema": "vilagitas",
+    "szoveg": "Éjszaka vezetés közben elromlik a bal hátsó helyzetjelző lámpád, és más lámpával nem pótolható. Mi a szabály?",
+    "valaszok": [
+      {
+        "szoveg": "Haladéktalanul meg kell állni.",
+        "magyarazat": "A bal oldali helyzetjelző hibája balesethez vezethet, ezért meg kell állni, ha éjszaka nem helyettesíthető."
+      },
+      {
+        "szoveg": "Folytathatod az utat lassabban.",
+        "magyarazat": "A hiba elhárításáig nem közlekedhetsz tovább."
+      },
+      {
+        "szoveg": "Folytathatod, ha bekapcsolod a távolságit.",
+        "magyarazat": "A távolsági fényszórót a rendelet kizárja a pótlásból."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 56. § (1) e)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vilagitas-019",
+    "tema": "vilagitas",
+    "szoveg": "Sűrű ködben haladsz lakott területen kívül. Melyik világítás a szabályos és célszerű?",
+    "valaszok": [
+      {
+        "szoveg": "Tompított fényszóró, mellette ködfényszóró és hátsó ködlámpa.",
+        "magyarazat": "A ködfényszóró és a hátsó ködlámpa a látási viszonyok miatt használható."
+      },
+      {
+        "szoveg": "Távolsági fényszóró, hogy messzebbre láss.",
+        "magyarazat": "A ködről visszaverődő erős fény rontja a látást."
+      },
+      {
+        "szoveg": "Csak helyzetjelző lámpák.",
+        "magyarazat": "Ez korlátozott látásnál nem elég a haladáshoz."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 44. § (3)–(4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vilagitas-020",
+    "tema": "vilagitas",
+    "szoveg": "Ki használhat megkülönböztető kék villogót?",
+    "valaszok": [
+      {
+        "szoveg": "Csak a feladatára jogosult gépjármű, sürgős feladat ellátásakor.",
+        "magyarazat": "A berendezés csak akkor működtethető, ha a feladat sürgős ellátása szükségessé teszi."
+      },
+      {
+        "szoveg": "Bárki, aki beteget visz kórházba.",
+        "magyarazat": "Magánautón kék villogó nem használható."
+      },
+      {
+        "szoveg": "Minden autómentő.",
+        "magyarazat": "Az autómentő sárga figyelmeztető fényt használ."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 49. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  }
+]

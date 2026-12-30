@@ -1,0 +1,491 @@
+[
+  {
+    "id": "elozes-001",
+    "tema": "elozes",
+    "szoveg": "Melyik oldalról kell főszabály szerint előzni?",
+    "valaszok": [
+      {
+        "szoveg": "Balról",
+        "magyarazat": "Jobbról előzni csak a rendeletben felsorolt esetekben lehet."
+      },
+      {
+        "szoveg": "Jobbról",
+        "magyarazat": "Jobbról csak kivételesen szabad vagy kell előzni."
+      },
+      {
+        "szoveg": "Bármelyik oldalról, ahol van hely",
+        "magyarazat": "Az oldalt a rendelet írja elő."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 34. § (3)–(4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-002",
+    "tema": "elozes",
+    "szoveg": "Az előtted haladó autó balra indexel, és a felezővonal mellé sorolt. Hogyan előzheted meg?",
+    "valaszok": [
+      {
+        "szoveg": "Csak jobbról",
+        "magyarazat": "A balra kanyarodáshoz szabályosan felkészült járművet csak jobbról szabad előzni."
+      },
+      {
+        "szoveg": "Csak balról",
+        "magyarazat": "Balról éppen az ő útját kereszteznéd."
+      },
+      {
+        "szoveg": "Jobbról és balról is",
+        "magyarazat": "Ilyenkor csak a jobb oldali előzés megengedett."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 34. § (4) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-003",
+    "tema": "elozes",
+    "szoveg": "Kétirányú úton a villamos az úttest közepén halad. Melyik oldalról előzheted meg?",
+    "valaszok": [
+      {
+        "szoveg": "Csak jobbról",
+        "magyarazat": "Az úttest közepén levő pályán közlekedő villamost csak jobbról szabad előzni."
+      },
+      {
+        "szoveg": "Csak balról",
+        "magyarazat": "Ehhez a szembejövő oldalra kellene hajtanod."
+      },
+      {
+        "szoveg": "Sehonnan, villamost előzni tilos",
+        "magyarazat": "Villamost lehet előzni, csak bizonyos megállóhelyek előtt nem."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 34. § (4) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-004",
+    "tema": "elozes",
+    "szoveg": "Előzni készülsz. Mögötted már valaki megkezdte a te előzésedet. Mi a szabály?",
+    "valaszok": [
+      {
+        "szoveg": "Nem kezdheted meg az előzést.",
+        "magyarazat": "Előzni csak akkor szabad, ha az előző járművet más még nem kezdte előzni."
+      },
+      {
+        "szoveg": "Elkezdheted, ha időben jelzel.",
+        "magyarazat": "Az irányjelzés nem pótolja a hiányzó feltételt."
+      },
+      {
+        "szoveg": "Elkezdheted, mert te vagy elöl.",
+        "magyarazat": "Az elhelyezkedés nem ad jogot az előzésre."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 34. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-005",
+    "tema": "elozes",
+    "szoveg": "Az előtted haladó autó balra jelez, mert ő is előzni készül. Mi a szabály?",
+    "valaszok": [
+      {
+        "szoveg": "Nem kezdheted meg az előzését.",
+        "magyarazat": "Előzési szándékot jelző, előtted haladó járművet nem előzhetsz."
+      },
+      {
+        "szoveg": "Megelőzheted, ha gyorsabb vagy.",
+        "magyarazat": "A sebesség nem számít."
+      },
+      {
+        "szoveg": "Dudálsz, és megelőzöd.",
+        "magyarazat": "A hangjelzés nem ad jogot az előzésre."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 34. § (1) c)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-006",
+    "tema": "elozes",
+    "szoveg": "Éppen előznek téged. Mit nem szabad tenned?",
+    "valaszok": [
+      {
+        "szoveg": "Gyorsítanod vagy balra húzódnod.",
+        "magyarazat": "Az előzést sebességnöveléssel, balra húzódással vagy más módon akadályozni tilos."
+      },
+      {
+        "szoveg": "Lassítanod.",
+        "magyarazat": "A lassítás segítheti az előzést."
+      },
+      {
+        "szoveg": "Jobbra húzódnod.",
+        "magyarazat": "Ez éppen könnyíti az előzést."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 34. § (6)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-007",
+    "tema": "elozes",
+    "szoveg": "Előzhetsz kijelölt gyalogosátkelőhelyen?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, sem ott, sem közvetlenül előtte.",
+        "magyarazat": "A megelőzött jármű eltakarhatja a gyalogost."
+      },
+      {
+        "szoveg": "Igen, ha nincs gyalogos a közelben.",
+        "magyarazat": "A tilalom gyalogos nélkül is érvényes."
+      },
+      {
+        "szoveg": "Igen, de csak balról.",
+        "magyarazat": "Az oldaltól függetlenül tilos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 34. § (8) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-008",
+    "tema": "elozes",
+    "szoveg": "Be nem látható kanyarban a két irányt záróvonal választja el, a te oldaladon két sáv van. Előzhetsz?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, ha a záróvonalat közben nem érinted.",
+        "magyarazat": "A tilalom alól ez az egyik kivétel, a másik az egyirányú úttest."
+      },
+      {
+        "szoveg": "Nem, be nem látható kanyarban soha.",
+        "magyarazat": "A rendelet két kivételt megenged."
+      },
+      {
+        "szoveg": "Igen, akkor is, ha közben átlépsz a záróvonalon.",
+        "magyarazat": "A záróvonalat érinteni sem szabad."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 34. § (8) c)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-009",
+    "tema": "elozes",
+    "szoveg": "Főútvonalon haladsz, a kereszteződésben nincs lámpa. Előzhetsz ott?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, ha az előzés többi feltétele teljesül.",
+        "magyarazat": "A kereszteződésbeli tilalom nem vonatkozik arra, aki főútvonalon halad."
+      },
+      {
+        "szoveg": "Nem, kereszteződésben mindig tilos előzni.",
+        "magyarazat": "A rendelet több kivételt felsorol, a főútvonal az egyik."
+      },
+      {
+        "szoveg": "Csak akkor, ha a forgalmat rendőr irányítja.",
+        "magyarazat": "A rendőri irányítás egy másik, önálló kivétel."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 34. § (8) e)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-010",
+    "tema": "elozes",
+    "szoveg": "Előzhetsz autót az ezzel a táblával jelzett kereszteződésben, ha nincs rendőr és lámpa?",
+    "kep": {
+      "tabla": "egyenrangu"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem, sem ott, sem közvetlenül előtte.",
+        "magyarazat": "Egyenrangú kereszteződésben az autó előzése tilos."
+      },
+      {
+        "szoveg": "Igen, ha jobbról nem jön senki.",
+        "magyarazat": "A tilalom a keresztező forgalomtól független."
+      },
+      {
+        "szoveg": "Igen, legfeljebb 30 km/órával.",
+        "magyarazat": "A rendelet nem ad ilyen kivételt."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 34. § (8) e)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-011",
+    "tema": "elozes",
+    "szoveg": "Vasúti átjáró előtt autóval utolérsz egy kerékpárost. Megelőzheted?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, ha az előzés általános feltételei teljesülnek.",
+        "magyarazat": "Az átjárónál és a kereszteződésnél érvényes tilalom nem vonatkozik a kerékpár gépjárművel való előzésére."
+      },
+      {
+        "szoveg": "Nem, vasúti átjáró előtt semmit sem előzhetsz.",
+        "magyarazat": "A kétkerekűek és a motoros roller kivételt képeznek."
+      },
+      {
+        "szoveg": "Csak akkor, ha a sorompó le van zárva.",
+        "magyarazat": "Lezárt sorompónál meg kell állni."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 34. § (9)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-012",
+    "tema": "elozes",
+    "szoveg": "Szabad autót előzni vasúti átjáróban?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, és közvetlenül előtte sem.",
+        "magyarazat": "A tilalom az átjáróra és a közvetlenül előtte lévő szakaszra szól."
+      },
+      {
+        "szoveg": "Igen, ha a fénysorompó fehéren villog.",
+        "magyarazat": "A fehér fény csak a továbbhaladást engedi."
+      },
+      {
+        "szoveg": "Igen, ha többvágányú az átjáró.",
+        "magyarazat": "A vágányok száma nem számít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 34. § (8) d)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-013",
+    "tema": "elozes",
+    "szoveg": "Melyik járművet előzheted meg autóval e tábla hatálya alatt?",
+    "kep": {
+      "tabla": "elozni-tilos"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Kerékpárt",
+        "magyarazat": "A tilalom nem vonatkozik például a kétkerekű motorkerékpár, a kerékpár és a motoros roller gépjárművel való előzésére."
+      },
+      {
+        "szoveg": "Lassan haladó személyautót",
+        "magyarazat": "A személyautó előzése tilos, akármilyen lassú."
+      },
+      {
+        "szoveg": "Teherautót",
+        "magyarazat": "A teherautó előzésére is vonatkozik a tilalom."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 14. § (1) f)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-014",
+    "tema": "elozes",
+    "szoveg": "Hol ér véget ennek a táblának a hatálya, ha feloldó tábla nincs?",
+    "kep": {
+      "tabla": "elozni-tilos"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A következő útkereszteződés kezdeténél.",
+        "magyarazat": "Kiegészítő tábla ennél rövidebb távolságot is megadhat."
+      },
+      {
+        "szoveg": "Az első 500 méter után.",
+        "magyarazat": "A rendelet nem ír elő ilyen távolságot."
+      },
+      {
+        "szoveg": "Csak a település végén.",
+        "magyarazat": "A lakott terület vége nem általános feloldó."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 14. § (6)–(7)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-015",
+    "tema": "elozes",
+    "szoveg": "Hol szabad hangjelzéssel jelezned az előzési szándékodat?",
+    "valaszok": [
+      {
+        "szoveg": "Lakott területen kívül",
+        "magyarazat": "Lakott területen hangjelzést csak balesetveszély elhárítására adhatsz."
+      },
+      {
+        "szoveg": "Csak lakott területen",
+        "magyarazat": "Éppen lakott területen kívül megengedett."
+      },
+      {
+        "szoveg": "Mindenhol",
+        "magyarazat": "Lakott területen erre a célra nem használható."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 30. §",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-016",
+    "tema": "elozes",
+    "szoveg": "Az úttest szélén álló autó mellett haladsz el. Mi ennek a neve?",
+    "valaszok": [
+      {
+        "szoveg": "Kikerülés",
+        "magyarazat": "Az előzés az azonos irányban haladó, a kikerülés az álló jármű vagy akadály melletti elhaladás."
+      },
+      {
+        "szoveg": "Előzés",
+        "magyarazat": "Az előzésnél a másik jármű is halad."
+      },
+      {
+        "szoveg": "Kitérés",
+        "magyarazat": "A kitérés a szembejövő járművek egymás melletti elhaladása."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 35. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-017",
+    "tema": "elozes",
+    "szoveg": "Lakott területen kívül lassan haladó járművet vezetsz, és mögötted torlódás alakult ki. Mi a kötelességed?",
+    "valaszok": [
+      {
+        "szoveg": "Az úttest szélére húzódva, szükség esetén lassítva segíted az előzést.",
+        "magyarazat": "A nagyméretű és a lassan haladó jármű vezetőjének elő kell segítenie az előzést."
+      },
+      {
+        "szoveg": "Középen maradsz, hogy ne előzzenek.",
+        "magyarazat": "Az előzést akadályozni tilos."
+      },
+      {
+        "szoveg": "Indexszel jelzed, ha szabad az út.",
+        "magyarazat": "Ezt a rendelet nem írja elő, és félreérthető."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 34. § (7)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-018",
+    "tema": "elozes",
+    "szoveg": "Kék fénnyel és szirénával haladó mentő van előtted, lassabban megy nálad. Megelőzheted?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, megkülönböztető jelzéseket használó gépjárművet előzni tilos.",
+        "magyarazat": "Megfelelő követési távolságot is tartanod kell mögötte."
+      },
+      {
+        "szoveg": "Igen, ha két sáv van egy irányban.",
+        "magyarazat": "A tilalom a sávok számától független."
+      },
+      {
+        "szoveg": "Igen, ha közben nem zavarod.",
+        "magyarazat": "A rendelet teljes tilalmat ír elő."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 42. § (3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-019",
+    "tema": "elozes",
+    "szoveg": "Figyelmeztető sárga fénnyel haladó, magányos úttisztító kocsit érsz utol. Mi a helyes?",
+    "valaszok": [
+      {
+        "szoveg": "Fokozott óvatossággal megelőzheted, veszélyeztetés nélkül jobbról is.",
+        "magyarazat": "Tilos viszont előzni, ha hókotrók az azonos irányú sávok mindegyikében egymás mellett haladnak."
+      },
+      {
+        "szoveg": "Nem előzheted meg, amíg a sárga fény villog.",
+        "magyarazat": "Ez a kék fényt és szirénát használó járműre igaz."
+      },
+      {
+        "szoveg": "Csak jobbról előzheted meg.",
+        "magyarazat": "Jobbról is lehet, de nem csak onnan."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 34. § (5); 42. § (4)–(5)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-020",
+    "tema": "elozes",
+    "szoveg": "Lakott területen két, vonallal jelölt sáv halad egy irányba, mindkettőben folyamatosan mennek. A jobb sávban gyorsabban haladsz el a bal sávban lévő autó mellett. Előzésnek számít ez?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, a párhuzamosan haladó sávok melletti elhaladás nem előzés.",
+        "magyarazat": "A különböző sávokban folyamatosan haladó járművek egymás melletti elhaladását a rendelet nem tekinti előzésnek."
+      },
+      {
+        "szoveg": "Igen, és jobbról tilos.",
+        "magyarazat": "Párhuzamos közlekedésnél ez nem előzés."
+      },
+      {
+        "szoveg": "Igen, ezért kötelező indexelni.",
+        "magyarazat": "Irányjelzés csak sávváltáskor kell."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 1. számú függelék III. c); 36. § (4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  }
+]

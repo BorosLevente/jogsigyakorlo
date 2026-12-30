@@ -1,0 +1,338 @@
+{
+  "forrasok": [
+    {
+      "id": "orvosi-hetilap-2026",
+      "cim": "Az Európai Újraélesztési Tanács (ERC) 2025. évi elsősegélynyújtási és felnőtt alapszintű újraélesztési irányelveinek összefoglalója (Orvosi Hetilap, 2026; 167(33): 1294–1308.)",
+      "szerzo": "Betlehem József, Bánfai-Csonka Henrietta, Kovács Enikő, Bánfai Bálint",
+      "url": "https://real.mtak.hu/246229/",
+      "licenc": "CC BY 4.0, rövidítve és átfogalmazva",
+      "licencUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "erc-2010",
+      "cim": "European Resuscitation Council Guidelines for Resuscitation 2010, Section 2: a stabil oldalfekvés mozdulatai (Resuscitation, 2010; 81(10): 1277–1292.)",
+      "szerzo": "Koster R. W. és munkatársai, Európai Újraélesztési Tanács",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7116923/",
+      "licenc": "© ERC, saját megfogalmazású összefoglalás",
+      "licencUrl": null
+    },
+    {
+      "id": "koreai-2026",
+      "cim": "2025 Korean Guidelines for Cardiopulmonary Resuscitation, Part 11: First aid – a stroke-vizsgálat részletei (Clin Exp Emerg Med, 2026; 13(Suppl 1): S185–S194.)",
+      "szerzo": "A koreai újraélesztési irányelv munkacsoportja",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13277412/",
+      "licenc": "CC BY-NC, saját megfogalmazású összefoglalás",
+      "licencUrl": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+  ],
+  "gyakorlatok": [
+    {
+      "id": "elsosegely-ujraelesztes",
+      "cim": "Újraélesztés (felnőtt)",
+      "mikor": "A felnőtt nem reagál, és nem lélegzik, vagy nem lélegzik normálisan.",
+      "lepesek": [
+        {
+          "cim": "Biztonság",
+          "teendo": "Győződj meg róla, hogy te, a bajbajutott és a körülötted lévők biztonságban vagytok."
+        },
+        {
+          "cim": "Reagál?",
+          "teendo": "Óvatosan rázd meg a vállát, és kérdezd hangosan: „Jól van?”"
+        },
+        {
+          "cim": "Hívd a 112-t",
+          "teendo": "Ha nem reagál, hívasd vagy hívd a mentőket. Hangosítsd ki a telefont, és lehetőleg maradj mellette."
+        },
+        {
+          "cim": "Szabad légút",
+          "teendo": "Fordítsd a hátára. Egyik kezed a homlokán, a másik ujjai az állcsúcs alatt: óvatosan hajtsd hátra a fejét, és emeld meg az állát."
+        },
+        {
+          "cim": "Lélegzik?",
+          "teendo": "Nézd, hallgasd és érezd a légzését legfeljebb 10 másodpercig. A ritka, lassú, horkoló kapkodás nem normális légzés."
+        },
+        {
+          "cim": "AED",
+          "teendo": "Küldj valakit defibrillátorért. Ha egyedül vagy, csak akkor menj érte, ha 1 percen belül meg tudod szerezni."
+        },
+        {
+          "cim": "30 mellkasnyomás",
+          "teendo": "Térdelj mellé. Tenyered alsó része a mellkas közepére, a szegycsont alsó felére kerüljön, a másik kezed rá, összekulcsolt ujjakkal. Nyújtott karral nyomd le 5–6 cm mélyen, percenként 100–120-szor. Minden nyomás után engedd fel teljesen."
+        },
+        {
+          "cim": "2 befúvás",
+          "teendo": "Ha jártas vagy benne: hajtsd hátra a fejét, emeld meg az állát, fogd be az orrát, zárd körbe a száját, és fújj be kétszer, körülbelül 1-1 másodpercig. Figyeld, hogy emelkedik-e a mellkasa. A nyomás legfeljebb 10 másodpercre szünetelhet. Ha nem vagy jártas, csak nyomd a mellkast folyamatosan."
+        },
+        {
+          "cim": "Folytasd 30 : 2 arányban",
+          "teendo": "Ha megérkezik az AED, kapcsold be, tedd az elektródákat a csupasz mellkasra, és kövesd az utasításait. Sokk közben senki ne érjen a bajbajutotthoz. Utána azonnal folytasd."
+        },
+        {
+          "cim": "Meddig?",
+          "teendo": "Addig, amíg egészségügyi szakember nem szól, hogy hagyd abba, a bajbajutott egyértelműen magához nem tér, vagy teljesen ki nem merülsz."
+        }
+      ],
+      "hibak": [
+        "A kapkodó, horkoló légzést normálisnak venni.",
+        "Bizonytalanság miatt várni. A megkezdett mellkasnyomás biztonságosabb, mint a várakozás.",
+        "Nem engedni fel teljesen a mellkast két nyomás között."
+      ],
+      "forrasok": [
+        "orvosi-hetilap-2026"
+      ],
+      "ellenorizve": "2026-12-30"
+    },
+    {
+      "id": "elsosegely-betegvizsgalat",
+      "cim": "Betegvizsgálat (ABCDE)",
+      "mikor": "Bármilyen sérültnél vagy rosszullétnél ez a sorrend. Ha közben életveszélyt találsz, azt azonnal lásd el.",
+      "lepesek": [
+        {
+          "cim": "Biztonság",
+          "teendo": "Nézz körül: forgalom, vegyi anyag, erőszakos ember. Csak biztonságos helyszínen menj közelebb."
+        },
+        {
+          "cim": "Reagál?",
+          "teendo": "Óvatosan szólítsd meg: „Jól van?” Ha nem válaszol, hívd a 112-t, és haladj tovább a vizsgálattal."
+        },
+        {
+          "cim": "Életveszélyes vérzés",
+          "teendo": "Keress erős vérzést. Ha van, azonnal nyomd közvetlenül a sebet."
+        },
+        {
+          "cim": "A – Légút",
+          "teendo": "Szabad a légút? Eszméletlennél hajtsd hátra a fejét, és emeld meg az állát. Ha magasból esett vagy súlyos baleset érte, gondolj a nyaki gerinc sérülésére: ne mozgasd, hacsak nincs veszélyben, és kézzel korlátozd a nyaka mozgását."
+        },
+        {
+          "cim": "B – Légzés",
+          "teendo": "Nézd, hallgasd és érezd legfeljebb 10 másodpercig. Ha eszméletlen és nem lélegzik normálisan, hívj mentőt, és kezdd az újraélesztést. Figyelj a fulladásra és a kékes elszíneződésre is."
+        },
+        {
+          "cim": "C – Keringés",
+          "teendo": "Kérdezz rá a mellkasi fájdalomra. Keresd a sokk jeleit: nagyon gyors vagy lassú pulzus, sápadt, hideg, nyirkos bőr, szédülés, zavartság."
+        },
+        {
+          "cim": "D – Tudat",
+          "teendo": "Éber? Zavart? Csak hangra vagy fájdalomra reagál? Egyáltalán nem reagál? Gondolj stroke-ra és alacsony vércukorra is."
+        },
+        {
+          "cim": "E – Egész test",
+          "teendo": "Nézd át a fejet, a nyakat, a törzset és a végtagokat külső sérülés után. Előzd meg a kihűlést: a nedves ruhát vedd le, és takard be."
+        }
+      ],
+      "hibak": [
+        "A látványos sérüléssel kezdeni, és kihagyni a légzés ellenőrzését.",
+        "Egyszer megvizsgálni, aztán magára hagyni. Az állapota romolhat, ezért figyeld folyamatosan."
+      ],
+      "forrasok": [
+        "orvosi-hetilap-2026"
+      ],
+      "ellenorizve": "2026-12-30"
+    },
+    {
+      "id": "elsosegely-oldalfektetes",
+      "cim": "Stabil oldalfektetés",
+      "mikor": "A bajbajutott eszméletlen, de normálisan lélegzik. Baleseti sérülésnél, kapkodó légzésnél, vagy ha újra kell éleszteni, NE alkalmazd.",
+      "lepesek": [
+        {
+          "cim": "Ellenőrizd a feltételeket",
+          "teendo": "Eszméletlen, normálisan lélegzik, és nem érte baleseti sérülés. Hívd a 112-t."
+        },
+        {
+          "cim": "Térdelj mellé",
+          "teendo": "A hátán feküdjön, mindkét lába legyen kinyújtva."
+        },
+        {
+          "cim": "Közelebbi kar",
+          "teendo": "A hozzád közelebbi karját tedd a testére merőlegesen, behajlított könyökkel, tenyérrel felfelé."
+        },
+        {
+          "cim": "Távolabbi kar",
+          "teendo": "A távolabbi karját húzd át a mellkasa előtt, és a kézfejét tartsd a hozzád közelebbi arcához."
+        },
+        {
+          "cim": "Távolabbi láb",
+          "teendo": "A másik kezeddel fogd meg a távolabbi lábát közvetlenül a térde fölött, és húzd fel úgy, hogy a talpa a földön maradjon."
+        },
+        {
+          "cim": "Fordítsd magad felé",
+          "teendo": "A kezét tartsd az arcához szorítva, és a felhúzott lábánál fogva fordítsd magad felé, az oldalára."
+        },
+        {
+          "cim": "Állítsd be a lábát",
+          "teendo": "A felül lévő lába csípőben és térdben is derékszögben hajoljon be."
+        },
+        {
+          "cim": "Szabad légút",
+          "teendo": "Hajtsd hátra a fejét. Ha kell, igazítsd meg az arca alatt a kezét, hogy a feje hátrahajtva maradjon, az arca pedig kissé lefelé nézzen. Így a folyadék ki tud folyni a szájából."
+        },
+        {
+          "cim": "Figyeld folyamatosan",
+          "teendo": "Ellenőrizd a légutat, a légzést és a tudatát. Ha romlik az állapota, fordítsd vissza a hátára, és szükség esetén kezdd az újraélesztést. Ha 30 percnél tovább marad így, fordítsd át a másik oldalára."
+        }
+      ],
+      "hibak": [
+        "Közúti baleset sérültjét automatikusan oldalra fektetni. A 2025-ös irányelv szerint sérültet hanyatt fekve kell tartani, és így kell biztosítani a légútját.",
+        "Oldalra fektetés után nem ellenőrizni tovább a légzést."
+      ],
+      "forrasok": [
+        "orvosi-hetilap-2026",
+        "erc-2010"
+      ],
+      "ellenorizve": "2026-12-30"
+    }
+  ],
+  "tetelek": [
+    {
+      "id": "elsosegely-kartya-verzes",
+      "sorozat": "gyakorló",
+      "cim": "Életveszélyes vérzés",
+      "pontok": [
+        "Nyomd közvetlenül a sebet, lehetőleg a sebbe helyezett kötszeren át.",
+        "Ha a vérzés csillapodott, tegyél rá nyomókötést, és körkörös pólyamenetekkel rögzítsd.",
+        "Érszorító csak életveszélyes végtagi vérzésnél jöhet szóba, ha a közvetlen nyomás nem elég, és értesz hozzá.",
+        "Hívd a 112-t."
+      ],
+      "forrasok": [
+        "orvosi-hetilap-2026"
+      ],
+      "ellenorizve": "2026-12-30"
+    },
+    {
+      "id": "elsosegely-kartya-sokk",
+      "sorozat": "gyakorló",
+      "cim": "Sokk jelei és teendői",
+      "pontok": [
+        "Jelek: nagyon gyors vagy lassú pulzus, sápadt, hideg, nyirkos bőr, szédülés, zavartság.",
+        "Hívj mentőt, és ha külső vérzést látsz, csillapítsd.",
+        "A lábak megemelése átmenetileg javíthat, de az irányelv nem javasolja egységesen mindenkinek.",
+        "Figyeld folyamatosan, mert elveszítheti az eszméletét."
+      ],
+      "forrasok": [
+        "orvosi-hetilap-2026"
+      ],
+      "ellenorizve": "2026-12-30"
+    },
+    {
+      "id": "elsosegely-kartya-nyakigerinc",
+      "sorozat": "gyakorló",
+      "cim": "Nyaki gerinc sérülésének gyanúja",
+      "pontok": [
+        "Gondolj rá közúti vagy sportbaleset, magasból esés és vízbe ugrás után.",
+        "Ha éber és együttműködik, kérd meg, hogy tartsa mozdulatlanul a nyakát kényelmes helyzetben.",
+        "Ha nem működik együtt, ne kényszerítsd semmilyen testhelyzetbe.",
+        "Ha hanyatt fekszik és nem reagál, térdelj a feje mögé, és kézzel tartsd stabilan a fejét.",
+        "Nyakrögzítőt elsősegélynyújtóként ne használj."
+      ],
+      "forrasok": [
+        "orvosi-hetilap-2026"
+      ],
+      "ellenorizve": "2026-12-30"
+    },
+    {
+      "id": "elsosegely-kartya-mellkas",
+      "sorozat": "gyakorló",
+      "cim": "Nyílt mellkasi sérülés",
+      "pontok": [
+        "A sebet hagyd szabadon, ne kösd be.",
+        "Segíts félig ülő, kényelmes helyzetbe.",
+        "Hívj mentőt, és figyeld a légzését."
+      ],
+      "forrasok": [
+        "orvosi-hetilap-2026"
+      ],
+      "ellenorizve": "2026-12-30"
+    },
+    {
+      "id": "elsosegely-kartya-agyrazkodas",
+      "sorozat": "gyakorló",
+      "cim": "Agyrázkódás gyanúja",
+      "pontok": [
+        "Fejsérülés után figyelmeztető jel: fejfájás, látászavar, szédülés, hányinger, hányás, görcsroham, fény- vagy zajérzékenység.",
+        "Az is jel, ha zavart, nehezen emlékszik, vagy szokatlanul aluszékony.",
+        "Helyezd nyugalomba, fizikai aktivitás tilos.",
+        "Az állapotától függően gondoskodj további egészségügyi ellátásról."
+      ],
+      "forrasok": [
+        "orvosi-hetilap-2026"
+      ],
+      "ellenorizve": "2026-12-30"
+    },
+    {
+      "id": "elsosegely-kartya-felrenyeles",
+      "sorozat": "gyakorló",
+      "cim": "Félrenyelés, fulladás (felnőtt)",
+      "pontok": [
+        "Gyanús, ha evés közben hirtelen nem tud beszélni vagy köhögni.",
+        "Ha nem tud hatásosan köhögni: legfeljebb 5 ütés a hátára.",
+        "Ha ez nem segít: legfeljebb 5 hasi lökés. Váltogasd a kettőt, amíg az akadály ki nem jön.",
+        "Ha elveszti az eszméletét, hívd a 112-t, és kezdd az újraélesztést.",
+        "Ha megoldódott, akkor is küldd orvosi vizsgálatra."
+      ],
+      "forrasok": [
+        "orvosi-hetilap-2026"
+      ],
+      "ellenorizve": "2026-12-30"
+    },
+    {
+      "id": "elsosegely-kartya-mellkasifajdalom",
+      "sorozat": "gyakorló",
+      "cim": "Mellkasi fájdalom",
+      "pontok": [
+        "A nyomó fájdalom kisugározhat a nyakba, az állkapocsba vagy a bal karba.",
+        "Lehet kevésbé jellegzetes is: állkapocsfájdalom, hányinger, légszomj.",
+        "Hívj mentőt, és helyezd nyugalomba, kényelmesen.",
+        "Szíveredetűnek tűnő fájdalomnál segíts bevenni és szétrágni 250 mg aszpirint. Ne adj, ha allergiás rá, vagy aznap már bevette."
+      ],
+      "forrasok": [
+        "orvosi-hetilap-2026"
+      ],
+      "ellenorizve": "2026-12-30"
+    },
+    {
+      "id": "elsosegely-kartya-stroke",
+      "sorozat": "gyakorló",
+      "cim": "Stroke gyanúja",
+      "pontok": [
+        "FAST-vizsgálat: arc, kar, beszéd, idő.",
+        "Nézd meg, féloldalas-e az arca, gyenge-e az egyik karja, és zavart-e a beszéde.",
+        "Ha bármelyik eltér a szokásostól, hívd a 112-t. A cél a minél korábbi segélyhívás."
+      ],
+      "forrasok": [
+        "orvosi-hetilap-2026",
+        "koreai-2026"
+      ],
+      "ellenorizve": "2026-12-30"
+    },
+    {
+      "id": "elsosegely-kartya-vercukor",
+      "sorozat": "gyakorló",
+      "cim": "Alacsony vércukor",
+      "pontok": [
+        "Jelek: verejtékezés, remegés, szívdobogásérzés, zavartság, súlyos esetben görcsroham vagy eszméletlenség.",
+        "Ha együttműködik és biztonságosan nyel, adj 15–20 g gyorsan felszívódó cukrot, például 4–5 kockacukrot vagy 150–200 ml nem diétás üdítőt.",
+        "15 perc múlva ellenőrizd újra a vércukrát. Ha még alacsony, adj további 15 g szénhidrátot.",
+        "Eszméletlennek tilos bármit szájon át adni."
+      ],
+      "forrasok": [
+        "orvosi-hetilap-2026"
+      ],
+      "ellenorizve": "2026-12-30"
+    },
+    {
+      "id": "elsosegely-kartya-kihules",
+      "sorozat": "gyakorló",
+      "cim": "Kihűlés és hőguta",
+      "pontok": [
+        "Kihűlésnél vidd szélvédett helyre, vedd le a nedves ruhát, szárítsd meg, takard be, és szigeteld el a talajtól.",
+        "Hőguta gyanús, ha nagy melegben zavart, izgatott, görcsöl vagy nem reagál.",
+        "Hőgutánál vidd hűvös, árnyékos helyre, vedd le a fölösleges ruháit, és azonnal hűtsd.",
+        "A leghatékonyabb a vízbe merítés. Jégcsomag is jó a hónaljra, a lágyékra és a nyakra."
+      ],
+      "forrasok": [
+        "orvosi-hetilap-2026"
+      ],
+      "ellenorizve": "2026-12-30"
+    }
+  ]
+}

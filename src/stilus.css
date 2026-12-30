@@ -179,3 +179,8 @@ summary { cursor: pointer; }
 .helyzet .gyalogos { stroke: #b3261e; stroke-width: 3; fill: none; stroke-linecap: round; }
 .helyzet .gyalogos circle { fill: #b3261e; }
 .helyzet .gyalogut { stroke: #ffd84d; stroke-dasharray: 5 7; }
+
+.lepes { min-height: 14rem; }
+.lepes h1 { font-size: 1.375rem; }
+.lepes p { font-size: 1.125rem; }
+.lepesek li { margin-bottom: 0.625rem; }

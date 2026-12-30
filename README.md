@@ -30,6 +30,7 @@ npm run build    # ellenőrzés + kész oldal a dist mappába
 | `content/leckek/*.md` | leckék |
 | `content/tablak.json`, `public/tablak/` | táblák adatai és képei |
 | `content/helyzetek.json` | forgalmi helyzetek; a rajzot a program készíti belőlük |
+| `content/elsosegely.json` | elsősegély: gyakorlatok, tételkártyák és forrásaik |
 | `docs/kozos-haladas.md` | a szinkron útmutatója; az oldalon is ez jelenik meg |
 | `src/tartalom/sema.ts` | a tartalom sémája |
 
@@ -96,6 +97,25 @@ A három szakaszcím kötelező.
 - **Tábla:** a képet tedd a `public/tablak` mappába, az adatait a `content/tablak.json` fájlba. A forrás, a szerző és a licenc kitöltése kötelező. Saját rajznál a `forras.url` értéke `null`; ami máshonnan származik, annál add meg a linket, és akkor a Források oldalon is megjelenik.
 - **Téma:** új elem a `content/temak.json` fájlban, majd új kérdésfájl és leckék ugyanazzal a `tema` azonosítóval.
 
+## Elsősegély-tétel
+
+Az `A` és `B` vizsgatételek a `content/elsosegely.json` fájl `tetelek` listájába kerülnek:
+
+```json
+{
+  "id": "elsosegely-a-01",
+  "sorozat": "A",
+  "cim": "A tétel címe",
+  "pontok": ["Első teendő.", "Második teendő."],
+  "forrasok": ["orvosi-hetilap-2026"],
+  "ellenorizve": "2027-01-05"
+}
+```
+
+- `sorozat`: `A`, `B` vagy `gyakorló` (nem hivatalos kártya).
+- `forrasok`: kötelező, a fájl elején lévő `forrasok` lista azonosítói. Új forrást előbb ott vegyél fel.
+- A tankönyv vagy az autósiskola szövegét ne másold ide, mert a repó nyilvános. Saját szavaiddal írd le.
+
 ## PDF
 
 **PDF-et ebbe a repóba ne tölts fel.** Nyilvános, és a build szándékosan leáll, ha PDF-et vagy GitHub-tokent talál.
@@ -104,6 +124,6 @@ A PDF-ek helye a privát `kresz-adat` repó: ott **Add file → Upload files**. 
 
 ## Ismétlés
 
-Az elrontott kérdés az 1. dobozba kerül, és 1, 2, 4, 8, majd 16 nap múlva tér vissza, ha közben mindig jól válaszolsz. Az esedékesség előtti jó válasz nem léptet tovább. Az 5. doboz után a kérdés kikerül az ismétlésből. A táblakártyák mindig ismétlésben maradnak.
+Az elrontott kérdés az 1. dobozba kerül, és 1, 2, 4, 8, majd 16 nap múlva tér vissza, ha közben mindig jól válaszolsz. Az esedékesség előtti jó válasz nem léptet tovább. Az 5. doboz után a kérdés kikerül az ismétlésből. A tábla- és elsősegély-kártyák mindig ismétlésben maradnak.
 
 A haladás a böngésző helyi tárhelyén van. Ha törlöd a böngésző adatait, elveszik, kivéve ha előtte fájlba mentetted, vagy bekapcsoltad a [közös haladást](docs/kozos-haladas.md).

@@ -1,0 +1,503 @@
+[
+  {
+    "id": "vasut-001",
+    "tema": "vasut",
+    "szoveg": "Mit jelent a fénysorompó villogó fehér fénye?",
+    "valaszok": [
+      {
+        "szoveg": "A továbbhaladást engedi, ha folyamatosan át tudsz haladni.",
+        "magyarazat": "Fokozott óvatosság ilyenkor is kötelező."
+      },
+      {
+        "szoveg": "Vonat közeledik, meg kell állni.",
+        "magyarazat": "A közeledő vonatot felváltva villogó piros fény jelzi."
+      },
+      {
+        "szoveg": "A berendezés elromlott.",
+        "magyarazat": "Az üzemzavart az jelzi, ha egyik fény sem világít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 19. § (2); 39. § (5) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vasut-002",
+    "tema": "vasut",
+    "szoveg": "Mit jelent a fénysorompón a felváltva villogó két piros fény?",
+    "valaszok": [
+      {
+        "szoveg": "Tilos továbbhaladni, vasúti jármű közeledik vagy halad át.",
+        "magyarazat": "Az átjáró előtt meg kell állni."
+      },
+      {
+        "szoveg": "Lassíts, de áthajthatsz, ha nem látsz vonatot.",
+        "magyarazat": "A villogó piros mindig tiltja a továbbhaladást."
+      },
+      {
+        "szoveg": "Az átjárót lezárták, fordulj vissza.",
+        "magyarazat": "A jelzés a vasúti jármű közeledését és áthaladását mutatja."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 19. § (2), (6) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vasut-003",
+    "tema": "vasut",
+    "szoveg": "A fénysorompón sem piros, sem fehér fény nem világít. Mi a teendőd?",
+    "valaszok": [
+      {
+        "szoveg": "Megállsz, és csak akkor hajtasz át, ha a pálya kellően belátható, és biztosan nem jön vonat.",
+        "magyarazat": "Ez üzemzavar. Áthajthatsz akkor is, ha vasúti jelzőőr irányít, és nem ad „Megállj” jelzést."
+      },
+      {
+        "szoveg": "Megállás nélkül áthajtasz, mert nincs piros jelzés.",
+        "magyarazat": "A fehér fény hiánya miatt meg kell állni."
+      },
+      {
+        "szoveg": "Addig vársz, amíg meg nem javítják.",
+        "magyarazat": "Megállás után, a feltételek teljesülésekor át szabad hajtani."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 19. § (7) a); 39. § (3) e), (6)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vasut-004",
+    "tema": "vasut",
+    "szoveg": "Hogyan kell áthaladni a vasúti átjárón?",
+    "valaszok": [
+      {
+        "szoveg": "Folyamatosan, megállás nélkül, legalább 5 km/óra átlagsebességgel.",
+        "magyarazat": "Ha ez nem lehetséges, ráhajtani sem szabad."
+      },
+      {
+        "szoveg": "A síneknél megállva és körülnézve.",
+        "magyarazat": "Körülnézni az átjáró előtt kell."
+      },
+      {
+        "szoveg": "Bármilyen sebességgel, a megállás is szabad.",
+        "magyarazat": "Az átjárón megállni tilos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 39. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vasut-005",
+    "tema": "vasut",
+    "szoveg": "A fehér fény villog, de az átjáró túloldalán áll a kocsisor, és nem férsz mögé. Mit teszel?",
+    "valaszok": [
+      {
+        "szoveg": "Az átjáró előtt megállsz, amíg felszabadul a hely.",
+        "magyarazat": "Ráhajtani csak akkor szabad, ha a folyamatos áthaladás lehetséges."
+      },
+      {
+        "szoveg": "Ráhajtasz, mert a fehér fény szabad utat ad.",
+        "magyarazat": "A fehér fény mellett is feltétel a folyamatos áthaladás."
+      },
+      {
+        "szoveg": "Ráhajtasz, és a síneken túl félig állsz meg.",
+        "magyarazat": "A jármű egy része a veszélyes területen maradna."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 39. § (3) g), (5) d)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vasut-006",
+    "tema": "vasut",
+    "szoveg": "Biztosítatlan vasúti átjáró előtt ez a tábla áll. Jól belátod a pályát, nem jön vonat. Meg kell állnod?",
+    "kep": {
+      "tabla": "stop"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Igen, a táblánál mindig meg kell állni.",
+        "magyarazat": "A STOP tábla vasúti átjárónál is megállásra kötelez, akkor is, ha nem közeledik vonat."
+      },
+      {
+        "szoveg": "Nem, elég lassítani, ha belátod a pályát.",
+        "magyarazat": "A STOP tábla nem ad ilyen kivételt."
+      },
+      {
+        "szoveg": "Csak akkor, ha más jármű is áll az átjárónál.",
+        "magyarazat": "A kötelezettség a többi járműtől független."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 39. § (3) h); 12. § (4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vasut-007",
+    "tema": "vasut",
+    "szoveg": "Mi a feltétele annak, hogy biztosítatlan vasúti átjáróra ráhajts?",
+    "valaszok": [
+      {
+        "szoveg": "Egyik irányból sem közeledik vonat, és folyamatosan át tudsz haladni.",
+        "magyarazat": "Mindkét feltételről a ráhajtás előtt kell meggyőződni."
+      },
+      {
+        "szoveg": "Elég, ha jobbról nem közeledik vonat.",
+        "magyarazat": "Mindkét irányba nézni kell."
+      },
+      {
+        "szoveg": "Elég, ha nem hallasz vonatkürtöt.",
+        "magyarazat": "Neked kell meggyőződnöd arról, hogy nem jön vonat."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 39. § (4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vasut-008",
+    "tema": "vasut",
+    "szoveg": "Mit jelez ez a tábla?",
+    "kep": {
+      "tabla": "atjaro-kezdete"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A vasúti átjáró kezdetét.",
+        "magyarazat": "Ha meg kell állni, ennél a jelzésnél vagy a megállás vonala előtt kell."
+      },
+      {
+        "szoveg": "Útkereszteződést egyenrangú úttal.",
+        "magyarazat": "Azt háromszög alakú veszélyt jelző tábla mutatja."
+      },
+      {
+        "szoveg": "Megállási tilalmat.",
+        "magyarazat": "A megállási tilalom táblája kör alakú."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (4) a); 39. § (3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vasut-009",
+    "tema": "vasut",
+    "szoveg": "Miben különbözik ez a jelzés az egyszerű vasúti átjáró jelzésétől?",
+    "kep": {
+      "tabla": "tobbvaganyu-atjaro"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Két vagy több vágány van az átjáróban.",
+        "magyarazat": "Az elhaladó vonat mögött a másik vágányon is jöhet vonat."
+      },
+      {
+        "szoveg": "Az átjárót sorompó biztosítja.",
+        "magyarazat": "A sorompóra külön veszélyt jelző tábla utal."
+      },
+      {
+        "szoveg": "Az átjárót már nem használják.",
+        "magyarazat": "A jelzés működő, többvágányú átjárót mutat."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 16. § (4) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vasut-010",
+    "tema": "vasut",
+    "szoveg": "Mit jelez ez a tábla?",
+    "kep": {
+      "tabla": "sorompos"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Teljes vagy félsorompóval biztosított vasúti átjárót.",
+        "magyarazat": "A sorompó nélküli átjárót mozdonyos tábla jelzi."
+      },
+      {
+        "szoveg": "Sorompó nélküli vasúti átjárót.",
+        "magyarazat": "Annak a táblának mozdony az ábrája."
+      },
+      {
+        "szoveg": "Lezárt útszakaszt.",
+        "magyarazat": "Az útlezárást más jelzés mutatja."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) x)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vasut-011",
+    "tema": "vasut",
+    "szoveg": "Mit jelez ez a tábla?",
+    "kep": {
+      "tabla": "sorompo-nelkuli"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Olyan vasúti átjárót, amelynél nincs teljes vagy félsorompó.",
+        "magyarazat": "Fénysorompó lehet, azt kiegészítő tábla mutatja."
+      },
+      {
+        "szoveg": "Villamospálya kereszteződését.",
+        "magyarazat": "A villamosra másik tábla figyelmeztet."
+      },
+      {
+        "szoveg": "Vasútállomást a közelben.",
+        "magyarazat": "A tábla veszélyre figyelmeztet, nem állomásra."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) v)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vasut-012",
+    "tema": "vasut",
+    "szoveg": "Mit jelez ez a háromsávos tábla?",
+    "kep": {
+      "tabla": "atjaro-elojelzo"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Vasúti átjáróhoz közeledsz, ez az első előjelző tábla.",
+        "magyarazat": "Utána a kétsávos, majd az egysávos tábla következik, egyenlő szakaszonként."
+      },
+      {
+        "szoveg": "Három vágány van az átjáróban.",
+        "magyarazat": "A sávok a távolságot jelzik, nem a vágányokat."
+      },
+      {
+        "szoveg": "Az autópálya-kijárat 300 méterre van.",
+        "magyarazat": "Ez vasúti átjárót előjelző tábla."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (4) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vasut-013",
+    "tema": "vasut",
+    "szoveg": "Elhaladtál az egysávos vasúti előjelző tábla mellett. Hol vagy?",
+    "valaszok": [
+      {
+        "szoveg": "A veszélyt jelző tábla és az átjáró közti szakasz utolsó harmadának elején.",
+        "magyarazat": "A három előjelző tábla ezt a szakaszt három egyenlő részre osztja."
+      },
+      {
+        "szoveg": "Az átjáró után, elhagytad a vasutat.",
+        "magyarazat": "Az előjelző táblák az átjáró előtt állnak."
+      },
+      {
+        "szoveg": "A szakasz első harmadának elején.",
+        "magyarazat": "Ott a háromsávos tábla áll."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 16. § (4) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vasut-014",
+    "tema": "vasut",
+    "szoveg": "Elment a vonat, a félsorompó rúdja éppen emelkedik. Elindulhatsz?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, meg kell várni, amíg a rúd teljesen kinyílik, és fehér fény villog.",
+        "magyarazat": "A mozgásban lévő rúd is tiltja a továbbhaladást."
+      },
+      {
+        "szoveg": "Igen, mert a vonat már elhaladt.",
+        "magyarazat": "A másik vágányon is jöhet vonat, és a rúd mozgása tiltó jelzés."
+      },
+      {
+        "szoveg": "Igen, ha a rúd már az autód fölött van.",
+        "magyarazat": "A rúdnak teljesen nyitottnak kell lennie."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 39. § (3) b); 19. § (6) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vasut-015",
+    "tema": "vasut",
+    "szoveg": "Mit zár le a félsorompó?",
+    "valaszok": [
+      {
+        "szoveg": "Az úttest menetirány szerinti jobb oldalát.",
+        "magyarazat": "A szabad bal oldalon átkerülni életveszélyes és tilos."
+      },
+      {
+        "szoveg": "Az úttest teljes szélességét.",
+        "magyarazat": "Azt a teljes sorompó zárja le."
+      },
+      {
+        "szoveg": "Csak a járdát.",
+        "magyarazat": "A félsorompó az úttest egyik oldalát zárja le."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 19. § (3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vasut-016",
+    "tema": "vasut",
+    "szoveg": "Elakadt az autód a síneken, és nem tudod azonnal eltávolítani. Mi a kötelességed?",
+    "valaszok": [
+      {
+        "szoveg": "Mindent megteszel, hogy a vonat vezetője vagy a vasút minél előbb tudomást szerezzen a veszélyről.",
+        "magyarazat": "Előtte az utasok hagyják el az autót és a síneket."
+      },
+      {
+        "szoveg": "Kiteszed a háromszöget, és megvárod az autómentőt.",
+        "magyarazat": "Ez nem figyelmezteti időben a vonatot."
+      },
+      {
+        "szoveg": "Bekapcsolod a vészvillogót, és az autóban maradsz.",
+        "magyarazat": "Az autóban maradni életveszélyes, és a vasutat is értesíteni kell."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 39. § (7)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vasut-017",
+    "tema": "vasut",
+    "szoveg": "A vasúti átjárót jelző veszélytáblával együtt ezt a táblát is kihelyezték. Meddig érvényes a korlátozás?",
+    "kep": {
+      "tabla": "sebessegkorlatozas"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A vasúti átjáró kezdetéig.",
+        "magyarazat": "Az átjáró veszélyt jelző táblájával együtt kihelyezett sebességkorlátozás az átjáró kezdetéig tart."
+      },
+      {
+        "szoveg": "A következő útkereszteződésig.",
+        "magyarazat": "Ez az általános szabály, az átjárónál külön szabály érvényes."
+      },
+      {
+        "szoveg": "Az átjáró után 100 méterig.",
+        "magyarazat": "Ilyen távolságot a rendelet nem ír elő."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 14. § (6)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vasut-018",
+    "tema": "vasut",
+    "szoveg": "Vasúti átjáróban vagy, és rájössz, hogy rossz felé mész. Mit tehetsz?",
+    "valaszok": [
+      {
+        "szoveg": "Áthaladsz, és az átjáró után, szabályos helyen fordulsz meg.",
+        "magyarazat": "Vasúti átjáróban megfordulni és tolatni is tilos."
+      },
+      {
+        "szoveg": "Az átjáróban megfordulsz, ha nem jön vonat.",
+        "magyarazat": "A megfordulás vonat nélkül is tilos."
+      },
+      {
+        "szoveg": "Kitolatsz az átjáróból.",
+        "magyarazat": "A hátramenet is tilos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 33. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vasut-019",
+    "tema": "vasut",
+    "szoveg": "Teljes sorompó még nyitva van, de megszólalt a hangjelzése. Áthajthatsz?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, a hangjelzés már tiltja a továbbhaladást.",
+        "magyarazat": "A hang a sorompó lezárásának megkezdését jelzi."
+      },
+      {
+        "szoveg": "Igen, amíg a rúd nem mozdul meg.",
+        "magyarazat": "A kiegészítő hang- vagy fényjelzés önmagában is tilt."
+      },
+      {
+        "szoveg": "Igen, ha gyorsan áthaladsz.",
+        "magyarazat": "A jelzésnél az átjáró előtt meg kell állni."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 19. § (4), (6) c)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "vasut-020",
+    "tema": "vasut",
+    "szoveg": "Hogyan kell megközelíteni a vasúti átjárót?",
+    "valaszok": [
+      {
+        "szoveg": "Mindig fokozott óvatossággal.",
+        "magyarazat": "A szabály biztosított és biztosítatlan átjáróra is vonatkozik."
+      },
+      {
+        "szoveg": "Fokozott óvatossággal, de csak akkor, ha nincs sorompó.",
+        "magyarazat": "A sorompó mellett is kell az óvatosság."
+      },
+      {
+        "szoveg": "Megszokott módon, ha fehéren villog a fénysorompó.",
+        "magyarazat": "A fehér fény mellett is fokozott óvatosság kell."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 39. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  }
+]

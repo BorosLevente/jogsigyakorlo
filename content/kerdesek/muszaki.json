@@ -1,0 +1,602 @@
+[
+  {
+    "id": "muszaki-001",
+    "tema": "muszaki",
+    "szoveg": "Mit kell ellenőrizned, mielőtt az autóval a telephelyről, például a garázsból elindulsz?",
+    "valaszok": [
+      {
+        "szoveg": "A kormányt, a féket, a gumikat, a kötelező lámpákat és a rendszámtáblát.",
+        "magyarazat": "Az ellenőrzést az adott körülmények között indokolt módon kell elvégezni."
+      },
+      {
+        "szoveg": "Csak az üzemanyagszintet.",
+        "magyarazat": "Ez hasznos, de a rendelet a biztonsági részeket sorolja fel."
+      },
+      {
+        "szoveg": "Csak a hosszú út előtti olajszintet.",
+        "magyarazat": "A rendelet a biztonsági részeket sorolja fel, és nem csak hosszú út előtt kell ellenőrizni."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 5. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-002",
+    "tema": "muszaki",
+    "szoveg": "Legalább mekkora lehet a személygépkocsi gumiabroncsának mintázata?",
+    "valaszok": [
+      {
+        "szoveg": "1,6 mm",
+        "magyarazat": "Ezt a mélységet a futófelület teljes felületén el kell érnie."
+      },
+      {
+        "szoveg": "0,8 mm",
+        "magyarazat": "Ilyen kopott gumival nem szabad közlekedni."
+      },
+      {
+        "szoveg": "4 mm",
+        "magyarazat": "A téli gumi fogalmánál szerepel a 4 mm, nem általános határ."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "6/1990. (IV. 12.) KöHÉM rendelet 36. § (4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-003",
+    "tema": "muszaki",
+    "szoveg": "Egy tengelyre két gumit szerelnél. Melyik párosítás szabályos?",
+    "valaszok": [
+      {
+        "szoveg": "Azonos méret, szerkezet, teherbírás és mintázati jelleg.",
+        "magyarazat": "Az azonos tengelyen lévő abroncsoknak ezekben meg kell egyezniük."
+      },
+      {
+        "szoveg": "Egy téli és egy nyári, ha a méretük azonos.",
+        "magyarazat": "A mintázati jellegnek is azonosnak kell lennie."
+      },
+      {
+        "szoveg": "Két különböző méret, ha a mélységük azonos.",
+        "magyarazat": "A méretnek is azonosnak kell lennie."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "6/1990. (IV. 12.) KöHÉM rendelet 36. § (5)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-004",
+    "tema": "muszaki",
+    "szoveg": "A téli gumid sebességhatára alacsonyabb az autód legnagyobb sebességénél. Felszerelheted?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, de a vezetőtérben fel kell tüntetni a gumi megengedett sebességét.",
+        "magyarazat": "A téli mintázatú gumira a rendelet megengedi ezt a kivételt."
+      },
+      {
+        "szoveg": "Nem, ezt a rendelet minden esetben tiltja.",
+        "magyarazat": "Téli mintázatú gumira kivétel van."
+      },
+      {
+        "szoveg": "Igen, minden további teendő nélkül.",
+        "magyarazat": "A felirat elhelyezése kötelező."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "6/1990. (IV. 12.) KöHÉM rendelet 36. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-005",
+    "tema": "muszaki",
+    "szoveg": "Használhatsz szöges téli gumit?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, szögbetétes gumiabroncsot használni tilos.",
+        "magyarazat": "Havas, jeges úton hólánc használható."
+      },
+      {
+        "szoveg": "Igen, november és március között.",
+        "magyarazat": "Az évszak nem ad kivételt."
+      },
+      {
+        "szoveg": "Igen, legfeljebb 50 km/órával.",
+        "magyarazat": "Az 50 km/óra a hólánccal felszerelt gépjármű határa."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "6/1990. (IV. 12.) KöHÉM rendelet 36. § (4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-006",
+    "tema": "muszaki",
+    "szoveg": "Mikor használhatsz hóláncot?",
+    "valaszok": [
+      {
+        "szoveg": "Csak havas, jeges úton.",
+        "magyarazat": "Tiszta burkolaton rongálja az utat és a gumit."
+      },
+      {
+        "szoveg": "Egész télen, minden úton.",
+        "magyarazat": "Hóláncot csak havas, jeges úton szabad használni."
+      },
+      {
+        "szoveg": "Csak ott, ahol tábla írja elő.",
+        "magyarazat": "Tábla nélkül is használható, ha az út havas, jeges."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 48. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-007",
+    "tema": "muszaki",
+    "szoveg": "Milyen gumiabroncs szerelhető gépkocsira?",
+    "valaszok": [
+      {
+        "szoveg": "Csak jóváhagyási jellel ellátott.",
+        "magyarazat": "Az abroncsnak a jármű méret-, teherbírási és sebességadatainak is meg kell felelnie."
+      },
+      {
+        "szoveg": "Bármilyen, amelyik ráfér a felnire.",
+        "magyarazat": "A jóváhagyási jel és a megfelelő adatok kötelezők."
+      },
+      {
+        "szoveg": "Csak új, sosem használt.",
+        "magyarazat": "Használt gumi is szabályos lehet, ha megfelel az előírásoknak."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "6/1990. (IV. 12.) KöHÉM rendelet 36/A. §",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-008",
+    "tema": "muszaki",
+    "szoveg": "Vezetés közben kiderül, hogy egyetlen féklámpád sem működik. Mi a teendőd?",
+    "valaszok": [
+      {
+        "szoveg": "Haladéktalanul megállsz, és a javításig nem mész tovább.",
+        "magyarazat": "Az összes féklámpa hibája balesethez vezethet, ezért megállásra kötelez."
+      },
+      {
+        "szoveg": "Óvatosan hazamész, és holnap javíttatod.",
+        "magyarazat": "Az összes féklámpa kiesésekor nem lehet továbbmenni."
+      },
+      {
+        "szoveg": "Kézzel jelzed a fékezést, és folytatod az utat.",
+        "magyarazat": "Ezt a rendelet nem ismeri el."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 56. § (1) c)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-009",
+    "tema": "muszaki",
+    "szoveg": "Elromlott az irányjelződ. Továbbmehetsz?",
+    "valaszok": [
+      {
+        "szoveg": "Csak akkor, ha kézzel megfelelő irányjelzést tudsz adni.",
+        "magyarazat": "Ha ez nem lehetséges, haladéktalanul meg kell állni."
+      },
+      {
+        "szoveg": "Igen, ha nem kanyarodsz többet.",
+        "magyarazat": "Az irányjelzés sávváltáskor és elinduláskor is kell."
+      },
+      {
+        "szoveg": "Igen, ha bekapcsolod a vészvillogót.",
+        "magyarazat": "A vészvillogó nem mutat irányt, félrevezető."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 56. § (1) d)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-010",
+    "tema": "muszaki",
+    "szoveg": "Elromlott az autó kormányszerkezete. Hogyan vontatható?",
+    "valaszok": [
+      {
+        "szoveg": "Csak emelve.",
+        "magyarazat": "A megemelt részt oldalirányú kilengés ellen rögzíteni kell."
+      },
+      {
+        "szoveg": "Vontatókötéllel, lassan.",
+        "magyarazat": "Kormány nélkül kötéllel a jármű irányíthatatlan."
+      },
+      {
+        "szoveg": "Merev rúddal, a vezető jelenlétében.",
+        "magyarazat": "A merev rúd a hibás üzemi féknél használható."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 57. § (4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-011",
+    "tema": "muszaki",
+    "szoveg": "Elromlott az autó üzemi fékje. Mivel vontathatod?",
+    "valaszok": [
+      {
+        "szoveg": "Csak merev vontatórúddal.",
+        "magyarazat": "A rúd a húzó- és a nyomóerőt is felveszi. A vontató súlya legalább a vontatotté legyen."
+      },
+      {
+        "szoveg": "Vontatókötéllel, 20 km/órával.",
+        "magyarazat": "A kötél fékezéskor nem tartja a távolságot."
+      },
+      {
+        "szoveg": "Bármilyen kötéllel, ha van rajta zászló.",
+        "magyarazat": "A zászló a 3 méternél hosszabb eszközt jelöli, a féket nem pótolja."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 57. § (7)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-012",
+    "tema": "muszaki",
+    "szoveg": "Négyméteres vontatókötelet használnál. Mi kell hozzá?",
+    "valaszok": [
+      {
+        "szoveg": "Feltűnő jelölés, például zászló, és nem lehet hosszabb a vontatott járműnél.",
+        "magyarazat": "A 3 méternél hosszabb vontatókötelet meg kell jelölni."
+      },
+      {
+        "szoveg": "Semmi, 5 méterig nem kell jelölni.",
+        "magyarazat": "A határ 3 méter."
+      },
+      {
+        "szoveg": "Külön engedély a rendőrségtől.",
+        "magyarazat": "Ilyen engedélyt a rendelet nem ír elő."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 57. § (6)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-013",
+    "tema": "muszaki",
+    "szoveg": "Kötéllel vontatott autóban ki utazhat?",
+    "valaszok": [
+      {
+        "szoveg": "Csak a vezetője.",
+        "magyarazat": "Más személyt a vontatott járművön szállítani tilos."
+      },
+      {
+        "szoveg": "A vezető és egy utas.",
+        "magyarazat": "A vezetőn kívül senki."
+      },
+      {
+        "szoveg": "Bárki, a szállítható személyek számáig.",
+        "magyarazat": "Vontatott járművön utast szállítani tilos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 57. § (5)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-014",
+    "tema": "muszaki",
+    "szoveg": "Hol tartsd az elsősegélynyújtó felszerelést?",
+    "valaszok": [
+      {
+        "szoveg": "Portól és víztől védett csomagolásban, könnyen hozzáférhető helyen.",
+        "magyarazat": "A rendelet a vezető számára jól hozzáférhető helyet ír elő."
+      },
+      {
+        "szoveg": "A pótkerék alatt, hogy ne foglaljon helyet.",
+        "magyarazat": "Ott nehezen érhető el."
+      },
+      {
+        "szoveg": "Otthon, csak hosszú útra kell vinni.",
+        "magyarazat": "Az autóban készenlétben kell tartani."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "6/1990. (IV. 12.) KöHÉM rendelet 106. § (1), (3)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-015",
+    "tema": "muszaki",
+    "szoveg": "Mire figyelj az autós elsősegélycsomagnál?",
+    "valaszok": [
+      {
+        "szoveg": "Egyes elemei a gyártó által megadott ideig használhatók.",
+        "magyarazat": "Lejárat után az érintett elemet cserélni kell."
+      },
+      {
+        "szoveg": "Korlátlan ideig használható, ha nem bontották fel.",
+        "magyarazat": "A tartalom elemeinek lejárati ideje van."
+      },
+      {
+        "szoveg": "Évente kötelező új csomagot venni.",
+        "magyarazat": "A gyártó által megadott időpont számít, nem egy év."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "6/1990. (IV. 12.) KöHÉM rendelet 106. § (4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-016",
+    "tema": "muszaki",
+    "szoveg": "Legalább hány visszapillantó tükör kell egy személygépkocsira?",
+    "valaszok": [
+      {
+        "szoveg": "Legalább kettő",
+        "magyarazat": "Az egyik kötelezően a jármű bal oldalán, kívül van."
+      },
+      {
+        "szoveg": "Elég egy, középen",
+        "magyarazat": "A külső bal oldali tükör is kötelező."
+      },
+      {
+        "szoveg": "Legalább négy",
+        "magyarazat": "A rendelet legalább kettőt ír elő."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "6/1990. (IV. 12.) KöHÉM rendelet 78. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-017",
+    "tema": "muszaki",
+    "szoveg": "Milyen színű fényt nem adhat főszabály szerint az autó előre?",
+    "valaszok": [
+      {
+        "szoveg": "Pirosat",
+        "magyarazat": "Előre piros, hátra fehér fény nem adható, néhány kivétellel, ilyen például a hátrameneti lámpa."
+      },
+      {
+        "szoveg": "Fehéret",
+        "magyarazat": "Az előre világító lámpák jellemzően fehérek."
+      },
+      {
+        "szoveg": "Sárgát",
+        "magyarazat": "Az irányjelző és a ködfényszóró előre is adhat sárgás fényt."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "6/1990. (IV. 12.) KöHÉM rendelet 37. § (5)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-018",
+    "tema": "muszaki",
+    "szoveg": "Milyen színű fényt ad a hátsó ködlámpa?",
+    "valaszok": [
+      {
+        "szoveg": "Pirosat",
+        "magyarazat": "A hátsó helyzetjelzőnél erősebb piros fényt ad."
+      },
+      {
+        "szoveg": "Fehéret",
+        "magyarazat": "Hátrafelé fehér fényt a tolatólámpa ad."
+      },
+      {
+        "szoveg": "Sárgát",
+        "magyarazat": "Sárgás fényt az irányjelző ad."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "6/1990. (IV. 12.) KöHÉM rendelet 58. § (2)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-019",
+    "tema": "muszaki",
+    "szoveg": "Babahordozót tennél menetiránynak háttal az első ülésre. Mikor szabad?",
+    "valaszok": [
+      {
+        "szoveg": "Ha nincs ott légzsák, vagy előtte kikapcsolták.",
+        "magyarazat": "A kinyíló légzsák súlyosan megsérthetné a gyermeket."
+      },
+      {
+        "szoveg": "Mindig, ha a gyermek be van kötve.",
+        "magyarazat": "Működő légzsákkal tilos."
+      },
+      {
+        "szoveg": "Soha, gyermekülés csak hátul lehet.",
+        "magyarazat": "Az első ülésen is lehet, ha a légzsák nem működik."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 48. § (7)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-020",
+    "tema": "muszaki",
+    "szoveg": "A 140 cm magas, 10 éves gyermek hátul ülne gyermekülés nélkül, övvel. Szabályos?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, ha az öv a testméretéhez igazodva biztonságosan rögzíti.",
+        "magyarazat": "Hátsó ülésen 3 éves kor felett, legalább 135 cm-es magasságtól engedi ezt a rendelet."
+      },
+      {
+        "szoveg": "Nem, 150 cm alatt soha.",
+        "magyarazat": "A 150 cm az általános határ, de a hátsó ülésre van kivétel."
+      },
+      {
+        "szoveg": "Igen, akár öv nélkül is.",
+        "magyarazat": "Az öv használata kötelező."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 48. § (7), (8) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-021",
+    "tema": "muszaki",
+    "szoveg": "Mikor nem kell becsatolnod a biztonsági övet vezetőként?",
+    "valaszok": [
+      {
+        "szoveg": "Hátramenetben",
+        "magyarazat": "A hátramenetben közlekedő gépkocsi vezetője mentesül."
+      },
+      {
+        "szoveg": "Lakott területen, 50 km/óra alatt",
+        "magyarazat": "Lakott területen is kötelező."
+      },
+      {
+        "szoveg": "Rövid, 1 kilométernél kisebb távolságon",
+        "magyarazat": "A távolság nem számít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 48. § (4)–(5)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-022",
+    "tema": "muszaki",
+    "szoveg": "Legfeljebb milyen magas lehet a jármű a rakománnyal együtt?",
+    "valaszok": [
+      {
+        "szoveg": "4 méter",
+        "magyarazat": "A magasságot a jármű és a rakomány együtt adja."
+      },
+      {
+        "szoveg": "3 méter",
+        "magyarazat": "Az általános határ ennél nagyobb."
+      },
+      {
+        "szoveg": "5 méter",
+        "magyarazat": "Ez már meghaladja a megengedettet."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 47. § (2) f)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "muszaki-023",
+    "tema": "muszaki",
+    "szoveg": "Mit jelent, ha menet közben kigyullad a piros olajnyomás-visszajelző lámpa?",
+    "valaszok": [
+      {
+        "szoveg": "Kevés lehet az olajnyomás, biztonságosan megállsz, és leállítod a motort.",
+        "magyarazat": "Olajnyomás nélkül a motor rövid idő alatt tönkremehet."
+      },
+      {
+        "szoveg": "Csak a következő szervizen kell megemlíteni.",
+        "magyarazat": "Az azonnali leállítás súlyos motorkárt előzhet meg."
+      },
+      {
+        "szoveg": "Elfogyóban van az üzemanyag.",
+        "magyarazat": "Azt az üzemanyagszint visszajelzője mutatja."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-024",
+    "tema": "muszaki",
+    "szoveg": "Mi a blokkolásgátló (ABS) fő feladata?",
+    "valaszok": [
+      {
+        "szoveg": "Erős fékezéskor megakadályozza a kerekek megcsúszását, így az autó kormányozható marad.",
+        "magyarazat": "A blokkoló kerék nem kormányozható."
+      },
+      {
+        "szoveg": "Minden úton a felére csökkenti a féktávolságot.",
+        "magyarazat": "A fizikai határokat az ABS nem szünteti meg."
+      },
+      {
+        "szoveg": "Megakadályozza a kerekek kipörgését gyorsításkor.",
+        "magyarazat": "Ez a kipörgésgátló feladata."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-025",
+    "tema": "muszaki",
+    "szoveg": "Miért kell a hűtőfolyadék szintjét hideg motornál ellenőrizni?",
+    "valaszok": [
+      {
+        "szoveg": "Melegen a rendszer nyomás alatt van, és forró folyadék csaphat ki.",
+        "magyarazat": "A forró hűtőrendszert kinyitni égésveszélyes."
+      },
+      {
+        "szoveg": "Melegen a folyadék mindig eltűnik.",
+        "magyarazat": "A folyadék nem tűnik el, de kitágul és nyomás alatt van."
+      },
+      {
+        "szoveg": "Hidegen gyorsabban leolvasztja a motort.",
+        "magyarazat": "Az ellenőrzésnek ehhez nincs köze."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  }
+]

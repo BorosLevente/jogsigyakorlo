@@ -7,6 +7,7 @@ import { Leckek, LeckeOldal } from './oldalak/Leckek';
 import { Kviz } from './oldalak/Kviz';
 import { Vizsga } from './oldalak/Vizsga';
 import { Tablak } from './oldalak/Tablak';
+import { Elsosegely, Gyakorlat } from './oldalak/Elsosegely';
 import { Forrasok } from './oldalak/Forrasok';
 import { Beallitasok, Utmutato } from './oldalak/Beallitasok';
 import { Anyagaim } from './oldalak/Anyagaim';
@@ -18,6 +19,7 @@ const MENU = [
   { ut: '/kviz', cim: 'Kvíz', rovid: 'Kvíz', ikon: 'M4 12l5 5L20 6' },
   { ut: '/vizsga', cim: 'Próbavizsga', rovid: 'Vizsga', ikon: 'M12 7v5l4 2M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z' },
   { ut: '/tablak', cim: 'Táblák', rovid: 'Táblák', ikon: 'M12 3 22 20H2zM12 9v5M12 17v.5' },
+  { ut: '/elsosegely', cim: 'Elsősegély', rovid: 'Segély', ikon: 'M9 3h6v6h6v6h-6v6H9v-6H3V9h6z' },
 ];
 
 const MEGJELENES: [Megjelenes, string][] = [
@@ -74,6 +76,8 @@ export function App() {
           <Route path="/kviz" element={<Kviz key={search} />} />
           <Route path="/vizsga" element={<Vizsga />} />
           <Route path="/tablak" element={<Tablak key={search} />} />
+          <Route path="/elsosegely" element={<Elsosegely key={search} />} />
+          <Route path="/elsosegely/:id" element={<Gyakorlat key={pathname} />} />
           <Route path="/forrasok" element={<Forrasok />} />
           <Route path="/anyagaim" element={<Anyagaim />} />
           <Route path="/beallitasok" element={<Beallitasok />} />

@@ -1,0 +1,491 @@
+[
+  {
+    "id": "gyalogos-001",
+    "tema": "gyalogos",
+    "szoveg": "A zebrán gyalogos halad át, te egyenesen közelítesz. Kinek van elsőbbsége?",
+    "kep": {
+      "tabla": "zebra"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A gyalogosnak.",
+        "magyarazat": "Kijelölt gyalogosátkelőhelyen a járművel a gyalogosnak elsőbbséget kell adni."
+      },
+      {
+        "szoveg": "Neked, mert egyenesen haladsz.",
+        "magyarazat": "Az egyenes haladás nem számít a zebránál."
+      },
+      {
+        "szoveg": "Neked, ha nem változtatsz sebességet.",
+        "magyarazat": "A gyalogos elsőbbsége a sebességedtől független."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 43. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-002",
+    "tema": "gyalogos",
+    "szoveg": "Mit jelent, hogy a zebrán elsőbbséget kell adnod a gyalogosnak?",
+    "valaszok": [
+      {
+        "szoveg": "Nem akadályozhatod és nem zavarhatod az áthaladásában.",
+        "magyarazat": "Már az is zavarás lehet, ha miattad meg kell állnia vagy szaladnia kell."
+      },
+      {
+        "szoveg": "Elég, ha nem ütöd el.",
+        "magyarazat": "A gyalogost zavarni sem szabad."
+      },
+      {
+        "szoveg": "Lassítani kell, de előtte még elférhetsz.",
+        "magyarazat": "Ha ezzel zavarod, megsérted az elsőbbségét."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 1. számú függelék III. b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-003",
+    "tema": "gyalogos",
+    "szoveg": "Kék fénnyel és szirénával haladó mentő közeledik a zebrához. Van elsőbbsége a gyalogosnak?",
+    "valaszok": [
+      {
+        "szoveg": "Nincs, a megkülönböztető jelzéseket használó járművel szemben nem.",
+        "magyarazat": "A gyalogosnak ilyenkor zebrán sincs elsőbbsége."
+      },
+      {
+        "szoveg": "Van, zebrán mindenkivel szemben.",
+        "magyarazat": "A megkülönböztető jelzést használó jármű kivétel."
+      },
+      {
+        "szoveg": "Csak zöld jelzésnél van.",
+        "magyarazat": "A lámpa jelzése ezen nem változtat."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 21. § (7)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-004",
+    "tema": "gyalogos",
+    "szoveg": "Mit jelent a gyalogosnak a villogó zöld?",
+    "valaszok": [
+      {
+        "szoveg": "Már nem léphet az úttestre, aki rajta van, mielőbb befejezi az áthaladást.",
+        "magyarazat": "Autósként számíts arra, hogy még lehetnek gyalogosok az úttesten."
+      },
+      {
+        "szoveg": "Még elindulhat, ha siet.",
+        "magyarazat": "A villogó zöldnél már nem léphet le."
+      },
+      {
+        "szoveg": "A lámpa elromlott.",
+        "magyarazat": "A villogó zöld a szabad idő végét jelzi."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 8. § (2) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-005",
+    "tema": "gyalogos",
+    "szoveg": "Lakott területen kívül, járda nélküli úton gyalogosok haladnak az úttest szélén. Melyik oldalon kell menniük?",
+    "valaszok": [
+      {
+        "szoveg": "Mindig a bal oldalon, a forgalommal szemben.",
+        "magyarazat": "Autósként ezért a saját jobb oldaladon, veled szemben jövő gyalogosra is számíts."
+      },
+      {
+        "szoveg": "Mindig a jobb oldalon, a forgalommal azonos irányban.",
+        "magyarazat": "Jobb oldalon a kerékpárt vagy segédmotort toló gyalogos mehet."
+      },
+      {
+        "szoveg": "Bármelyik oldalon.",
+        "magyarazat": "Lakott területen kívül a bal oldal kötelező."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 21. § (3) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-006",
+    "tema": "gyalogos",
+    "szoveg": "Valaki kerékpárt tol az úttest szélén, járda nincs. Melyik oldalon haladhat?",
+    "valaszok": [
+      {
+        "szoveg": "A menetirány szerinti jobb oldalon.",
+        "magyarazat": "A segédmotort, rollert, kerékpárt toló gyalogosra külön szabály vonatkozik."
+      },
+      {
+        "szoveg": "A menetirány szerinti bal oldalon.",
+        "magyarazat": "Ez az egyéb gyalogosokra érvényes."
+      },
+      {
+        "szoveg": "Az úttest közepén.",
+        "magyarazat": "Gyalogos csak az úttest szélén haladhat."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 21. § (3) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-007",
+    "tema": "gyalogos",
+    "szoveg": "Hol kell a gyalogosnak éjszaka fényvisszaverő mellényt vagy ruházatot viselnie?",
+    "valaszok": [
+      {
+        "szoveg": "Lakott területen kívül, az úttesten, a leállósávon és az útpadkán.",
+        "magyarazat": "Ez rád is vonatkozik, ha kiszállsz az autóból."
+      },
+      {
+        "szoveg": "Lakott területen, a zebrán.",
+        "magyarazat": "A kötelezettség a lakott területen kívüli utakra szól."
+      },
+      {
+        "szoveg": "Sehol, csak ajánlott.",
+        "magyarazat": "Lakott területen kívül éjszaka és korlátozott látásnál kötelező."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 21. § (12)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-008",
+    "tema": "gyalogos",
+    "szoveg": "Lakott területen, főútvonalon hol mehet át a gyalogos, ha a közelben nincs zebra?",
+    "valaszok": [
+      {
+        "szoveg": "Az útkereszteződésnél, a járda meghosszabbított vonalában.",
+        "magyarazat": "A megállóhelyi járdasziget és a közelebbi járda között is átmehet."
+      },
+      {
+        "szoveg": "Bárhol, ha nem jön autó.",
+        "magyarazat": "Lakott területi főútvonalon ez nem szabad."
+      },
+      {
+        "szoveg": "Sehol, vissza kell mennie a legközelebbi zebráig.",
+        "magyarazat": "Zebra hiányában a kereszteződésnél átmehet."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 21. § (5) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-009",
+    "tema": "gyalogos",
+    "szoveg": "Nincs zebra, és te egyenesen haladsz. Kinek van elsőbbsége az úttesten?",
+    "valaszok": [
+      {
+        "szoveg": "Neked, a gyalogos csak zavarás nélkül léphet az úttestre.",
+        "magyarazat": "Ettől még lassítanod kell, ha a gyalogos váratlanul lelép."
+      },
+      {
+        "szoveg": "A gyalogosnak, mindig.",
+        "magyarazat": "Elsőbbsége zebrán és a bekanyarodó járművel szemben van."
+      },
+      {
+        "szoveg": "Annak, aki előbb ér oda.",
+        "magyarazat": "Az érkezési sorrend nem számít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 21. § (8)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-010",
+    "tema": "gyalogos",
+    "szoveg": "Az előtted álló buszról gyerekek szállnak le. Mi a kötelességed?",
+    "valaszok": [
+      {
+        "szoveg": "Fokozottan ügyelsz, mert az úttestre léphetnek.",
+        "magyarazat": "Az autóbuszról leszálló gyermekek biztonságára fokozottan kell ügyelni."
+      },
+      {
+        "szoveg": "Dudálsz, hogy maradjanak a járdán.",
+        "magyarazat": "Hangjelzést csak baleset megelőzésére adhatsz."
+      },
+      {
+        "szoveg": "Semmi, mert nincs zebra.",
+        "magyarazat": "Az óvatosság zebra nélkül is kötelező."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 43. § (4)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-011",
+    "tema": "gyalogos",
+    "szoveg": "Keskeny úton „Gyermekszállítás” táblás busz áll, mind a négy irányjelzője villog, gyerekek szállnak ki. Szemből érkezel. Elhaladhatsz mellette?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, meg kell várnod, amíg a ki- és beszállás véget ér.",
+        "magyarazat": "A kikerülés és a szembejövő forgalom elhaladása is tilos, ha az úttest nem alkalmas párhuzamos közlekedésre."
+      },
+      {
+        "szoveg": "Igen, mert szemből jössz.",
+        "magyarazat": "A tilalom a szembejövőkre is vonatkozik."
+      },
+      {
+        "szoveg": "Igen, legfeljebb 30 km/órával.",
+        "magyarazat": "A rendelet teljes tilalmat ír elő."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 20. § (6)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-012",
+    "tema": "gyalogos",
+    "szoveg": "Mire figyelmeztet ez a tábla?",
+    "kep": {
+      "tabla": "gyermekek"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Gyermekek léphetnek az úttestre.",
+        "magyarazat": "Lassíts, és készülj fel a megállásra."
+      },
+      {
+        "szoveg": "Itt gyermekek nem közlekedhetnek.",
+        "magyarazat": "A tábla a járművezetőket figyelmezteti."
+      },
+      {
+        "szoveg": "Csak iskolabusz haladhat tovább.",
+        "magyarazat": "A tábla nem tilt, veszélyre figyelmeztet."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) q)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-013",
+    "tema": "gyalogos",
+    "szoveg": "Járda nincs ebben az övezetben. Hol mehetnek a gyalogosok?",
+    "kep": {
+      "tabla": "lako-piheno"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Az út teljes szélességében.",
+        "magyarazat": "A járműforgalmat szükségtelenül nem akadályozhatják, de fokozottan kell rájuk ügyelned."
+      },
+      {
+        "szoveg": "Csak az út bal szélén.",
+        "magyarazat": "Ez az egyéb, járda nélküli utakra vonatkozik."
+      },
+      {
+        "szoveg": "Csak a kijelölt zebrán.",
+        "magyarazat": "Az övezetben az egész utat használhatják."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 39/A. § (3) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-014",
+    "tema": "gyalogos",
+    "szoveg": "A villamosmegállóban a járdasziget és a közelebbi járda között gyalogosok mennek át. Mi a szabály?",
+    "valaszok": [
+      {
+        "szoveg": "Fokozottan ügyelsz a biztonságukra.",
+        "magyarazat": "A gyalogos itt lakott területi főútvonalon, zebra nélkül is átmehet."
+      },
+      {
+        "szoveg": "Itt tilos átmenniük, ezért nem kell rájuk számítani.",
+        "magyarazat": "A rendelet kifejezetten megengedi az áthaladást."
+      },
+      {
+        "szoveg": "Csak akkor kell figyelned, ha zebra is van.",
+        "magyarazat": "A kötelezettség zebrától független."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 43. § (4) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-015",
+    "tema": "gyalogos",
+    "szoveg": "Miért veszélyes egy zebra nélküli helyen álló busz elől lelépő gyalogos?",
+    "valaszok": [
+      {
+        "szoveg": "Mert a busz eltakarja őt és a kilátását is, ezért ott tilos lelépnie.",
+        "magyarazat": "Autósként mégis számítanod kell rá, ezért lassíts."
+      },
+      {
+        "szoveg": "Mert ott elsőbbsége van, és ezért nem néz körül.",
+        "magyarazat": "Zebra nélkül, egyenesen haladó járművel szemben nincs elsőbbsége."
+      },
+      {
+        "szoveg": "Mert a busz mögött csak gyerek közlekedhet.",
+        "magyarazat": "Ilyen szabály nincs."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 21. § (9) b)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-016",
+    "tema": "gyalogos",
+    "szoveg": "Gyalogosnak számít, aki kerekes székkel halad, ha a szék legfeljebb 10 km/órára képes?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, a gyalogosok szabályai vonatkoznak rá.",
+        "magyarazat": "Zebrán neki is elsőbbsége van."
+      },
+      {
+        "szoveg": "Nem, járművezetőnek számít.",
+        "magyarazat": "A legfeljebb 10 km/órás kerekes szék nem jármű."
+      },
+      {
+        "szoveg": "Csak akkor, ha más tolja.",
+        "magyarazat": "A hajtás módja ezen nem változtat."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 1. számú függelék II. a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-017",
+    "tema": "gyalogos",
+    "szoveg": "Kerékpárját tolva megy át valaki a zebrán. Minek számít?",
+    "valaszok": [
+      {
+        "szoveg": "Gyalogosnak, ezért elsőbbsége van.",
+        "magyarazat": "A kerékpárt toló személy nem vezető."
+      },
+      {
+        "szoveg": "Kerékpárosnak, ezért nincs elsőbbsége.",
+        "magyarazat": "Csak a kerékpáron haladó számít vezetőnek."
+      },
+      {
+        "szoveg": "Járművezetőnek, akinek a jobbkéz-szabályt kell követnie.",
+        "magyarazat": "A tolás miatt nem vezető."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 1. számú függelék III. a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-018",
+    "tema": "gyalogos",
+    "szoveg": "Mit jelent a gyalogosnak a piros jelzés?",
+    "valaszok": [
+      {
+        "szoveg": "Nem léphet az úttestre.",
+        "magyarazat": "Autósként ennek ellenére figyeld a szabálytalanul áthaladókat."
+      },
+      {
+        "szoveg": "Átmehet, ha nem jön autó.",
+        "magyarazat": "A piros az áthaladást forgalomtól függetlenül tiltja."
+      },
+      {
+        "szoveg": "Átmehet, de elsőbbsége nincs.",
+        "magyarazat": "A piros teljesen tiltja az áthaladást."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 8. § (2) c)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-019",
+    "tema": "gyalogos",
+    "szoveg": "Jobbra mutató zöld nyilat kaptál. A keresztező úton gyalogosok haladnak át szabad jelzésnél. Mi a szabály?",
+    "valaszok": [
+      {
+        "szoveg": "Elsőbbséget adsz a gyalogosoknak.",
+        "magyarazat": "A nyíl alakú zöld sem mentesít a szabad jelzésen áthaladó gyalogos elsőbbsége alól."
+      },
+      {
+        "szoveg": "Te haladsz először, mert a nyíl neked szól.",
+        "magyarazat": "A nyíl szabad utat ad, de a gyalogos elsőbbsége megmarad."
+      },
+      {
+        "szoveg": "A gyalogosnak meg kell állnia.",
+        "magyarazat": "Szabad jelzésnél áthaladhat."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 9. § (4) b); 31. § (5) a)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-020",
+    "tema": "gyalogos",
+    "szoveg": "Balra kanyarodsz, a mellékutcán zebra nélkül gyalogos megy át. Kinek van elsőbbsége?",
+    "valaszok": [
+      {
+        "szoveg": "A gyalogosnak.",
+        "magyarazat": "Bekanyarodó járművel szemben a kereszteződésnél zebra nélkül is elsőbbsége van."
+      },
+      {
+        "szoveg": "Neked, mert nincs zebra.",
+        "magyarazat": "Bekanyarodáskor a zebra hiánya nem számít."
+      },
+      {
+        "szoveg": "Neked, ha a gyalogos megáll.",
+        "magyarazat": "Az elsőbbségét ettől nem veszíti el, győződj meg róla, hogy lemond-e."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 21. § (7); 43. § (1)",
+    "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  }
+]

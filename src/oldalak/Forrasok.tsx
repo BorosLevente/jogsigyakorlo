@@ -1,4 +1,4 @@
-import { TABLAK } from '../tartalom';
+import { ELSOSEGELY, TABLAK } from '../tartalom';
 
 const L = ({ href, children }: { href: string; children: string }) => <a href={href} target="_blank" rel="noreferrer">{children}</a>;
 
@@ -10,12 +10,24 @@ export function Forrasok() {
         <h2>Hivatalos és tanulási források</h2>
         <ul className="lista">
           <li><L href="https://net.jogtar.hu/jogszabaly?docid=97500001.kpm&timeshift=20270101">1/1975. (II. 5.) KPM–BM együttes rendelet, 2027. január 1-jétől hatályos szöveg</L> – a leckék és kérdések alapja</li>
+          <li><L href="https://net.jogtar.hu/jogszabaly?docid=99000006.koh">6/1990. (IV. 12.) KöHÉM rendelet</L> – a műszaki kérdések alapja, a 2026. november 28-tól hatályos szöveg szerint</li>
           <li><L href="https://vizsgakozpont.hu/tudastar/kategorias-tantervi-es-vizsgakovetelmenyek">KAV: kategóriás tantervi és vizsgakövetelmények</L></li>
           <li><L href="https://edukresz.hu/vizsgakerdesek">eduKRESZ: hivatalos vizsgakérdések</L></li>
           <li>
             <L href="https://www.kti.hu/wp-content/uploads/2021/06/Vizsgazz_okosan_kiadvany_06_27.pdf">KTI: Vizsgázz okosan (PDF)</L>
             <p className="figyelem">Ez a kiadvány 2021-es, ezért elavult részei lehetnek. Eltérés esetén a hatályos rendelet számít.</p>
           </li>
+        </ul>
+      </section>
+      <section className="kartya">
+        <h2>Elsősegély</h2>
+        <ul className="lista">
+          {ELSOSEGELY.forrasok.map((f) => (
+            <li key={f.id}>
+              <L href={f.url}>{f.cim}</L>
+              <p className="halvany">{f.szerzo}. {f.licencUrl ? <L href={f.licencUrl}>{f.licenc}</L> : f.licenc}</p>
+            </li>
+          ))}
         </ul>
       </section>
       <section className="kartya">

@@ -1,5 +1,16 @@
 [
-  { "id": "elsobbseg", "cim": "Elsőbbség", "leiras": "Jobbkéz-szabály, táblák, kanyarodás, villamos, gyalogosok" },
-  { "id": "sebesseg", "cim": "Sebesség", "leiras": "Sebességhatárok, táblák hatálya, követési távolság" },
-  { "id": "megallas", "cim": "Megállás és várakozás", "leiras": "Fogalmak, tilalmak, távolságok, járda, övezetek" }
+  {"id": "elsobbseg", "cim": "Elsőbbség", "leiras": "Jobbkéz-szabály, táblák, kanyarodás, villamos, gyalogosok"},
+  {"id": "sebesseg", "cim": "Sebesség", "leiras": "Sebességhatárok, táblák hatálya, követési távolság"},
+  {"id": "megallas", "cim": "Megállás és várakozás", "leiras": "Fogalmak, tilalmak, távolságok, járda, övezetek"},
+  {"id": "tablak", "cim": "Jelzőtáblák", "leiras": "Utasító, tilalmi, veszélyt jelző és tájékoztató táblák"},
+  {"id": "burkolat", "cim": "Útburkolati jelek", "leiras": "Vonalak, nyilak, elzárt terület, kerékpáros jelek"},
+  {"id": "elozes", "cim": "Előzés", "leiras": "Feltételek, tilalmak, jobbról előzés, kikerülés"},
+  {"id": "kanyarodas", "cim": "Kanyarodás és megfordulás", "leiras": "Besorolás, irányjelzés, körforgalom, tolatás"},
+  {"id": "vasut", "cim": "Vasúti átjáró", "leiras": "Fénysorompó, sorompó, biztosítatlan átjáró, elakadás"},
+  {"id": "autopalya", "cim": "Autópálya és autóút", "leiras": "Felhajtás, leállósáv, sávhasználat, torlódás"},
+  {"id": "vilagitas", "cim": "Világítás", "leiras": "Tompított, távolsági és ködfényszóró, álló jármű"},
+  {"id": "gyalogos", "cim": "Gyalogosok", "leiras": "Zebra, kanyarodás, gyermekek, megállóhelyek"},
+  {"id": "kerekpar", "cim": "Kerékpárosok és motoros rollerek", "leiras": "Hol és hogyan haladhatnak, életkor, sisak, sebesség"},
+  {"id": "vezetes", "cim": "Vezetéselmélet", "leiras": "Vezetési képesség, sebesség, követés, baleset"},
+  {"id": "muszaki", "cim": "Műszaki ismeretek", "leiras": "Ellenőrzés, gumiabroncs, hibák, vontatás, biztonsági rendszerek"}
 ]
