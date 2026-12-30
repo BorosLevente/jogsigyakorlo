@@ -148,6 +148,14 @@ summary { cursor: pointer; }
 .licencek img { width: 2rem; height: 2rem; object-fit: contain; flex: none; }
 .licencek span { min-width: 0; }
 
+.urlap label { display: block; font-weight: 600; margin-top: 0.75rem; }
+.urlap input { display: block; width: 100%; min-height: 2.75rem; padding: 0.5rem 0.75rem; margin-top: 0.25rem; background: var(--lap); border: 1px solid var(--halvany); border-radius: 0.5rem; font-weight: 400; }
+.urlap input[type='file'] { border-style: dashed; }
+.urlap small { font-weight: 400; }
+.anyag { align-items: center; gap: 0.5rem 1rem; }
+.anyag > span { flex: 1 1 12rem; min-width: 0; overflow-wrap: anywhere; }
+.anyag .gombsor { margin: 0; flex: none; }
+
 /* Forgalmi helyzetek: a rajz mindkét módban ugyanaz, mint egy térkép. */
 .helyzet { width: 100%; max-width: 22rem; border-radius: 0.5rem; }
 .helyzet .fu { fill: #b9d3a8; }

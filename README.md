@@ -30,6 +30,7 @@ npm run build    # ellenőrzés + kész oldal a dist mappába
 | `content/leckek/*.md` | leckék |
 | `content/tablak.json`, `public/tablak/` | táblák adatai és képei |
 | `content/helyzetek.json` | forgalmi helyzetek; a rajzot a program készíti belőlük |
+| `docs/kozos-haladas.md` | a szinkron útmutatója; az oldalon is ez jelenik meg |
 | `src/tartalom/sema.ts` | a tartalom sémája |
 
 ## Új kérdés
@@ -97,10 +98,12 @@ A három szakaszcím kötelező.
 
 ## PDF
 
-**PDF-et ebbe a repóba ne tölts fel.** Nyilvános, és a build szándékosan leáll, ha PDF-et vagy GitHub-tokent talál. A PDF-ek helye a privát `kresz-adat` repó lesz; ennek használata a 2. fázisban készül el, és akkor kerül ide a leírása.
+**PDF-et ebbe a repóba ne tölts fel.** Nyilvános, és a build szándékosan leáll, ha PDF-et vagy GitHub-tokent talál.
+
+A PDF-ek helye a privát `kresz-adat` repó: ott **Add file → Upload files**. Utána az oldal **Anyagaim** menüpontjában nyithatók meg. Az ehhez kellő repó és token elkészítése: [útmutató a közös haladáshoz](docs/kozos-haladas.md).
 
 ## Ismétlés
 
 Az elrontott kérdés az 1. dobozba kerül, és 1, 2, 4, 8, majd 16 nap múlva tér vissza, ha közben mindig jól válaszolsz. Az esedékesség előtti jó válasz nem léptet tovább. Az 5. doboz után a kérdés kikerül az ismétlésből. A táblakártyák mindig ismétlésben maradnak.
 
-A haladás a böngésző helyi tárhelyén van. Ha törlöd a böngésző adatait, elveszik.
+A haladás a böngésző helyi tárhelyén van. Ha törlöd a böngésző adatait, elveszik, kivéve ha előtte fájlba mentetted, vagy bekapcsoltad a [közös haladást](docs/kozos-haladas.md).

@@ -2,13 +2,15 @@ import { Link } from 'react-router-dom';
 import { KERDESEK, LECKEK, TABLAK, TEMAK, VIZSGA } from '../tartalom';
 import { esedekesE } from '../logika/leitner';
 import { hatralevoMs, idoSzoveg, lejart } from '../logika/vizsga';
-import { haladasTar, vizsgaTar } from '../logika/tarolo';
+import { allapotTar, haladasTar, kapcsolatTar, vizsgaTar } from '../logika/tarolo';
 
 const datum = new Intl.DateTimeFormat('hu-HU', { dateStyle: 'medium', timeStyle: 'short' });
 
 export function Kezdolap() {
   const h = haladasTar.hasznal();
   const folyo = vizsgaTar.hasznal();
+  const kapcsolat = kapcsolatTar.hasznal();
+  const { hiba } = allapotTar.hasznal();
   const most = Date.now();
   const kerdesDb = KERDESEK.filter((k) => esedekesE(h.kerdesek[k.id], most)).length;
   const tablaDb = TABLAK.filter((t) => esedekesE(h.tablak[t.id], most)).length;
@@ -17,6 +19,9 @@ export function Kezdolap() {
   return (
     <>
       <h1>Kezdőlap</h1>
+      {kapcsolat && hiba && hiba.fajta !== 'halozat' && (
+        <p className="figyelem" role="status">{hiba.uzenet} <Link to="/beallitasok">Beállítások</Link></p>
+      )}
       {folyo && (
         <section className="kartya kiemelt">
           <h2>{lejart(folyo, most) ? 'Lejárt a próbavizsgád ideje' : 'Megkezdett próbavizsgád van'}</h2>

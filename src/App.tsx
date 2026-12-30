@@ -8,6 +8,9 @@ import { Kviz } from './oldalak/Kviz';
 import { Vizsga } from './oldalak/Vizsga';
 import { Tablak } from './oldalak/Tablak';
 import { Forrasok } from './oldalak/Forrasok';
+import { Beallitasok, Utmutato } from './oldalak/Beallitasok';
+import { Anyagaim } from './oldalak/Anyagaim';
+import { szinkronInditas } from './logika/szinkron-futtato';
 
 const MENU = [
   { ut: '/', cim: 'Kezdőlap', rovid: 'Kezdő', ikon: 'M3 11 12 3l9 8v10h-6v-6H9v6H3z' },
@@ -37,6 +40,8 @@ export function App() {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname]);
+
+  useEffect(() => szinkronInditas(), []);
 
   const vizsgaKozben = pathname === '/vizsga' && vizsga !== null;
 
@@ -70,10 +75,15 @@ export function App() {
           <Route path="/vizsga" element={<Vizsga />} />
           <Route path="/tablak" element={<Tablak key={search} />} />
           <Route path="/forrasok" element={<Forrasok />} />
+          <Route path="/anyagaim" element={<Anyagaim />} />
+          <Route path="/beallitasok" element={<Beallitasok />} />
+          <Route path="/utmutato" element={<Utmutato />} />
           <Route path="*" element={<><h1>Nincs ilyen oldal</h1><p><Link to="/">Vissza a kezdőlapra</Link></p></>} />
         </Routes>
       </main>
       <footer className="lablec">
+        <Link to="/anyagaim">Anyagaim</Link>
+        <Link to="/beallitasok">Beállítások</Link>
         <Link to="/forrasok">Források és licencek</Link>
         <label>
           Megjelenés{' '}

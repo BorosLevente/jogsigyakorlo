@@ -20,7 +20,7 @@ export function Forrasok() {
       </section>
       <section className="kartya">
         <h2>Mi ez az oldal?</h2>
-        <p>Saját készítésű, nem hivatalos gyakorló. A kérdések nem a hivatalos kérdésbankból származnak. A haladásod ebben a böngészőben tárolódik.</p>
+        <p>Saját készítésű, nem hivatalos gyakorló. A kérdések nem a hivatalos kérdésbankból származnak. A haladásod ebben a böngészőben tárolódik, és csak akkor kerül a saját privát repódba, ha ezt a Beállításokban bekapcsolod.</p>
       </section>
       <section className="kartya">
         <h2>Táblaképek szerzői és licencei</h2>
