@@ -285,6 +285,9 @@
     "id": "megallas-012",
     "tema": "megallas",
     "szoveg": "Az úttest közepén záróvonal van. Megállnál az úttest szélén, és a járműved és a záróvonal között 2,5 méter maradna. Megállhatsz?",
+    "kep": {
+      "helyzet": "zarovonal-mellett"
+    },
     "valaszok": [
       {
         "szoveg": "Nem, mert legalább 3 méternek kell maradnia.",
@@ -723,6 +726,87 @@
     "pont": 3,
     "jogszabalyhely": "KRESZ 37. § (4)",
     "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-030",
+    "tema": "megallas",
+    "szoveg": "Az A személygépkocsi vezetője kiszállás miatt állt meg itt. Szabályos ez?",
+    "kep": {
+      "helyzet": "zebra-elott-all"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem, a zebra előtt 5 méteren belül tilos megállnia.",
+        "magyarazat": "Személygépkocsival a gyalogosátkelőhely előtt 5 méter távolságon belül megállni sem szabad."
+      },
+      {
+        "szoveg": "Igen, mert csak rövid időre állt meg.",
+        "magyarazat": "A tilalom a megállásra is vonatkozik, a rövid idő nem mentesít."
+      },
+      {
+        "szoveg": "Igen, mert nem a zebrán áll.",
+        "magyarazat": "A tilalom a zebrára és az előtte lévő 5 méterre is kiterjed."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 40. § (5) e)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-031",
+    "tema": "megallas",
+    "szoveg": "Az A autó 20 méterre áll a vasúti átjárótól, mert a vezetője kiszállt. Szabályos ez?",
+    "kep": {
+      "helyzet": "atjaro-elott-all"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem, az átjárótól 30 méteren belül tilos megállni.",
+        "magyarazat": "A megállási tilalom a vasúti átjáróra és az attól számított 30 méterre is kiterjed."
+      },
+      {
+        "szoveg": "Igen, mert 15 méternél messzebb van.",
+        "magyarazat": "A vasúti átjárónál nem 15, hanem 30 méter a távolság."
+      },
+      {
+        "szoveg": "Igen, ha nem jön vonat.",
+        "magyarazat": "A tilalom attól függetlenül érvényes, hogy jön-e vonat."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 40. § (5) g)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "megallas-032",
+    "tema": "megallas",
+    "szoveg": "Az A személygépkocsi 10 méterrel a buszmegálló táblája előtt áll meg. Útburkolati jel nincs. Szabályos ez?",
+    "kep": {
+      "helyzet": "buszmegallo-elott-all"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem, a tábla előtt 15 méteren belül tilos megállni.",
+        "magyarazat": "A megállóhelyet jelző tábla előtt 15, utána 5 méteren belül más járművel megállni tilos."
+      },
+      {
+        "szoveg": "Igen, mert 5 méternél messzebb van.",
+        "magyarazat": "Az 5 méter a tábla utáni szakaszra érvényes. Az A autó a tábla előtt áll."
+      },
+      {
+        "szoveg": "Igen, ha éppen nem jön busz.",
+        "magyarazat": "A tilalom nem függ attól, hogy közeledik-e busz."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 40. § (5) h)",
+    "ellenorizve": "2026-12-31",
     "statusz": "ellenőrzött"
   }
 ]

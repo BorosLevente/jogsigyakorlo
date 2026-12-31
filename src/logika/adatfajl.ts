@@ -34,9 +34,15 @@ const kartya = (x: Obj): Kartya => {
 const temaEredmeny = (x: Obj): TemaEredmeny => ({
   tema: szoveg(x.tema), helyes: szam(x.helyes), osszes: szam(x.osszes), pont: szam(x.pont), maxPont: szam(x.maxPont),
 });
+const vizsgaValasz = (x: unknown): [string, number | null] => {
+  const [id, v] = lista(x);
+  if (v !== null && v !== 0 && v !== 1 && v !== 2) throw new Error('ismeretlen válasz');
+  return [szoveg(id), v];
+};
 const vizsga = (x: Obj): VizsgaEredmeny => ({
   id: szoveg(x.id), kezdet: szam(x.kezdet), vege: szam(x.vege), pont: szam(x.pont), maxPont: szam(x.maxPont), sikeres: igaz(x.sikeres),
   temak: lista(x.temak).map((t) => temaEredmeny(obj(t))),
+  ...(x.valaszok !== undefined && { valaszok: lista(x.valaszok).map(vizsgaValasz) }),
 });
 
 /** Kívülről jött (letöltött vagy importált) haladás teljes ellenőrzése. Hibásnál kivételt dob, félig sosem fogad el semmit. */

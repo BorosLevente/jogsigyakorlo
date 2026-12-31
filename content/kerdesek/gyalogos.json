@@ -246,6 +246,9 @@
     "id": "gyalogos-011",
     "tema": "gyalogos",
     "szoveg": "Keskeny úton „Gyermekszállítás” táblás busz áll, mind a négy irányjelzője villog, gyerekek szállnak ki. Szemből érkezel. Elhaladhatsz mellette?",
+    "kep": {
+      "helyzet": "gyermekbusz"
+    },
     "valaszok": [
       {
         "szoveg": "Nem, meg kell várnod, amíg a ki- és beszállás véget ér.",
@@ -444,6 +447,9 @@
     "id": "gyalogos-019",
     "tema": "gyalogos",
     "szoveg": "Jobbra mutató zöld nyilat kaptál. A keresztező úton gyalogosok haladnak át szabad jelzésnél. Mi a szabály?",
+    "kep": {
+      "helyzet": "zold-nyil-gyalogos"
+    },
     "valaszok": [
       {
         "szoveg": "Elsőbbséget adsz a gyalogosoknak.",
@@ -468,6 +474,9 @@
     "id": "gyalogos-020",
     "tema": "gyalogos",
     "szoveg": "Balra kanyarodsz, a mellékutcán zebra nélkül gyalogos megy át. Kinek van elsőbbsége?",
+    "kep": {
+      "helyzet": "balra-gyalogos"
+    },
     "valaszok": [
       {
         "szoveg": "A gyalogosnak.",

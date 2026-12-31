@@ -67,7 +67,7 @@ for (const l of leckek) if (!temaIdk.has(l.tema)) hiba(l.id, `ismeretlen téma: 
 for (const t of tablak) if (!existsSync(join(gyoker, 'public', t.kep))) hiba(t.id, `hiányzó kép: public/${t.kep}`);
 for (const h of helyzetek) {
   for (const { tabla } of h.tablak ?? []) if (!tablaIdk.has(tabla)) hiba(h.id, `ismeretlen tábla: ${tabla}`);
-  for (const j of h.jarmuvek) if (!h.karok.includes(j.honnan) || !h.karok.includes(j.hova) || j.honnan === j.hova) hiba(h.id, `lehetetlen útvonal: ${j.jel}`);
+  if (h.tipus === 'kereszt') for (const j of h.jarmuvek) if (!h.karok.includes(j.honnan) || !h.karok.includes(j.hova) || j.honnan === j.hova) hiba(h.id, `lehetetlen útvonal: ${j.jel}`);
   if (h.jarmuvek.filter((j) => j.sajat).length > 1) hiba(h.id, 'legfeljebb egy saját jármű lehet');
 }
 const maiNap = new Date(Date.now() + 86_400_000).toISOString().slice(0, 10);

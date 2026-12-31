@@ -5,7 +5,7 @@ import { megjelenesTar, vizsgaTar, type Megjelenes } from './logika/tarolo';
 import { Kezdolap } from './oldalak/Kezdolap';
 import { Leckek, LeckeOldal } from './oldalak/Leckek';
 import { Kviz } from './oldalak/Kviz';
-import { Vizsga } from './oldalak/Vizsga';
+import { KorabbiVizsga, Vizsga } from './oldalak/Vizsga';
 import { Tablak } from './oldalak/Tablak';
 import { Elsosegely, Gyakorlat } from './oldalak/Elsosegely';
 import { Forrasok } from './oldalak/Forrasok';
@@ -75,6 +75,7 @@ export function App() {
           <Route path="/leckek/:id" element={<LeckeOldal />} />
           <Route path="/kviz" element={<Kviz key={search} />} />
           <Route path="/vizsga" element={<Vizsga />} />
+          <Route path="/vizsga/:id" element={<KorabbiVizsga />} />
           <Route path="/tablak" element={<Tablak key={search} />} />
           <Route path="/elsosegely" element={<Elsosegely key={search} />} />
           <Route path="/elsosegely/:id" element={<Gyakorlat key={pathname} />} />

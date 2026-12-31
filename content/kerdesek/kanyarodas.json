@@ -129,6 +129,9 @@
     "id": "kanyarodas-006",
     "tema": "kanyarodas",
     "szoveg": "Balra kanyarodsz. Szemből egy autó jobbra, ugyanabba az utcába kanyarodik. Kinek van elsőbbsége?",
+    "kep": {
+      "helyzet": "balra-szembol-jobbra"
+    },
     "valaszok": [
       {
         "szoveg": "A szembejövő, jobbra kanyarodó autónak.",
@@ -177,6 +180,9 @@
     "id": "kanyarodas-008",
     "tema": "kanyarodas",
     "szoveg": "Balra kanyarodsz. Az úttest bal oldala mellett kerékpárút fut, rajta kerékpáros közeledik a kereszteződéshez. Kinek van elsőbbsége?",
+    "kep": {
+      "helyzet": "balra-kerekparut"
+    },
     "valaszok": [
       {
         "szoveg": "A kerékpárosnak.",
@@ -426,6 +432,9 @@
     "id": "kanyarodas-018",
     "tema": "kanyarodas",
     "szoveg": "Balra kanyarodsz, és veled azonos irányból villamos érkezik, egyenesen halad tovább. Kinek van elsőbbsége?",
+    "kep": {
+      "helyzet": "villamos-mogotted"
+    },
     "valaszok": [
       {
         "szoveg": "A villamosnak.",
@@ -474,6 +483,9 @@
     "id": "kanyarodas-020",
     "tema": "kanyarodas",
     "szoveg": "A lámpa piros, mellette a kiegészítő lámpa jobbra mutató zöld nyilat ad. Jobbra kanyarodhatsz?",
+    "kep": {
+      "helyzet": "piros-zold-nyillal"
+    },
     "valaszok": [
       {
         "szoveg": "Igen, a nyíl irányában továbbhaladhatsz.",
@@ -492,6 +504,60 @@
     "pont": 1,
     "jogszabalyhely": "KRESZ 9. § (5)",
     "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-021",
+    "tema": "kanyarodas",
+    "szoveg": "Jobbra kanyarodsz, melletted a kerékpárúton kerékpáros halad egyenesen. Kinek van elsőbbsége?",
+    "kep": {
+      "helyzet": "jobbra-kerekparut"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A kerékpárosnak.",
+        "magyarazat": "Jobbra kanyarodva elsőbbséget adsz annak, aki az úttest melletti, attól jobbra eső kerékpárúton érkezik."
+      },
+      {
+        "szoveg": "Neked, mert te az úttesten haladsz.",
+        "magyarazat": "A kerékpárút melletti haladás nem ad neked elsőbbséget, ha keresztezed."
+      },
+      {
+        "szoveg": "Neked, mert előbb jeleztél.",
+        "magyarazat": "Az irányjelzés a szándékodat mutatja, elsőbbséget nem ad."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 31. § (5) b)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kanyarodas-022",
+    "tema": "kanyarodas",
+    "szoveg": "Balra kanyarodsz. Kinek kell elsőbbséget adnod?",
+    "kep": {
+      "helyzet": "balra-szembejovo-gyalogos"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Az A autónak és a gyalogosnak is.",
+        "magyarazat": "Balra kanyarodva a szemből egyenesen haladót és azt a gyalogost is elengeded, aki azon az úttesten megy át, amelyre bekanyarodsz."
+      },
+      {
+        "szoveg": "Csak az A autónak.",
+        "magyarazat": "A gyalogosnak zebra nélkül is elsőbbsége van azon az úttesten, amelyre bekanyarodsz."
+      },
+      {
+        "szoveg": "Csak a gyalogosnak.",
+        "magyarazat": "A szemből egyenesen haladó A autót is el kell engedned."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 31. § (5) a); 31. § (5) c) ca); 43. § (1)",
+    "ellenorizve": "2026-12-31",
     "statusz": "ellenőrzött"
   }
 ]

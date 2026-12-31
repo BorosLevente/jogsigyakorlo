@@ -51,6 +51,9 @@
     "id": "vasut-003",
     "tema": "vasut",
     "szoveg": "A fénysorompón sem piros, sem fehér fény nem világít. Mi a teendőd?",
+    "kep": {
+      "helyzet": "fenysorompo-sotet"
+    },
     "valaszok": [
       {
         "szoveg": "Megállsz, és csak akkor hajtasz át, ha a pálya kellően belátható, és biztosan nem jön vonat.",
@@ -99,6 +102,9 @@
     "id": "vasut-005",
     "tema": "vasut",
     "szoveg": "A fehér fény villog, de az átjáró túloldalán áll a kocsisor, és nem férsz mögé. Mit teszel?",
+    "kep": {
+      "helyzet": "atjaro-torlodas"
+    },
     "valaszok": [
       {
         "szoveg": "Az átjáró előtt megállsz, amíg felszabadul a hely.",
@@ -333,6 +339,9 @@
     "id": "vasut-014",
     "tema": "vasut",
     "szoveg": "Elment a vonat, a félsorompó rúdja éppen emelkedik. Elindulhatsz?",
+    "kep": {
+      "helyzet": "felsorompo-emelkedik"
+    },
     "valaszok": [
       {
         "szoveg": "Nem, meg kell várni, amíg a rúd teljesen kinyílik, és fehér fény villog.",

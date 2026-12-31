@@ -47,7 +47,9 @@ const kesobbi = <T>(ido: (x: T) => number) => (x: T, y: T): T =>
 /** Két eszköz haladását fésüli össze: elemenként a frissebb nyer, a vizsgák uniója marad. */
 export function fesul(a: Haladas, b: Haladas): Haladas {
   const kartya = kesobbi<Kartya>((k) => k.utolso);
-  const vizsgak = new Map([...a.vizsgak, ...b.vizsgak].map((v) => [v.id, v]));
+  // Egy régebbi verziót futtató eszköz a válaszok nélkül írja vissza a vizsgát: a teljesebb példány marad meg.
+  const vizsgak = new Map<string, VizsgaEredmeny>();
+  for (const v of [...a.vizsgak, ...b.vizsgak]) if (!vizsgak.get(v.id)?.valaszok) vizsgak.set(v.id, v);
   return {
     verzio: 1,
     kerdesek: rekordFesules(a.kerdesek, b.kerdesek, kartya),

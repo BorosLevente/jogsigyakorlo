@@ -58,7 +58,7 @@ Adj egy új elemet a megfelelő `content/kerdesek/<téma>.json` lista végére. 
 
 - `id`: egyedi, és később se változtasd meg, mert a haladásod ehhez kötődik.
 - `helyes`: a jó válasz sorszáma, **0-tól** számolva. A válaszokat az oldal megkeveri.
-- `kep`: elhagyható. Tábla: `{ "tabla": "<tábla id>" }`, forgalmi helyzet: `{ "helyzet": "<helyzet id>" }`.
+- `kep`: elhagyható. Tábla: `{ "tabla": "<tábla id>" }`, forgalmi helyzet: `{ "helyzet": "<helyzet id>" }`. A helyzet a `content/helyzetek.json` fájlban van: `kereszt` (kereszteződés, körforgalom) vagy `szakasz` (egyenes út); a lehetséges mezőket a `src/tartalom/sema.ts` írja le.
 - `pont`: 1 vagy 3.
 - `statusz`: `ellenőrzött` vagy `ellenőrizendő`. Próbavizsgába csak ellenőrzött kerül. Ha még nem nézted meg a jogszabályt, legyen `ellenőrizendő`, az `ellenorizve` pedig `null`.
 - Saját kérdést írj, hivatalos vagy tankönyvi kérdést ne másolj ide: a repó nyilvános.

@@ -26,6 +26,8 @@ export interface VizsgaEredmeny {
   maxPont: number;
   sikeres: boolean;
   temak: TemaEredmeny[];
+  /** Kérdésenként: azonosító és a megjelölt válasz eredeti sorszáma. A régebbi vizsgáknál hiányzik. */
+  valaszok?: [string, number | null][];
 }
 
 /** Témák között egyenletesen, azon belül véletlenszerűen választ db kérdést. */
@@ -99,5 +101,6 @@ export function ertekel(v: FolyoVizsga, most: number): VizsgaEredmeny {
     maxPont: v.konfig.maxPont,
     sikeres: pont >= v.konfig.sikeresPont,
     temak: [...temak.values()],
+    valaszok: v.kerdesek.map((k, i) => [k.id, v.valaszok[i]]),
   };
 }

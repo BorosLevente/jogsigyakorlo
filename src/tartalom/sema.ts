@@ -24,28 +24,92 @@ export const temaSema = z.strictObject({ id: azonosito, cim: szoveg, leiras: szo
 
 const irany = z.enum(['lent', 'fent', 'bal', 'jobb']);
 
-export const helyzetSema = z.strictObject({
+const jarmuFajta = z.enum(['auto', 'taxi', 'busz', 'villamos', 'mento', 'kerekpar', 'motor', 'traktor', 'hokotro', 'teherauto']);
+const lampaAllas = z.enum(['zold', 'sarga', 'piros', 'piros-sarga', 'villogo-sarga', 'nyil-jobb', 'piros-nyil-jobb']);
+const helyzetAlap = {
   id: azonosito,
   /** Semleges leírás képernyőolvasóhoz: a helyes választ nem árulhatja el. */
   leiras: szoveg,
+  kornyezet: z.enum(['varos', 'videk']).optional(),
+};
+
+/** Kereszteződés vagy körforgalom. */
+export const keresztSema = z.strictObject({
+  ...helyzetAlap,
+  tipus: z.literal('kereszt'),
   karok: z.array(irany).min(2),
+  korforgalom: z.boolean().optional(),
   foldut: z.array(irany).optional(),
   zebra: z.array(irany).optional(),
   villamospalya: z.enum(['vizszintes', 'fuggoleges']).optional(),
+  /** A függőleges út mellett, a rajz bal vagy jobb oldalán futó kerékpárút. */
+  kerekparut: z.enum(['bal', 'jobb']).optional(),
   tablak: z.array(z.strictObject({ kar: irany, tabla: azonosito })).optional(),
+  /** Kanyarodó főútvonal: a vastagon jelölt két kar a kiegészítő táblákon. */
+  fout: z.array(irany).length(2).optional(),
+  lampak: z.array(z.strictObject({ kar: irany, allas: lampaAllas })).optional(),
   jarmuvek: z
     .array(
       z.strictObject({
         jel: szoveg,
-        fajta: z.enum(['auto', 'villamos', 'mento', 'kerekpar', 'busz']),
+        fajta: jarmuFajta,
         honnan: irany,
         hova: irany,
         sajat: z.boolean().optional(),
+        /** Már a körforgalomban jár. */
+        korben: z.boolean().optional(),
+        /** A kijárati ágban áll, ennyiedikként. */
+        kint: z.int().min(0).max(1).optional(),
+        /** Lemaradva, a többi jármű mögött jön. */
+        hatul: z.boolean().optional(),
+        /** A kerékpárúton halad. */
+        kerekparuton: z.boolean().optional(),
       }),
     )
     .min(1),
   gyalogos: z.array(irany).optional(),
 });
+
+/** Egyenes útszakasz felülnézetből; a saját irány felfelé tart. A rajz 480 széles és 560 magas, az y felülről nő. */
+export const szakaszSema = z.strictObject({
+  ...helyzetAlap,
+  tipus: z.literal('szakasz'),
+  savok: z.strictObject({ szembe: z.int().min(0).max(2), sajat: z.int().min(1).max(3) }),
+  savszel: z.int().min(50).max(120).optional(),
+  /** A két irányt elválasztó vonal; a zaro-terelo a saját oldalon szaggatott. */
+  kozep: z.enum(['terelo', 'zaro', 'zaro-terelo', 'terelo-zaro', 'nincs']).optional(),
+  villamospalya: z.boolean().optional(),
+  nyitottKerekparsav: z.boolean().optional(),
+  zebra: z.int().optional(),
+  vasut: z.strictObject({ y: z.int(), feny: z.enum(['piros', 'feher', 'sotet']).optional(), rud: z.enum(['nyitva', 'mozog', 'zarva']).optional() }).optional(),
+  /** A jobb szélső saját sáv itt megszűnik. */
+  megszunik: z.int().optional(),
+  akadaly: z.strictObject({ y: z.int(), hossz: z.int().positive() }).optional(),
+  jarmuvek: z
+    .array(
+      z.strictObject({
+        jel: szoveg,
+        fajta: jarmuFajta,
+        /** Pozitív: saját irány, 1 = jobb szélső sáv. Negatív: szembejövő, -1 = a széle felőli sáv. */
+        sav: z.int().refine((n) => n !== 0, 'a sáv nem lehet 0'),
+        /** Az orra. */
+        y: z.int(),
+        eltol: z.number().optional(),
+        sajat: z.boolean().optional(),
+        index: z.enum(['bal', 'jobb', 'mind']).optional(),
+        fek: z.boolean().optional(),
+        ut: z.enum(['egyenes', 'elozes', 'jobbrol', 'savvaltas-bal']).optional(),
+        /** Eddig a magasságig tart a nyíl. */
+        cel: z.int().optional(),
+      }),
+    )
+    .min(1),
+  gyalogosok: z.array(z.strictObject({ x: z.int(), y: z.int(), irany: z.enum(['bal', 'jobb']), gyermek: z.boolean().optional() })).optional(),
+  tablak: z.array(z.strictObject({ tabla: azonosito, y: z.int(), oldal: z.enum(['bal', 'jobb']) })).optional(),
+  meret: z.array(z.strictObject({ szoveg, x1: z.int(), y1: z.int(), x2: z.int(), y2: z.int() })).optional(),
+});
+
+export const helyzetSema = z.discriminatedUnion('tipus', [keresztSema, szakaszSema]);
 
 export const kerdesSema = z.strictObject({
   id: azonosito,
@@ -85,6 +149,9 @@ export const leckeFejSema = z.strictObject({
 export type VizsgaKonfig = z.infer<typeof vizsgaKonfigSema>;
 export type Tema = z.infer<typeof temaSema>;
 export type Irany = z.infer<typeof irany>;
+export type JarmuFajta = z.infer<typeof jarmuFajta>;
+export type KeresztHelyzet = z.infer<typeof keresztSema>;
+export type SzakaszHelyzet = z.infer<typeof szakaszSema>;
 export type Helyzet = z.infer<typeof helyzetSema>;
 export type Kerdes = z.infer<typeof kerdesSema>;
 export type Tabla = z.infer<typeof tablaSema>;

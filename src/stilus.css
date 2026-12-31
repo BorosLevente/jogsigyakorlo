@@ -156,29 +156,12 @@ summary { cursor: pointer; }
 .anyag > span { flex: 1 1 12rem; min-width: 0; overflow-wrap: anywhere; }
 .anyag .gombsor { margin: 0; flex: none; }
 
-/* Forgalmi helyzetek: a rajz mindkét módban ugyanaz, mint egy térkép. */
-.helyzet { width: 100%; max-width: 22rem; border-radius: 0.5rem; }
-.helyzet .fu { fill: #b9d3a8; }
-.helyzet .aszfalt { fill: #6b737b; }
-.helyzet .foldut { fill: #b98d5b; }
-.helyzet .terelo { stroke: #fff; stroke-width: 3; stroke-dasharray: 14 10; }
-.helyzet .sin line { stroke: #23282d; stroke-width: 2.5; }
-.helyzet .zebra rect { fill: #fff; }
-.helyzet .ut { fill: none; stroke: #ffd84d; stroke-width: 4; stroke-dasharray: 9 6; }
-.helyzet .ut.sajat { stroke: #fff; stroke-dasharray: none; }
-.helyzet .nyilhegy { fill: #fff; }
-.helyzet .jarmu rect { fill: #d9822b; stroke: #14181c; stroke-width: 1.5; }
-.helyzet .jarmu.sajat rect { fill: #2f7bd0; }
-.helyzet .jarmu.villamos rect { fill: #f2c811; }
-.helyzet .jarmu.mento rect { fill: #fff; }
-.helyzet .jarmu.busz rect { fill: #4aa3a0; }
-.helyzet .jarmu .uveg { fill: #dfeaf3; stroke: none; }
-.helyzet .jarmu .kekfeny { fill: #1c4fd6; stroke: none; }
-.helyzet .kormany { stroke: #14181c; stroke-width: 3; }
-.helyzet .jel { font: 700 17px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; fill: #14181c; }
-.helyzet .gyalogos { stroke: #b3261e; stroke-width: 3; fill: none; stroke-linecap: round; }
-.helyzet .gyalogos circle { fill: #b3261e; }
-.helyzet .gyalogut { stroke: #ffd84d; stroke-dasharray: 5 7; }
+/* Forgalmi helyzetek: a rajz mindkét módban ugyanaz, mint egy légi felvétel. */
+.abra { display: block; width: 100%; max-width: 30rem; margin: 0 auto; border-radius: 0.75rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .abra .index { animation: villog 0.9s steps(1) infinite; }
+}
+@keyframes villog { 60% { opacity: 0.15; } }
 
 .lepes { min-height: 14rem; }
 .lepes h1 { font-size: 1.375rem; }

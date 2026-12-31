@@ -438,6 +438,9 @@
     "id": "kerekpar-019",
     "tema": "kerekpar",
     "szoveg": "Kerékpárost előzöl. Mire kell ügyelned?",
+    "kep": {
+      "helyzet": "kerekparos-elozes"
+    },
     "valaszok": [
       {
         "szoveg": "Megfelelő oldaltávolságot tartasz.",

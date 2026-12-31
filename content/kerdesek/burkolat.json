@@ -372,6 +372,9 @@
     "id": "burkolat-015",
     "tema": "burkolat",
     "szoveg": "Nyitott kerékpársáv mellett haladsz egy keskeny úton, és szemből busz jön. Ráhajthatsz a nyitott kerékpársávra?",
+    "kep": {
+      "helyzet": "nyitott-kerekparsav"
+    },
     "valaszok": [
       {
         "szoveg": "Igen, ha az egymás melletti elhaladáshoz szükséges, az irányváltoztatás szabályai szerint.",

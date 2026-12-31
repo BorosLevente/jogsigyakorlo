@@ -3,13 +3,15 @@ import { Link, useSearchParams } from 'react-router-dom';
 import type { Kerdes } from '../tartalom/sema';
 import { KERDESEK, TEMAK, temaCim } from '../tartalom';
 import { KerdesKep } from '../elemek/KerdesKep';
+import { gyengePontok, NAPI_DB } from '../logika/gyenge';
 import { kerdesValasz } from '../logika/haladas';
 import { kever } from '../logika/kever';
 import { esedekesE } from '../logika/leitner';
 import { haladasTar } from '../logika/tarolo';
 
-type Mod = 'mind' | 'mai' | 'hibaim';
+type Mod = 'mind' | 'gyenge' | 'mai' | 'hibaim';
 interface Kor { kerdesek: Kerdes[]; sorrendek: number[][] }
+const ujKor = (kerdesek: Kerdes[]): Kor => ({ kerdesek, sorrendek: kerdesek.map(() => kever([0, 1, 2])) });
 
 export function Kviz() {
   const [parameterek] = useSearchParams();
@@ -17,26 +19,30 @@ export function Kviz() {
   const kertTema = parameterek.get('tema');
   const kertMod = parameterek.get('mod');
   const [temak, setTemak] = useState<string[]>(() => (TEMAK.some((t) => t.id === kertTema) ? [kertTema!] : TEMAK.map((t) => t.id)));
-  const [mod, setMod] = useState<Mod>(kertMod === 'mai' || kertMod === 'hibaim' ? kertMod : 'mind');
+  const [mod, setMod] = useState<Mod>(kertMod === 'mai' || kertMod === 'hibaim' || kertMod === 'gyenge' ? kertMod : 'mind');
   const [darab, setDarab] = useState(10);
-  const [kor, setKor] = useState<Kor | null>(null);
+  const [kor, setKor] = useState<Kor | null>(() => {
+    // A kezdőlap gombja egyből indítja a napi gyakorlást.
+    const napi = kertMod === 'gyenge' ? gyengePontok(KERDESEK, h, Date.now()) : [];
+    return napi.length ? ujKor(kever(napi)) : null;
+  });
 
   const most = Date.now();
   const szurt = (m: Mod) =>
     KERDESEK.filter((k) => temak.includes(k.tema)).filter((k) => {
       const kartya = h.kerdesek[k.id];
-      return m === 'mind' || (m === 'mai' ? esedekesE(kartya, most) : !!kartya && kartya.doboz > 0);
+      return m === 'mind' || m === 'gyenge' || (m === 'mai' ? esedekesE(kartya, most) : !!kartya && kartya.doboz > 0);
     });
 
   if (kor) return <Futas kor={kor} vege={() => setKor(null)} />;
 
   const elerheto = szurt(mod);
   const indit = () => {
-    const kerdesek = kever(elerheto).slice(0, darab || undefined);
-    setKor({ kerdesek, sorrendek: kerdesek.map(() => kever([0, 1, 2])) });
+    setKor(ujKor(mod === 'gyenge' ? kever(gyengePontok(elerheto, h, Date.now(), darab || NAPI_DB)) : kever(elerheto).slice(0, darab || undefined)));
   };
   const MODOK: [Mod, string, string][] = [
     ['mind', 'Minden kérdés', 'Véletlen sorrendben'],
+    ['gyenge', 'Gyenge pontjaim', 'Ami a legrosszabbul megy, és a gyenge témák új kérdései'],
     ['mai', 'Mai ismétlések', 'Ami mára esedékes'],
     ['hibaim', 'Csak a hibáim', 'Minden elrontott, amíg végig nem jut a dobozokon'],
   ];
@@ -59,7 +65,7 @@ export function Kviz() {
           {MODOK.map(([ertek, cim, leiras]) => (
             <label key={ertek} className="valaszto">
               <input type="radio" name="mod" checked={mod === ertek} onChange={() => setMod(ertek)} />
-              <span>{cim} ({szurt(ertek).length})<small>{leiras}</small></span>
+              <span>{cim}{ertek !== 'gyenge' && ` (${szurt(ertek).length})`}<small>{leiras}</small></span>
             </label>
           ))}
         </fieldset>

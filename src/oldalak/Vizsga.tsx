@@ -1,10 +1,12 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useParams } from 'react-router-dom';
+import type { Kerdes } from '../tartalom/sema';
 import { KERDESEK, VIZSGA, temaCim } from '../tartalom';
 import { KerdesKep } from '../elemek/KerdesKep';
+import { vizsgaDatum, VizsgaSor } from '../elemek/VizsgaSor';
 import { vizsgaRogzites } from '../logika/haladas';
 import { haladasTar, vizsgaTar } from '../logika/tarolo';
-import { ertekel, hatralevoMs, idoSzoveg, lejart, valaszol, vizsgaInditas, type FolyoVizsga } from '../logika/vizsga';
+import { ertekel, hatralevoMs, idoSzoveg, lejart, valaszol, vizsgaInditas, type FolyoVizsga, type VizsgaEredmeny } from '../logika/vizsga';
 
 export function Vizsga() {
   const folyo = vizsgaTar.hasznal();
@@ -26,6 +28,7 @@ export function Vizsga() {
 }
 
 function Bevezeto() {
+  const vizsgak = [...haladasTar.hasznal().vizsgak].sort((a, b) => b.vege - a.vege);
   const [hiba, setHiba] = useState('');
   const indit = () => {
     try {
@@ -46,10 +49,16 @@ function Bevezeto() {
           <li>Közben nincs visszajelzés, a válaszaidat a végéig módosíthatod.</li>
           <li>Az óra akkor is jár, ha frissíted vagy bezárod az oldalt. A válaszaid megmaradnak.</li>
         </ul>
-        <p className="figyelem">A kérdések egyelőre csak ezekből a témákból jönnek: elsőbbség, sebesség, megállás és várakozás. Az eredmény ezért még nem mutatja a teljes felkészültségedet.</p>
         <button className="gomb" onClick={indit}>Vizsga indítása</button>
         {hiba && <p className="rossz" role="alert">{hiba}</p>}
       </section>
+      {vizsgak.length > 0 && (
+        <section className="kartya">
+          <h2>Korábbi próbavizsgák ({vizsgak.length})</h2>
+          <p className="halvany">Válassz egyet, és megnézheted, mit rontottál el és miért.</p>
+          <ul className="lista valaszthato">{vizsgak.map((v) => <VizsgaSor key={v.id} v={v} />)}</ul>
+        </section>
+      )}
     </>
   );
 }
@@ -126,15 +135,46 @@ function Folyo({ v, befejez }: { v: FolyoVizsga; befejez: () => void }) {
   );
 }
 
+/** Egy korábbi próbavizsga a rögzített haladásból. */
+export function KorabbiVizsga() {
+  const { id } = useParams();
+  const e = haladasTar.hasznal().vizsgak.find((v) => v.id === id);
+  if (!e) return <><h1>Nincs ilyen próbavizsga</h1><p><Link to="/vizsga">Próbavizsgák</Link></p></>;
+  const tetelek = e.valaszok?.map(([kid, valasz]) => ({ id: kid, k: KERDESEK.find((x) => x.id === kid), valasz }));
+  return (
+    <>
+      <p className="halvany">{vizsgaDatum.format(e.vege)}, {Math.max(1, Math.round((e.vege - e.kezdet) / 60_000))} perc</p>
+      <Eredmeny e={e} />
+      {tetelek ? <Tetelek tetelek={tetelek} /> : <p className="figyelem">Ennél a régebbi vizsgánál még nem mentette el az oldal a válaszaidat, ezért csak a pontszám látszik. Az új vizsgáknál már minden kérdés visszanézhető.</p>}
+      <div className="gombsor">
+        <Link className="gomb" to="/vizsga">Próbavizsgák</Link>
+        <Link className="gomb masodlagos" to="/kviz?mod=hibaim">Hibáim gyakorlása</Link>
+      </div>
+    </>
+  );
+}
+
 function Kiertekeles({ v, ujra }: { v: FolyoVizsga; ujra: () => void }) {
   const e = useMemo(() => ertekel(v, Date.now()), [v]);
-  const hibak = v.kerdesek.map((k, i) => ({ k, valasz: v.valaszok[i] })).filter((x) => x.valasz !== x.k.helyes);
+  return (
+    <>
+      <Eredmeny e={e} sikeresPont={v.konfig.sikeresPont} />
+      <Tetelek tetelek={v.kerdesek.map((k, i) => ({ id: k.id, k, valasz: v.valaszok[i] }))} ismetles />
+      <div className="gombsor">
+        <Link className="gomb" to="/">Kezdőlap</Link>
+        <button className="gomb masodlagos" onClick={ujra}>Új próbavizsga</button>
+      </div>
+    </>
+  );
+}
+
+function Eredmeny({ e, sikeresPont }: { e: VizsgaEredmeny; sikeresPont?: number }) {
   return (
     <>
       <section className="kartya eredmeny">
         <h1 className={e.sikeres ? 'jo' : 'rossz'}>{e.sikeres ? 'Sikeres' : 'Sikertelen'}</h1>
         <p className="nagy">{e.pont}/{e.maxPont} pont</p>
-        <p>A sikerhez {v.konfig.sikeresPont} pont kell.</p>
+        {sikeresPont !== undefined && <p>A sikerhez {sikeresPont} pont kell.</p>}
       </section>
       <section className="kartya">
         <h2>Témánként</h2>
@@ -147,25 +187,46 @@ function Kiertekeles({ v, ujra }: { v: FolyoVizsga; ujra: () => void }) {
           ))}
         </ul>
       </section>
+    </>
+  );
+}
+
+interface Tetel { id: string; k: Kerdes | undefined; valasz: number | null }
+
+function Tetelek({ tetelek, ismetles }: { tetelek: Tetel[]; ismetles?: boolean }) {
+  const hibak = tetelek.filter((x) => x.k && x.valasz !== x.k.helyes);
+  const jok = tetelek.filter((x) => x.k && x.valasz === x.k.helyes);
+  const eltunt = tetelek.length - hibak.length - jok.length;
+  return (
+    <>
       {hibak.length > 0 && (
         <section className="kartya">
           <h2>Hibás és üres válaszok ({hibak.length})</h2>
-          <p className="halvany">Ezek holnap visszatérnek az ismétlések között.</p>
-          {hibak.map(({ k, valasz }) => (
-            <details key={k.id} className="hiba">
-              <summary>{k.szoveg}</summary>
-              <KerdesKep kep={k.kep} />
-              <p><strong>A válaszod:</strong> {valasz === null ? 'nem válaszoltál' : `${k.valaszok[valasz].szoveg} – ${k.valaszok[valasz].magyarazat}`}</p>
-              <p><strong className="jo">Helyes:</strong> {k.valaszok[k.helyes].szoveg} – {k.valaszok[k.helyes].magyarazat}</p>
-              <p className="halvany">{k.jogszabalyhely}</p>
-            </details>
-          ))}
+          {ismetles && <p className="halvany">Ezek holnap visszatérnek az ismétlések között.</p>}
+          {hibak.map((x) => <TetelSor key={x.id} k={x.k!} valasz={x.valasz} />)}
         </section>
       )}
-      <div className="gombsor">
-        <Link className="gomb" to="/">Kezdőlap</Link>
-        <button className="gomb masodlagos" onClick={ujra}>Új próbavizsga</button>
-      </div>
+      {jok.length > 0 && (
+        <details className="kartya">
+          <summary>Helyes válaszok ({jok.length})</summary>
+          {jok.map((x) => <TetelSor key={x.id} k={x.k!} valasz={x.valasz} />)}
+        </details>
+      )}
+      {eltunt > 0 && <p className="halvany">{eltunt} kérdés azóta kikerült a gyakorlóból, ezek nem láthatók.</p>}
     </>
+  );
+}
+
+function TetelSor({ k, valasz }: { k: Kerdes; valasz: number | null }) {
+  // A rajz csak lenyitáskor készül el, különben 55 kérdésnél lassú lenne az oldal.
+  const [nyitva, setNyitva] = useState(false);
+  return (
+    <details className="hiba" onToggle={(e) => setNyitva(e.currentTarget.open)}>
+      <summary>{k.szoveg} <span className="halvany">({k.pont} pont)</span></summary>
+      {nyitva && <KerdesKep kep={k.kep} />}
+      {valasz !== k.helyes && <p><strong className="rossz">A válaszod:</strong> {valasz === null ? 'nem válaszoltál' : `${k.valaszok[valasz].szoveg} – ${k.valaszok[valasz].magyarazat}`}</p>}
+      <p><strong className="jo">Helyes:</strong> {k.valaszok[k.helyes].szoveg} – {k.valaszok[k.helyes].magyarazat}</p>
+      <p className="halvany">{k.jogszabalyhely}</p>
+    </details>
   );
 }

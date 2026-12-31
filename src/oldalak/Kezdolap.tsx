@@ -1,10 +1,11 @@
 import { Link } from 'react-router-dom';
-import { KERDESEK, LECKEK, TABLAK, TEMAK, VIZSGA } from '../tartalom';
+import { KERDESEK, LECKEK, TABLAK, TEMAK, VIZSGA, temaCim } from '../tartalom';
+import { gyengeTemak, maiValaszok, NAPI_DB } from '../logika/gyenge';
 import { esedekesE } from '../logika/leitner';
 import { hatralevoMs, idoSzoveg, lejart } from '../logika/vizsga';
+import { VizsgaSor } from '../elemek/VizsgaSor';
 import { allapotTar, elsosegelyTar, haladasTar, kapcsolatTar, vizsgaTar } from '../logika/tarolo';
 
-const datum = new Intl.DateTimeFormat('hu-HU', { dateStyle: 'medium', timeStyle: 'short' });
 
 export function Kezdolap() {
   const h = haladasTar.hasznal();
@@ -16,6 +17,8 @@ export function Kezdolap() {
   const kerdesDb = KERDESEK.filter((k) => esedekesE(h.kerdesek[k.id], most)).length;
   const tablaDb = TABLAK.filter((t) => esedekesE(h.tablak[t.id], most)).length;
   const segelyDb = segely?.tartalom.tetelek.filter((t) => esedekesE(h.tablak[t.id], most)).length ?? 0;
+  const gyenge = gyengeTemak(KERDESEK, h);
+  const ma = maiValaszok(h, most);
   const vizsgak = [...h.vizsgak].sort((a, b) => b.vege - a.vege).slice(0, 5);
 
   return (
@@ -44,6 +47,16 @@ export function Kezdolap() {
         )}
       </section>
       <section className="kartya">
+        <h2>Gyenge pontjaim</h2>
+        {gyenge.length > 0 ? (
+          <p>Most ezek mennek a legnehezebben: <strong>{gyenge.map(temaCim).join(', ')}</strong>.</p>
+        ) : (
+          <p>Még nincs elég válaszod ahhoz, hogy lássam a gyenge pontjaidat. Addig vegyes kérdéseket kapsz.</p>
+        )}
+        <Link className="gomb" to="/kviz?mod=gyenge">Napi {NAPI_DB} kérdés</Link>
+        {ma > 0 && <p className="halvany">Ma eddig {ma} kérdést válaszoltál meg.</p>}
+      </section>
+      <section className="kartya">
         <h2>Haladás témánként</h2>
         <ul className="temak">
           {TEMAK.map((t) => {
@@ -69,12 +82,9 @@ export function Kezdolap() {
         {vizsgak.length === 0 ? (
           <p>Még nem volt próbavizsgád. {VIZSGA.kerdesSzam} kérdés, {VIZSGA.percek} perc, {VIZSGA.sikeresPont} ponttól sikeres.</p>
         ) : (
-          <ul className="lista vizsgalista">
+          <ul className="lista vizsgalista valaszthato">
             {vizsgak.map((v) => (
-              <li key={v.id} className="sor">
-                <span>{datum.format(v.vege)}</span>
-                <span className={v.sikeres ? 'jo' : 'rossz'}>{v.pont}/{v.maxPont} pont, {v.sikeres ? 'sikeres' : 'sikertelen'}</span>
-              </li>
+              <VizsgaSor key={v.id} v={v} />
             ))}
           </ul>
         )}
