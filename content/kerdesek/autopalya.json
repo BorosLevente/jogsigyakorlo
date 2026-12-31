@@ -490,5 +490,101 @@
     "jogszabalyhely": "KRESZ 11. § (3)",
     "ellenorizve": "2026-12-30",
     "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-021",
+    "tema": "autopalya",
+    "szoveg": "Az autópálya pihenőjéből kihajtva észreveszed, hogy ott maradt a telefonod. Visszatolathatsz?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, autópályán tilos hátramenetet végezni.",
+        "magyarazat": "A következő lehajtónál kell megfordulnod az útvonallal."
+      },
+      {
+        "szoveg": "Igen, a leállósávon.",
+        "magyarazat": "A leállósávon sem szabad."
+      },
+      {
+        "szoveg": "Igen, vészvillogóval.",
+        "magyarazat": "A vészvillogó nem ad kivételt."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 37. § (3) b); 33. § (2)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-022",
+    "tema": "autopalya",
+    "szoveg": "A gyorsítósávban vagy, és be akarsz sorolni. Kinek van elsőbbsége?",
+    "valaszok": [
+      {
+        "szoveg": "Az autópályán haladóknak.",
+        "magyarazat": "Sávot változtatsz, ezért te adsz elsőbbséget. Gyorsíts, hogy a forgalom ütemében tudj besorolni."
+      },
+      {
+        "szoveg": "Neked, mert jobbról jössz.",
+        "magyarazat": "Itt az irányváltoztatás szabálya dönt."
+      },
+      {
+        "szoveg": "Felváltva mentek.",
+        "magyarazat": "Ilyen szabály itt nincs."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 29. § (1)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-023",
+    "tema": "autopalya",
+    "szoveg": "Kétsávos irányú autópályán délben 12 tonnás teherautó előzni kezd. Szabályos ez?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, 6 és 22 óra között a 7500 kg feletti tehergépkocsinak ott tilos előznie.",
+        "magyarazat": "Éjszaka, 22 és 6 óra között ez a tilalom nem érvényes."
+      },
+      {
+        "szoveg": "Igen, autópályán mindenki előzhet.",
+        "magyarazat": "A nehéz teherautókra külön tilalom van."
+      },
+      {
+        "szoveg": "Igen, ha indexel.",
+        "magyarazat": "A jelzés nem oldja fel a tilalmat."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 37. § (6)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "autopalya-024",
+    "tema": "autopalya",
+    "szoveg": "Az „Autópálya” tábla alatti kiegészítő tábla díjfizetésre utal. Mit jelent számodra?",
+    "valaszok": [
+      {
+        "szoveg": "Az utat csak úthasználati díj megfizetésével használhatod.",
+        "magyarazat": "Felhajtás előtt érdemes megvenni a jogosultságot."
+      },
+      {
+        "szoveg": "Csak teherautóknak kell fizetni.",
+        "magyarazat": "Ezen a táblán a díjfizetés az autópályát használókra vonatkozik."
+      },
+      {
+        "szoveg": "A díjat csak éjszaka szedik.",
+        "magyarazat": "Ilyen szűkítést a tábla nem jelent."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 11. § (4)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
   }
 ]

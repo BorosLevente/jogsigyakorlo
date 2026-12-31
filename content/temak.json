@@ -1,4 +1,5 @@
 [
+  {"id": "alapok", "cim": "Alapfogalmak és feltételek", "leiras": "Az út részei, járműfajták, rendszám, biztosítás"},
   {"id": "elsobbseg", "cim": "Elsőbbség", "leiras": "Jobbkéz-szabály, táblák, kanyarodás, villamos, gyalogosok"},
   {"id": "jelzesek", "cim": "Rendőri jelzések és lámpák", "leiras": "Karjelzések, jelzőőr, jelzőlámpa, sávjelzők"},
   {"id": "sebesseg", "cim": "Sebesség", "leiras": "Sebességhatárok, táblák hatálya, követési távolság"},
@@ -8,10 +9,12 @@
   {"id": "elozes", "cim": "Előzés", "leiras": "Feltételek, tilalmak, jobbról előzés, kikerülés"},
   {"id": "kanyarodas", "cim": "Kanyarodás és megfordulás", "leiras": "Besorolás, irányjelzés, körforgalom, tolatás"},
   {"id": "vasut", "cim": "Vasúti átjáró", "leiras": "Fénysorompó, sorompó, biztosítatlan átjáró, elakadás"},
+  {"id": "villamos", "cim": "Villamos", "leiras": "Ráhajtás a sínekre, elsőbbség, megállóhely"},
   {"id": "autopalya", "cim": "Autópálya és autóút", "leiras": "Felhajtás, leállósáv, sávhasználat, torlódás"},
   {"id": "vilagitas", "cim": "Világítás", "leiras": "Tompított, távolsági és ködfényszóró, álló jármű"},
   {"id": "gyalogos", "cim": "Gyalogosok", "leiras": "Zebra, kanyarodás, gyermekek, megállóhelyek"},
   {"id": "kerekpar", "cim": "Kerékpárosok és motoros rollerek", "leiras": "Hol és hogyan haladhatnak, életkor, sisak, sebesség"},
+  {"id": "utasok", "cim": "Utasok, gyermekek, rakomány", "leiras": "Biztonsági öv, gyermekülés, létszám, csomagok, utánfutó"},
   {"id": "vezetes", "cim": "Vezetéselmélet", "leiras": "Vezetési képesség, sebesség, követés, baleset"},
   {"id": "muszaki", "cim": "Műszaki ismeretek", "leiras": "Ellenőrzés, gumiabroncs, hibák, vontatás, biztonsági rendszerek"}
 ]

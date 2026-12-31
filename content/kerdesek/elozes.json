@@ -610,5 +610,278 @@
     "jogszabalyhely": "KRESZ 42. § (5)",
     "ellenorizve": "2026-12-31",
     "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-025",
+    "tema": "elozes",
+    "szoveg": "Előzéshez át kell lépned a terelővonalat. Kell indexelned?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, az irányváltoztatást jelezni kell.",
+        "magyarazat": "A visszatérés is irányváltoztatás, azt is jelezni kell."
+      },
+      {
+        "szoveg": "Nem, ha nincs mögötted senki.",
+        "magyarazat": "A jelzés ettől nem függ."
+      },
+      {
+        "szoveg": "Csak autópályán.",
+        "magyarazat": "Minden úton kötelező."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 34. § (2)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-026",
+    "tema": "elozes",
+    "szoveg": "Mikor nem kezdhetsz előzni, még ha szemből nem is jön senki?",
+    "valaszok": [
+      {
+        "szoveg": "Ha a megelőzött jármű elé nem tudnál visszatérni annak zavarása nélkül.",
+        "magyarazat": "A visszasorolás biztonságát is előre fel kell mérned."
+      },
+      {
+        "szoveg": "Ha a megelőzendő jármű lassabb nálad.",
+        "magyarazat": "Éppen ezért előznéd meg."
+      },
+      {
+        "szoveg": "Ha terelővonal van középen.",
+        "magyarazat": "A terelővonal a szabályok szerint átléphető."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 34. § (1) e)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-027",
+    "tema": "elozes",
+    "szoveg": "Két-két sáv megy mindkét irányba, középen nincs záróvonal. Átmehetsz előzni a szembejövők oldalára?",
+    "kep": {
+      "helyzet": "ket-ket-sav"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem.",
+        "magyarazat": "Párhuzamos közlekedésre alkalmas úton a felezővonalat csak balra kanyarodáshoz vagy megforduláshoz lépheted át."
+      },
+      {
+        "szoveg": "Igen, ha a szembejövő sáv üres.",
+        "magyarazat": "Az előzés itt nem kivétel."
+      },
+      {
+        "szoveg": "Igen, ha terelővonal van.",
+        "magyarazat": "A tilalom a vonal fajtájától függetlenül érvényes."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 36. § (6) a)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-028",
+    "tema": "elozes",
+    "szoveg": "Haladhat két autó egymás mellett ugyanabban a sávban?",
+    "valaszok": [
+      {
+        "szoveg": "Nem.",
+        "magyarazat": "A kivétel az egy nyomon haladó jármű, például a kétkerekű motorkerékpár melletti elhaladás."
+      },
+      {
+        "szoveg": "Igen, ha elférnek.",
+        "magyarazat": "Autókra tilos."
+      },
+      {
+        "szoveg": "Igen, lakott területen.",
+        "magyarazat": "Lakott területen is tilos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 36. § (6) b)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-029",
+    "tema": "elozes",
+    "szoveg": "Többsávos városi úton gyorsan ide-oda váltogatva a sávokat haladnál előre. Szabad?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, ha ezzel zavarod a többieket.",
+        "magyarazat": "A gyorsabb haladásért kis távolságon belül ismételten sávot váltani és másokat zavarni tilos."
+      },
+      {
+        "szoveg": "Igen, ha mindig indexelsz.",
+        "magyarazat": "Az irányjelzés nem teszi szabályossá."
+      },
+      {
+        "szoveg": "Igen, 50 km/óra alatt.",
+        "magyarazat": "A sebesség nem ad felmentést."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 36. § (4)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-030",
+    "tema": "elozes",
+    "szoveg": "Minden sávban összefüggő kocsisor araszol. Átsorolhatsz a másik sávba, mert az kicsit gyorsabb?",
+    "kep": {
+      "helyzet": "dugo-savok"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem, csak kanyarodásra vagy megállásra készülve válthatsz sávot.",
+        "magyarazat": "Összefüggő járműoszlopoknál ez a két ok lehetséges."
+      },
+      {
+        "szoveg": "Igen, ha beengednek.",
+        "magyarazat": "A beengedés nem ad kivételt."
+      },
+      {
+        "szoveg": "Igen, percenként egyszer.",
+        "magyarazat": "Ilyen szabály nincs."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 36. § (5)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-031",
+    "tema": "elozes",
+    "szoveg": "Álló autót kerülsz ki. Mire kell ügyelned?",
+    "valaszok": [
+      {
+        "szoveg": "Elegendő oldaltávolságra, és arra, hogy a szembejövőket ne zavard.",
+        "magyarazat": "A kikerülésre az előzés főbb feltételeit kell alkalmazni."
+      },
+      {
+        "szoveg": "Csak a saját sávod szélességére.",
+        "magyarazat": "A szembejövő forgalom is számít."
+      },
+      {
+        "szoveg": "Semmire, neked van elsőbbséged.",
+        "magyarazat": "A kikerülés nem ad elsőbbséget."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 35. § (1)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-032",
+    "tema": "elozes",
+    "szoveg": "Bukkanó előtt, kétirányú úton, záróvonal nélkül előznél. Szabad?",
+    "valaszok": [
+      {
+        "szoveg": "Nem.",
+        "magyarazat": "Be nem látható bukkanóban és kanyarban tilos előzni. Kivétel, ha egyirányú a forgalom, vagy a záróvonal érintése nélkül lehet előzni."
+      },
+      {
+        "szoveg": "Igen, ha gyors az autód.",
+        "magyarazat": "A nem látható szakasz miatt tilos."
+      },
+      {
+        "szoveg": "Igen, távolsági fénnyel jelezve.",
+        "magyarazat": "A fényjelzés nem oldja fel a tilalmat."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 34. § (8) c)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-033",
+    "tema": "elozes",
+    "szoveg": "Egy sávos irányokkal rendelkező úton ilyen táblás busz áll, mind a négy irányjelzője villog, és gyerekek szállnak ki. Kikerülheted?",
+    "kep": {
+      "tabla": "gyermekszallitas"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem, meg kell várnod.",
+        "magyarazat": "Ilyenkor kikerülni és szemből elhaladni is tilos."
+      },
+      {
+        "szoveg": "Igen, 20 km/óra alatt.",
+        "magyarazat": "Sebességtől függetlenül tilos."
+      },
+      {
+        "szoveg": "Igen, balról, nagy ívben.",
+        "magyarazat": "A kikerülés tilos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 20. § (6)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-034",
+    "tema": "elozes",
+    "szoveg": "Lakott területen kívül lassú járművet vezetsz egy sávos úton. Hol haladj?",
+    "valaszok": [
+      {
+        "szoveg": "Szorosan az úttest jobb széléhez húzódva, ha az út engedi.",
+        "magyarazat": "Lakott területen kívül lassítással is segítened kell, hogy megelőzhessenek."
+      },
+      {
+        "szoveg": "A sáv bal szélén, hogy ne előzzenek.",
+        "magyarazat": "Az előzést tilos akadályozni."
+      },
+      {
+        "szoveg": "A sáv közepén, változtatás nélkül.",
+        "magyarazat": "Lassan haladó járművel jobbra kell húzódni."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 25. § (2); 34. § (7)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "elozes-035",
+    "tema": "elozes",
+    "szoveg": "Lakott területen kívül két sáv megy az irányodba. Üres úton melyikben haladsz?",
+    "valaszok": [
+      {
+        "szoveg": "A jobb szélsőben.",
+        "magyarazat": "Más sávba előzéshez, balra kanyarodáshoz vagy megforduláshoz mehetsz át. Előzés után vissza kell térned."
+      },
+      {
+        "szoveg": "A belsőben, mert ott simább.",
+        "magyarazat": "A belső sáv nem választható tetszés szerint."
+      },
+      {
+        "szoveg": "Bármelyikben.",
+        "magyarazat": "Folyamatos belsősáv-használatra lakott területen, felfestett sávoknál van lehetőség."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 36. § (1)–(2)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
   }
 ]

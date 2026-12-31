@@ -24,7 +24,7 @@ export const temaSema = z.strictObject({ id: azonosito, cim: szoveg, leiras: szo
 
 const irany = z.enum(['lent', 'fent', 'bal', 'jobb']);
 
-const jarmuFajta = z.enum(['auto', 'taxi', 'busz', 'villamos', 'mento', 'kerekpar', 'motor', 'traktor', 'hokotro', 'teherauto']);
+const jarmuFajta = z.enum(['auto', 'taxi', 'busz', 'villamos', 'mento', 'kerekpar', 'motor', 'traktor', 'hokotro', 'teherauto', 'rendor']);
 const lampaAllas = z.enum(['zold', 'sarga', 'piros', 'piros-sarga', 'villogo-sarga', 'nyil-jobb', 'piros-nyil-jobb']);
 const helyzetAlap = {
   id: azonosito,
@@ -147,7 +147,8 @@ export const leckeFejSema = z.strictObject({
   cim: szoveg,
   sorrend: z.int().positive(),
   jogszabalyhely: szoveg,
-  ellenorizve: datum,
+  /** null: tantervi ismeret, jogszabállyal nem vethető össze. */
+  ellenorizve: datum.nullable(),
 });
 
 export type VizsgaKonfig = z.infer<typeof vizsgaKonfigSema>;

@@ -484,5 +484,101 @@
     "jogszabalyhely": "KRESZ 26. § (1) d), da), db)",
     "ellenorizve": "2026-12-30",
     "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-021",
+    "tema": "kerekpar",
+    "szoveg": "Hány éves gyermeket vihet kétkerekű kerékpár pótülésén az, aki már betöltötte a 16. évét?",
+    "valaszok": [
+      {
+        "szoveg": "Legfeljebb 10 évest.",
+        "magyarazat": "16 évnél fiatalabb kerékpáros nem vihet utast."
+      },
+      {
+        "szoveg": "Bármilyen korút.",
+        "magyarazat": "A felső korhatár 10 év."
+      },
+      {
+        "szoveg": "Legfeljebb 6 évest.",
+        "magyarazat": "A határ 10 év."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 54. § (5)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-022",
+    "tema": "kerekpar",
+    "szoveg": "Melyik tilos a kerékpárosnak?",
+    "valaszok": [
+      {
+        "szoveg": "Elengedett kormánnyal menni, vagy autóba kapaszkodva vontattatni magát.",
+        "magyarazat": "Mindkettőt tiltja a rendelet."
+      },
+      {
+        "szoveg": "Esőben kerékpározni.",
+        "magyarazat": "Ezt nem tiltja."
+      },
+      {
+        "szoveg": "Egyirányú utcában szabályos irányban menni.",
+        "magyarazat": "Ez megengedett."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 54. § (7) b), d)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-023",
+    "tema": "kerekpar",
+    "szoveg": "Az út mellett kerékpárút fut, mégis kerékpárost látsz az úttesten, kerékpárnyomon, lakott területen, nem főútvonalon. Szabályos?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, ilyenkor az úttesten is mehet.",
+        "magyarazat": "Ha kerékpárút mellett kerékpárnyom is van, lakott területen, nem főútvonalon választhat."
+      },
+      {
+        "szoveg": "Nem, mindig a kerékpárutat kell használnia.",
+        "magyarazat": "A kerékpárnyom itt kivételt ad."
+      },
+      {
+        "szoveg": "Nem, a kerékpárnyom gyalogosoknak van.",
+        "magyarazat": "A kerékpárosoknak jelöl útfelületet."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 54. § (11)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "kerekpar-024",
+    "tema": "kerekpar",
+    "szoveg": "Balra fordulsz, balra tőled kerékpárút megy, rajta kerékpáros jön egyenesen. Mit teszel?",
+    "valaszok": [
+      {
+        "szoveg": "Elengeded.",
+        "magyarazat": "Balra kanyarodáskor a bal oldali kerékpárúton érkezőnek is elsőbbséget adsz."
+      },
+      {
+        "szoveg": "Előtte fordulsz, mert te autóval vagy.",
+        "magyarazat": "A jármű mérete nem ad elsőbbséget."
+      },
+      {
+        "szoveg": "Dudálsz, hogy álljon meg.",
+        "magyarazat": "Az elsőbbség az övé."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 31. § (5) c) cb)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
   }
 ]

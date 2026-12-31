@@ -583,5 +583,1142 @@
     "jogszabalyhely": "KRESZ 10. § (4)",
     "ellenorizve": "2026-12-30",
     "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-023",
+    "tema": "tablak",
+    "szoveg": "Mire számíts ennél a táblánál?",
+    "kep": {
+      "tabla": "tobb-kanyar"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Egymás utáni veszélyes kanyarokra, az első balra visz.",
+        "magyarazat": "A rajz alja mutatja az első kanyar irányát."
+      },
+      {
+        "szoveg": "Egyetlen jobbra kanyarra.",
+        "magyarazat": "Annak egyszerű, egy ívű rajza van."
+      },
+      {
+        "szoveg": "Csúszós útra.",
+        "magyarazat": "Azon egy megcsúszó autó látható."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) b)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-024",
+    "tema": "tablak",
+    "szoveg": "Mit mutat ezen a táblán a szám?",
+    "kep": {
+      "tabla": "emelkedo"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A legnagyobb emelkedés mértékét százalékban.",
+        "magyarazat": "Emelkedő táblán a rajz a haladási irányban felfelé tart."
+      },
+      {
+        "szoveg": "Az emelkedő hosszát.",
+        "magyarazat": "A hosszat kiegészítő tábla adhatja meg."
+      },
+      {
+        "szoveg": "A megengedett sebességet.",
+        "magyarazat": "Ez veszélyt jelez, nem sebességet."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) c)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-025",
+    "tema": "tablak",
+    "szoveg": "Mire figyelmeztet ez a tábla?",
+    "kep": {
+      "tabla": "rakpart"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Az út vízpart vagy szakadék mellett vezet.",
+        "magyarazat": "Itt különösen fontos az út szélétől távolságot tartani."
+      },
+      {
+        "szoveg": "Autómosó következik.",
+        "magyarazat": "A tábla veszélyt jelez."
+      },
+      {
+        "szoveg": "Kompátkelő következik.",
+        "magyarazat": "Azon a kompon álló autó látható."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) g)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-026",
+    "tema": "tablak",
+    "szoveg": "Mit jelez ez a tábla?",
+    "kep": {
+      "tabla": "komp"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Kompátkelést vagy nyitható hidat.",
+        "magyarazat": "Az út folytatása megszakadhat."
+      },
+      {
+        "szoveg": "Meredek partot.",
+        "magyarazat": "Azon egy vízbe billenő autó van."
+      },
+      {
+        "szoveg": "Árvízveszélyt.",
+        "magyarazat": "Erre nem ez a tábla utal."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) f)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-027",
+    "tema": "tablak",
+    "szoveg": "Mit tegyél ennél a táblánál?",
+    "kep": {
+      "tabla": "kavics"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Számíts kavicsfelverődésre, haladj lassabban, és tarts nagyobb távolságot.",
+        "magyarazat": "A laza burkolatról a kerekek kavicsot verhetnek fel."
+      },
+      {
+        "szoveg": "Gyorsíts, hogy hamar túljuss rajta.",
+        "magyarazat": "Nagyobb sebességnél nagyobb a kavicsfelverődés."
+      },
+      {
+        "szoveg": "Állj meg, mert lezárták az utat.",
+        "magyarazat": "A tábla veszélyt jelez, nem lezárást."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) k)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-028",
+    "tema": "tablak",
+    "szoveg": "Mire figyelmeztet ez a tábla?",
+    "kep": {
+      "tabla": "koomlas"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Kövek kerülhetnek az úttestre.",
+        "magyarazat": "Számíts nagyobb kövekre az úton."
+      },
+      {
+        "szoveg": "Kavicsos útra.",
+        "magyarazat": "Azt a kavicsot felverő autó jelzi."
+      },
+      {
+        "szoveg": "Bányára.",
+        "magyarazat": "A tábla az úttesten lévő veszélyre utal."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) l)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-029",
+    "tema": "tablak",
+    "szoveg": "Hogyan vezess ennél a táblánál?",
+    "kep": {
+      "tabla": "oldalszel"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Lassabban, biztosan fogva a kormányt, mert erős oldalszél lehet.",
+        "magyarazat": "Különösen hídon, erdő után vagy teherautó előzésekor lökheti meg az autót."
+      },
+      {
+        "szoveg": "Leengedett ablakkal.",
+        "magyarazat": "Ez nem segít az iránytartásban."
+      },
+      {
+        "szoveg": "Gyorsabban, hogy ne érjen a szél.",
+        "magyarazat": "Nagyobb sebességnél nehezebb irányban tartani az autót."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) o)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-030",
+    "tema": "tablak",
+    "szoveg": "Mire figyelmeztet ez a tábla?",
+    "kep": {
+      "tabla": "haziallat"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Háziállatok megjelenésére az úttesten.",
+        "magyarazat": "A szarvast ábrázoló tábla a szabadon élő állatokra utal."
+      },
+      {
+        "szoveg": "Állatkertre.",
+        "magyarazat": "Nem látnivalót jelez."
+      },
+      {
+        "szoveg": "Arra, hogy állattal tilos behajtani.",
+        "magyarazat": "A tilalmi tábla kerek, piros szegélyű."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) r)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-031",
+    "tema": "tablak",
+    "szoveg": "Miben különbözik ez a tábla a kék körforgalom táblától?",
+    "kep": {
+      "tabla": "korforgalom-elojelzo"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Ez előre figyelmeztet, a kék a körforgalomnál áll, és előírja a haladás irányát.",
+        "magyarazat": "A háromszög alakú tábla a veszélyt jelző táblák közé tartozik."
+      },
+      {
+        "szoveg": "Semmiben.",
+        "magyarazat": "Más a szerepük és a helyük."
+      },
+      {
+        "szoveg": "Ez azt jelzi, hogy a körforgalom véget ér.",
+        "magyarazat": "A körforgalomra figyelmeztet előre."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) z/5.",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-032",
+    "tema": "tablak",
+    "szoveg": "Mit jelez ez a tábla?",
+    "kep": {
+      "tabla": "torlodas"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Előtted feltorlódott járművek lehetnek.",
+        "magyarazat": "Időben lassíts, és tarts nagyobb követési távolságot."
+      },
+      {
+        "szoveg": "Előzni tilos.",
+        "magyarazat": "Annak kerek táblája van."
+      },
+      {
+        "szoveg": "Parkoló következik.",
+        "magyarazat": "Azt kék P tábla jelzi."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) z/6.",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-033",
+    "tema": "tablak",
+    "szoveg": "Mit jelez ez a tábla?",
+    "kep": {
+      "tabla": "utzar"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A rendőrség lezárta az utat.",
+        "magyarazat": "Az útzár a továbbhaladást akadályozó eszközökkel történő lezárás, rendőrségi ellenőrzés céljából."
+      },
+      {
+        "szoveg": "Rendőrőrs van a közelben.",
+        "magyarazat": "A lezárt útra figyelmeztet."
+      },
+      {
+        "szoveg": "Vasúti átjáró következik.",
+        "magyarazat": "Annak más táblája van."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) z/4.",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-034",
+    "tema": "tablak",
+    "szoveg": "Kikre kell itt fokozottan számítanod?",
+    "kep": {
+      "tabla": "kerekparosok"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Kerékpárosokra és motoros rolleresekre.",
+        "magyarazat": "A kiegészítő tábla azt is jelezheti, hogy keresztben érkeznek."
+      },
+      {
+        "szoveg": "Csak kerékpárversenyre.",
+        "magyarazat": "A tábla általános veszélyt jelez."
+      },
+      {
+        "szoveg": "Senkire, ez kerékpárút.",
+        "magyarazat": "A kerékpárutat kék, kerek tábla jelzi."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) z/2.",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-035",
+    "tema": "tablak",
+    "szoveg": "Mit jelent ez a tábla?",
+    "kep": {
+      "tabla": "gyalogosok"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Gyalogosok közlekedhetnek az úttesten.",
+        "magyarazat": "Például ott, ahol nincs járda. Ez nem zebrát jelez."
+      },
+      {
+        "szoveg": "Kijelölt gyalogosátkelőhely van előtted.",
+        "magyarazat": "A „Gyalogosátkelés” táblán a zebra csíkjai is látszanak."
+      },
+      {
+        "szoveg": "Gyalogosoknak tilos a bemenet.",
+        "magyarazat": "A tilalmi tábla kerek."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) z/1.",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-036",
+    "tema": "tablak",
+    "szoveg": "Mire számíts ennél a táblánál?",
+    "kep": {
+      "tabla": "melyrepules"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Alacsonyan szálló repülőgépre az út fölött.",
+        "magyarazat": "A váratlan zaj vagy látvány megijeszthet, de az úton tartsd a figyelmed."
+      },
+      {
+        "szoveg": "Repülőtéri parkolóra.",
+        "magyarazat": "Ezt nem veszélyt jelző tábla mutatja."
+      },
+      {
+        "szoveg": "Drónozási tilalomra.",
+        "magyarazat": "A tábla nem ezt jelzi."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) n)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-037",
+    "tema": "tablak",
+    "szoveg": "A tábla alatt esőzésre utaló kiegészítő tábla van. Mit jelent együtt?",
+    "kep": {
+      "tabla": "csuszos"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Esőben itt nagyobb a baleseti veszély.",
+        "magyarazat": "A kiegészítő tábla a megjelölt időjárásra utal."
+      },
+      {
+        "szoveg": "Esőben tilos továbbhaladni.",
+        "magyarazat": "A tábla veszélyt jelez, nem tilalmat."
+      },
+      {
+        "szoveg": "Csak esőben lehet itt közlekedni.",
+        "magyarazat": "Ilyen jelentése nincs."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (5)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-038",
+    "tema": "tablak",
+    "szoveg": "Behajthatsz ide személygépkocsival?",
+    "kep": {
+      "tabla": "teherrel-tilos"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Igen, a tábla a tehergépkocsira, vontatóra, mezőgazdasági vontatóra és lassú járműre szól.",
+        "magyarazat": "A legfeljebb 3500 kg-os, zárt kocsiszekrényű tehergépkocsi is kivétel."
+      },
+      {
+        "szoveg": "Nem, semmilyen gépjárművel.",
+        "magyarazat": "Azt autót ábrázoló tilalmi tábla jelezné."
+      },
+      {
+        "szoveg": "Csak áruszállításra.",
+        "magyarazat": "A személygépkocsit a tábla nem tiltja."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 14. § (1) r)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-039",
+    "tema": "tablak",
+    "szoveg": "Kire vonatkozik ez a tilalom?",
+    "kep": {
+      "tabla": "motorral-tilos"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Kétkerekű és oldalkocsis motorkerékpárra, motoros triciklire.",
+        "magyarazat": "Személygépkocsira nem."
+      },
+      {
+        "szoveg": "Kerékpárra.",
+        "magyarazat": "Arra külön tábla van."
+      },
+      {
+        "szoveg": "Minden kétkerekűre.",
+        "magyarazat": "A kerékpárra és a segédmotoros kerékpárra külön tábla szolgál."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 14. § (1) p)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-040",
+    "tema": "tablak",
+    "szoveg": "Behajthatsz ide egytengelyes utánfutóval?",
+    "kep": {
+      "tabla": "szerelvennyel-tilos"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Igen, az egytengelyes pótkocsi kivétel.",
+        "magyarazat": "A félpótkocsis szerelvény is kivétel."
+      },
+      {
+        "szoveg": "Nem, semmilyen utánfutóval.",
+        "magyarazat": "A tábla egytengelyesre nem vonatkozik."
+      },
+      {
+        "szoveg": "Csak ha üres az utánfutó.",
+        "magyarazat": "A rakomány nem számít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 14. § (1) t)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-041",
+    "tema": "tablak",
+    "szoveg": "Utánfutót vontatsz. Mit kell összevetned a táblán lévő értékkel?",
+    "kep": {
+      "tabla": "hosszusagkorlatozas"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Az autó és az utánfutó együttes hosszát, rakománnyal.",
+        "magyarazat": "A teljes szerelvény hossza számít."
+      },
+      {
+        "szoveg": "Csak az autó hosszát.",
+        "magyarazat": "Az utánfutót és a rakományt is be kell számítani."
+      },
+      {
+        "szoveg": "Csak az utánfutó hosszát.",
+        "magyarazat": "A szerelvény teljes hossza számít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 14. § (1) k)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-042",
+    "tema": "tablak",
+    "szoveg": "Előzhetsz személygépkocsival e tábla hatálya alatt?",
+    "kep": {
+      "tabla": "teher-elozni-tilos"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Igen, ha az előzés többi feltétele teljesül.",
+        "magyarazat": "A tilalom a 3500 kg-nál nehezebb tehergépkocsira, vontatóra, mezőgazdasági vontatóra és lassú járműre szól."
+      },
+      {
+        "szoveg": "Nem, senki sem előzhet.",
+        "magyarazat": "Ezt két autót ábrázoló tábla jelentené."
+      },
+      {
+        "szoveg": "Csak tehergépkocsit előzhetsz.",
+        "magyarazat": "A tábla az előzést végző járműtől függ."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 14. § (1) g)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-043",
+    "tema": "tablak",
+    "szoveg": "Mi a teendőd ennél a táblánál?",
+    "kep": {
+      "tabla": "kotelezo-megallas"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Megállsz, a felirat az okát mutatja.",
+        "magyarazat": "A megjelölt helyen megállás nélkül továbbhaladni tilos."
+      },
+      {
+        "szoveg": "Csak lassítasz.",
+        "magyarazat": "A megállás kötelező."
+      },
+      {
+        "szoveg": "Csak a külföldieknek kell megállniuk.",
+        "magyarazat": "Minden járműre vonatkozik."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 14. § (1) h)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-044",
+    "tema": "tablak",
+    "szoveg": "Személygépkocsival érkezel ehhez a táblához. Behajthatsz?",
+    "kep": {
+      "tabla": "korl-forgalmu-ovezet"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Igen, a tábla csak a jelzett súlyhatárnál nehezebb tehergépkocsira, vontatóra és a felsorolt járművekre szól.",
+        "magyarazat": "A tilalom az övezet végéig tart."
+      },
+      {
+        "szoveg": "Nem, az övezetbe tilos behajtani.",
+        "magyarazat": "Személygépkocsira nem vonatkozik."
+      },
+      {
+        "szoveg": "Csak célforgalomban.",
+        "magyarazat": "Személygépkocsinak nem kell kivétel."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 14. § (1) z/2.",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-045",
+    "tema": "tablak",
+    "szoveg": "A tábla alatti kiegészítő táblán egy matrica színe látható. Mit jelent?",
+    "kep": {
+      "tabla": "kornyezetvedelmi-ovezet"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Az ilyen színű környezetvédelmi matricával rendelkező gépkocsira vonatkozik a behajtási tilalom.",
+        "magyarazat": "A matrica a rendszámtáblán van."
+      },
+      {
+        "szoveg": "Csak az ilyen matricával rendelkező autó hajthat be.",
+        "magyarazat": "Éppen rájuk vonatkozik a tilalom."
+      },
+      {
+        "szoveg": "A parkolás színkódját.",
+        "magyarazat": "A tábla a behajtásról szól."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 14. § (1) z/3.",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-046",
+    "tema": "tablak",
+    "szoveg": "A „Balra bekanyarodni tilos” tábla alatt „7–9 h” áll. Délben balra kanyarodhatsz?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, a tilalom csak a megjelölt időben érvényes.",
+        "magyarazat": "Az időszakot jelölő kiegészítő tábla szűkíti a tilalmat."
+      },
+      {
+        "szoveg": "Nem, a tilalom mindig érvényes.",
+        "magyarazat": "A kiegészítő tábla ezt korlátozza."
+      },
+      {
+        "szoveg": "Csak taxival.",
+        "magyarazat": "Délben mindenki kanyarodhat."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 14. § (9)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-047",
+    "tema": "tablak",
+    "szoveg": "Egy útra 20 és 6 óra között tilos behajtani. Délután behajtottál. Mi a teendőd este 8 előtt?",
+    "valaszok": [
+      {
+        "szoveg": "El kell hagynod az utat.",
+        "magyarazat": "Aki a nem tiltott időben hajtott be, annak a tiltott idő kezdetéig el kell hagynia."
+      },
+      {
+        "szoveg": "Maradhatsz, mert szabályosan hajtottál be.",
+        "magyarazat": "Itt a bent maradás sem megengedett."
+      },
+      {
+        "szoveg": "Maradhatsz, ha nem mozdulsz.",
+        "magyarazat": "Az utat el kell hagyni."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 14. § (10)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-048",
+    "tema": "tablak",
+    "szoveg": "Mozgáskorlátozott utasod úti célja csak ezen az úton érhető el. Behajthatsz?",
+    "kep": {
+      "tabla": "mindket-iranybol"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Igen, legfeljebb 20 km/órával.",
+        "magyarazat": "A mozgáskorlátozott személyt szállító jármű ilyen esetben behajthat."
+      },
+      {
+        "szoveg": "Nem, kivétel nincs.",
+        "magyarazat": "A rendelet erre kivételt ad."
+      },
+      {
+        "szoveg": "Igen, az általános sebességhatárral.",
+        "magyarazat": "A határ ilyenkor 20 km/óra."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 14. § (13)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-049",
+    "tema": "tablak",
+    "szoveg": "„Behajtani tilos” tábla alatt kerékpárt ábrázoló kiegészítő tábla van. Mit jelent számodra autóval?",
+    "valaszok": [
+      {
+        "szoveg": "Te nem hajthatsz be, de szemből kerékpáros érkezhet.",
+        "magyarazat": "A tilalom a kerékpárosokra nem vonatkozik, ezért velük számolnod kell."
+      },
+      {
+        "szoveg": "Csak a kerékpárosoknak tilos.",
+        "magyarazat": "Fordítva van: rájuk nem vonatkozik a tilalom."
+      },
+      {
+        "szoveg": "Te is behajthatsz, ha kerékpárt viszel az autón.",
+        "magyarazat": "A szabály a kerékpárral közlekedőre szól."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 14. § (15)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-050",
+    "tema": "tablak",
+    "szoveg": "A tábla alatt kerékpárt és ellentétes nyilat mutató kiegészítő tábla van. Mire számítasz?",
+    "kep": {
+      "tabla": "egyiranyu"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Szemből kerékpáros jöhet.",
+        "magyarazat": "Az egyirányú úton a kerékpáros a kijelölt sávon, ennek hiányában az ő iránya szerinti jobb szélen szemben haladhat."
+      },
+      {
+        "szoveg": "Szemből autó is jöhet.",
+        "magyarazat": "Az autókra az út egyirányú marad."
+      },
+      {
+        "szoveg": "Az út kerékpárút.",
+        "magyarazat": "A kerékpárutat kék, kerek tábla jelzi."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 17. § (3)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-051",
+    "tema": "tablak",
+    "szoveg": "Ki mehet tovább ennek az utcának a végén?",
+    "kep": {
+      "tabla": "zsakutca-kerekparos"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A kerékpáros.",
+        "magyarazat": "Autóval zsákutca."
+      },
+      {
+        "szoveg": "Mindenki.",
+        "magyarazat": "Autóval nem lehet továbbmenni."
+      },
+      {
+        "szoveg": "Senki.",
+        "magyarazat": "A kerékpárosoknak van továbbhaladási lehetőségük."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 17. § (1) c/1.",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-052",
+    "tema": "tablak",
+    "szoveg": "Mire való ez a tábla?",
+    "kep": {
+      "tabla": "besorolas"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Megmutatja, melyik sávból merre haladhatsz tovább.",
+        "magyarazat": "Időben sorolj a megfelelő sávba."
+      },
+      {
+        "szoveg": "Azt jelzi, hogy három út közül választhatsz bármelyik sávból.",
+        "magyarazat": "Minden sávhoz a saját iránya tartozik."
+      },
+      {
+        "szoveg": "Az autópálya kijáratait számozza.",
+        "magyarazat": "Azt útirányjelző táblák mutatják."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 17. § (1) f)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-053",
+    "tema": "tablak",
+    "szoveg": "A táblán nincs sebességérték. Lakott területen kívül milyen sebesség alatt kell a jobb oldali sávot használnod?",
+    "kep": {
+      "tabla": "kapaszkodosav"
+    },
+    "valaszok": [
+      {
+        "szoveg": "70 km/óra alatt.",
+        "magyarazat": "Lakott területen, érték hiányában 40 km/óra ez a határ."
+      },
+      {
+        "szoveg": "40 km/óra alatt.",
+        "magyarazat": "Ez lakott területen érvényes."
+      },
+      {
+        "szoveg": "Soha nem kötelező.",
+        "magyarazat": "A lassabban haladónak kötelező."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 17. § (1) h); 36. § (9)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-054",
+    "tema": "tablak",
+    "szoveg": "Megállhatsz a táblával jelzett alagútban telefonálni?",
+    "kep": {
+      "tabla": "alagut"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem, az alagútban és a be- és kijáratánál is tilos.",
+        "magyarazat": "Csak forgalmi ok vagy műszaki hiba miatt állhatsz meg."
+      },
+      {
+        "szoveg": "Igen, a jobb szélen.",
+        "magyarazat": "A tilalom az egész alagútra érvényes."
+      },
+      {
+        "szoveg": "Igen, vészvillogóval.",
+        "magyarazat": "A vészvillogó nem ad felmentést."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 17. § (1) a/2.; 40. § (5) f)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-055",
+    "tema": "tablak",
+    "szoveg": "Hol találkozol ezzel a táblával, és mit mutat?",
+    "kep": {
+      "tabla": "kanyar-nyiltabla"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Kanyarban, a kanyar irányát.",
+        "magyarazat": "A veszélyes kanyart előre veszélyt jelző tábla is mutathatja."
+      },
+      {
+        "szoveg": "Egyirányú út elején, a haladási irányt.",
+        "magyarazat": "Azt kék tábla jelzi."
+      },
+      {
+        "szoveg": "Parkoló bejáratánál.",
+        "magyarazat": "Nem parkolót jelez."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 20. § (2)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-056",
+    "tema": "tablak",
+    "szoveg": "Mit jelez ez a tábla?",
+    "kep": {
+      "tabla": "terelout"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Az út lezárása miatt merre vezet a terelőút.",
+        "magyarazat": "Követve visszajutsz az eredeti útvonalra."
+      },
+      {
+        "szoveg": "Kötelező haladási irányt minden járműnek.",
+        "magyarazat": "Azt kék, kerek tábla írja elő."
+      },
+      {
+        "szoveg": "Új autópályát.",
+        "magyarazat": "Nem erre utal."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 17. § (1) z)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-057",
+    "tema": "tablak",
+    "szoveg": "Ilyen táblát látsz egy teherautón. Mit szállít, és hogyan haladsz el mellette?",
+    "kep": {
+      "tabla": "veszelyes-anyag"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Veszélyes anyagot, fokozott óvatossággal.",
+        "magyarazat": "Megközelíteni, mellette elhaladni és megelőzni is csak fokozott óvatossággal szabad."
+      },
+      {
+        "szoveg": "Hulladékot, különösebb figyelem nélkül.",
+        "magyarazat": "A narancssárga tábla veszélyes anyagot jelez."
+      },
+      {
+        "szoveg": "Túlméretes rakományt, előzni tilos.",
+        "magyarazat": "A tábla nem méretet jelez, és önmagában nem tiltja az előzést."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 1. számú függelék II. sz); 42/A. §",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-058",
+    "tema": "tablak",
+    "szoveg": "A „Főútvonal” tábla alatt egy vázlat van, vastag és vékony vonalakkal. Mit mutat a vastag?",
+    "valaszok": [
+      {
+        "szoveg": "A főútvonal vonalvezetését a kereszteződésben.",
+        "magyarazat": "Akkor teszik ki, ha a főútvonal nem egyenesen halad tovább."
+      },
+      {
+        "szoveg": "A legrövidebb utat a városközpontba.",
+        "magyarazat": "A vázlat elsőbbségi viszonyokat mutat."
+      },
+      {
+        "szoveg": "A lezárt útszakaszt.",
+        "magyarazat": "A lezárást más jelzi."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 11. § (2)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-059",
+    "tema": "tablak",
+    "szoveg": "Ez a tábla előtted áll, alatta „150 m” felirattal. Mit jelent?",
+    "kep": {
+      "tabla": "elsobbsegadas"
+    },
+    "valaszok": [
+      {
+        "szoveg": "150 méter múlva következik az elsőbbségadás helye.",
+        "magyarazat": "Ez előjelző tábla, készülj fel a lassításra."
+      },
+      {
+        "szoveg": "150 méteren át kell elsőbbséget adnod.",
+        "magyarazat": "A távolság a következő tábláig tart."
+      },
+      {
+        "szoveg": "150 méteren belül tilos megállni.",
+        "magyarazat": "Nem megállási tilalmat jelez."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 12. § (2)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-060",
+    "tema": "tablak",
+    "szoveg": "Az „Elsőbbségadás kötelező” tábla alatt „STOP 100 m” felirat van. Mire készülsz?",
+    "valaszok": [
+      {
+        "szoveg": "100 méter múlva STOP tábla következik, ott meg kell állnod.",
+        "magyarazat": "A STOP tábla előjelzése a háromszög alakú tábla, felirattal."
+      },
+      {
+        "szoveg": "Itt kell megállnod.",
+        "magyarazat": "A megállás a STOP táblánál kötelező."
+      },
+      {
+        "szoveg": "A kereszteződésben neked van elsőbbséged.",
+        "magyarazat": "Éppen elsőbbséget kell majd adnod."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 12. § (3)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-061",
+    "tema": "tablak",
+    "szoveg": "Behajthatsz ide autóval rövidítés miatt?",
+    "kep": {
+      "tabla": "gyalogos-kerekparos-ovezet"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem, az övezet a gyalogosoké és a kerékpárosoké.",
+        "magyarazat": "Kiegészítő tábla az ott lakóknak és engedélyeseknek adhat kivételt."
+      },
+      {
+        "szoveg": "Igen, legfeljebb 20 km/órával.",
+        "magyarazat": "A 20 km/óra a kerékpárosokra vonatkozik."
+      },
+      {
+        "szoveg": "Igen, ha nincs gyalogos.",
+        "magyarazat": "A tilalom ettől nem függ."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 13. § (1) i/1.",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-062",
+    "tema": "tablak",
+    "szoveg": "Ez a tábla a „Mindkét irányból behajtani tilos” alatt van. Mit jelent?",
+    "kep": {
+      "tabla": "maganut"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Az út el van zárva a közforgalom elől.",
+        "magyarazat": "Idegenként nem hajthatsz be."
+      },
+      {
+        "szoveg": "Fizetős parkoló.",
+        "magyarazat": "A díjfizetést más jelzi."
+      },
+      {
+        "szoveg": "Az úton nem kell betartani a szabályokat.",
+        "magyarazat": "A tábla a behajtást tiltja."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 17. § (1) d/2.",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-063",
+    "tema": "tablak",
+    "szoveg": "Egy kerek, piros szegélyű táblán motorkerékpár és autó jelképe is látható. Autóval behajthatsz?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, a tábla minden feltüntetett járműre vonatkozik.",
+        "magyarazat": "Ha több jelkép van rajta, az összes jelzett járművel tilos behajtani."
+      },
+      {
+        "szoveg": "Igen, csak a motorosoknak tilos.",
+        "magyarazat": "Az autó jele is rajta van."
+      },
+      {
+        "szoveg": "Igen, a két jel közül csak a felső érvényes.",
+        "magyarazat": "Mindegyik jelkép érvényes."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 14. § (2)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-064",
+    "tema": "tablak",
+    "szoveg": "„Mindkét irányból behajtani tilos” tábla alatt ez áll: „Kivéve célforgalom 6–10 h”. Úti célod az utcában van. Mikor lehetsz ott autóval?",
+    "valaszok": [
+      {
+        "szoveg": "Csak 6 és 10 óra között, a végére el is kell hagynod.",
+        "magyarazat": "Ha a célforgalmi kivétel időszakhoz kötött, az út célforgalomban is csak akkor használható."
+      },
+      {
+        "szoveg": "Bármikor, mert célforgalom vagy.",
+        "magyarazat": "A kivétel csak a megjelölt időszakra szól."
+      },
+      {
+        "szoveg": "Csak 6 óra előtt és 10 óra után.",
+        "magyarazat": "Éppen fordítva: 6 és 10 óra között engedi a tábla."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 14. § (11)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "tablak-065",
+    "tema": "tablak",
+    "szoveg": "„Mindkét irányból behajtani tilos” tábla alatt „Kivéve engedéllyel” felirat van. Kinek nem kell engedély?",
+    "valaszok": [
+      {
+        "szoveg": "A kerékpárosnak.",
+        "magyarazat": "Ilyen kiegészítő táblánál kerékpárral és állati erővel vont járművel is szabad behajtani."
+      },
+      {
+        "szoveg": "Annak, aki csak megfordul.",
+        "magyarazat": "Erre nincs kivétel, a behajtás engedélyhez kötött."
+      },
+      {
+        "szoveg": "A személygépkocsinak.",
+        "magyarazat": "Autóval az út kezelőjének engedélye kell."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 14. § (14)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
   }
 ]

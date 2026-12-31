@@ -3,10 +3,10 @@ import type { JarmuFajta } from '../../tartalom/sema';
 import { useAlap } from './alap';
 
 // Felülnézeti járművek. Az orruk felfelé néz, az orr közepe a (0, 0) pont.
-export const HOSSZ: Record<JarmuFajta, number> = { auto: 72, taxi: 72, busz: 134, villamos: 150, mento: 88, kerekpar: 46, motor: 48, traktor: 62, hokotro: 96, teherauto: 118 };
-export const SZEL: Record<JarmuFajta, number> = { auto: 34, taxi: 34, busz: 42, villamos: 36, mento: 38, kerekpar: 18, motor: 20, traktor: 38, hokotro: 46, teherauto: 42 };
+export const HOSSZ: Record<JarmuFajta, number> = { auto: 72, taxi: 72, busz: 134, villamos: 150, mento: 88, kerekpar: 46, motor: 48, traktor: 62, hokotro: 96, teherauto: 118, rendor: 74 };
+export const SZEL: Record<JarmuFajta, number> = { auto: 34, taxi: 34, busz: 42, villamos: 36, mento: 38, kerekpar: 18, motor: 20, traktor: 38, hokotro: 46, teherauto: 42, rendor: 34 };
 /** Hol legyen a betűjel: az orrtól mérve. */
-export const JELHELY: Record<JarmuFajta, number> = { auto: 41, taxi: 41, busz: 60, villamos: 58, mento: 58, kerekpar: 60, motor: 62, traktor: 43, hokotro: 66, teherauto: 74 };
+export const JELHELY: Record<JarmuFajta, number> = { auto: 41, taxi: 41, busz: 60, villamos: 58, mento: 58, kerekpar: 60, motor: 62, traktor: 43, hokotro: 66, teherauto: 74, rendor: 58 };
 
 const SZINEK: Record<string, string> = { A: '#c4342b', B: '#dfe3e6', C: '#2f8f5b', D: '#e0a21b', E: '#7a4fa3' };
 
@@ -74,6 +74,14 @@ function Auto({ szin, taxi }: { szin: string; taxi?: boolean }) {
 const TEST: Record<JarmuFajta, (szin: string, url: (s: string) => string) => ReactNode> = {
   auto: (szin) => <Auto szin={szin} />,
   taxi: () => <Auto szin="#f3c613" taxi />,
+  rendor: () => (
+    <>
+      <Auto szin="#eef1f4" />
+      <path d="M-16.5 20H-13V62H-16.5zM16.5 20H13V62H16.5z" fill="#1d4fa8" />
+      <path d="M-9 4H9L8 11H-8z" fill="#1d4fa8" />
+      <Villogo y={33} w={26} szin="#2b6bff" />
+    </>
+  ),
   mento: (_, url) => (
     <>
       <path d="M-15 12C-14 3-9 0 0 0S14 3 15 12L18 22H19V84Q19 88 15 88H-15Q-19 88-19 84V22H-18z" fill="#f7f5e9" />
@@ -179,10 +187,10 @@ const TEST: Record<JarmuFajta, (szin: string, url: (s: string) => string) => Rea
 };
 
 const KEREK: Partial<Record<JarmuFajta, [number, number[], number?]>> = {
-  auto: [16.5, [11, 50]], taxi: [16.5, [11, 50]], mento: [18.5, [12, 64]], busz: [20.5, [20, 92], 17], teherauto: [20.5, [10, 78, 95], 15], hokotro: [19, [22, 60, 76], 14],
+  auto: [16.5, [11, 50]], taxi: [16.5, [11, 50]], mento: [18.5, [12, 64]], rendor: [16.5, [11, 50]], busz: [20.5, [20, 92], 17], teherauto: [20.5, [10, 78, 95], 15], hokotro: [19, [22, 60, 76], 14],
 };
 const LAMPA: Partial<Record<JarmuFajta, [number, number, number]>> = {
-  auto: [16, 1, 71], taxi: [16, 1, 71], mento: [18, 1, 87], busz: [20, 0, 133], villamos: [17, 5, 146], teherauto: [20, 0, 117], motor: [6, 8, 46], traktor: [14, 4, 60], hokotro: [19, 18, 95],
+  auto: [16, 1, 71], taxi: [16, 1, 71], mento: [18, 1, 87], rendor: [16, 1, 71], busz: [20, 0, 133], villamos: [17, 5, 146], teherauto: [20, 0, 117], motor: [6, 8, 46], traktor: [14, 4, 60], hokotro: [19, 18, 95],
 };
 
 export function Jarmu({ fajta, sajat, jel, index, fek }: { fajta: JarmuFajta; sajat?: boolean; jel: string; index?: 'bal' | 'jobb' | 'mind'; fek?: boolean }) {

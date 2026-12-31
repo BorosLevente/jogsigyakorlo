@@ -480,6 +480,9 @@
     "id": "burkolat-019",
     "tema": "burkolat",
     "szoveg": "A járdán fehér folytonos vonalat látsz. Mit jelez?",
+    "kep": {
+      "tabla": "jarda-parkolas-jel"
+    },
     "valaszok": [
       {
         "szoveg": "Meddig vehetik igénybe a járművek várakozáshoz a járda úttest felőli részét.",
@@ -522,6 +525,108 @@
     "pont": 1,
     "jogszabalyhely": "KRESZ 18. § (1) p)",
     "ellenorizve": "2026-12-30",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-021",
+    "tema": "burkolat",
+    "szoveg": "Az úttest szélén fehér folytonos vonal fut, kereszteződésnél szaggatott. Mit jelöl?",
+    "valaszok": [
+      {
+        "szoveg": "Az úttest szélét.",
+        "magyarazat": "A vonalon kívül például leállósáv vagy útpadka lehet."
+      },
+      {
+        "szoveg": "Várakozási tilalmat.",
+        "magyarazat": "Azt sárga szaggatott vonal jelzi."
+      },
+      {
+        "szoveg": "Kerékpársávot.",
+        "magyarazat": "A kerékpársávot sárga vonal választja el."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 18. § (1) a)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-022",
+    "tema": "burkolat",
+    "szoveg": "Piros a lámpád, előtted ezt a felfestést látod. Hol állsz meg?",
+    "kep": {
+      "tabla": "kerekparos-felallo"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A hátsó vonal előtt, a kerékpáros részt szabadon hagyva.",
+        "magyarazat": "A két vonal közötti hely a balra kanyarodó kerékpárosoké."
+      },
+      {
+        "szoveg": "Az első vonalnál, közvetlenül a kereszteződésnél.",
+        "magyarazat": "Így a kerékpárosok helyét foglalnád el."
+      },
+      {
+        "szoveg": "A két vonal között.",
+        "magyarazat": "Ez a kerékpárosok felállóhelye."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 18. § (1) h/1.",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-023",
+    "tema": "burkolat",
+    "szoveg": "Haladhatsz ezen a sávon autóval, ha torlódás van?",
+    "kep": {
+      "tabla": "kerekparsav-jel"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem, ez kerékpársáv.",
+        "magyarazat": "Jobbra kanyarodáskor, ha a burkolati jel engedi, a kerékpárosok akadályozása nélkül igénybe vehető."
+      },
+      {
+        "szoveg": "Igen, 30 km/óra alatt.",
+        "magyarazat": "Sebességtől függetlenül tilos."
+      },
+      {
+        "szoveg": "Igen, ha nincs rajta kerékpáros.",
+        "magyarazat": "A tilalom ettől nem függ."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 18. § (4); 25. § (3)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "burkolat-024",
+    "tema": "burkolat",
+    "szoveg": "A gyalog- és kerékpárúton sárga folytonos vonal fut végig. Mire való?",
+    "valaszok": [
+      {
+        "szoveg": "Elválasztja a gyalogosok és a kerékpárosok részét.",
+        "magyarazat": "Mindenkinek a saját részén kell haladnia."
+      },
+      {
+        "szoveg": "Megállási tilalmat jelez.",
+        "magyarazat": "Az az úttest vagy a járda szélén lévő vonal."
+      },
+      {
+        "szoveg": "Az út közepét jelzi az autóknak.",
+        "magyarazat": "Autók ezen az úton főszabály szerint nem járnak."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 18. § (6)",
+    "ellenorizve": "2026-12-31",
     "statusz": "ellenőrzött"
   }
 ]

@@ -1358,5 +1358,1212 @@
       "licenc": "szabadon felhasználható (CC0)",
       "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
     }
+  },
+  {
+    "id": "kotelezo-irany-tobb",
+    "abra": "19",
+    "nev": "Kötelező haladási irány (egyenesen vagy jobbra)",
+    "csoport": "utasítás",
+    "jelentes": "A kereszteződésben csak a nyilakkal jelzett irányok valamelyikébe haladhatsz tovább.",
+    "hataly": "Arra az útkereszteződésre vonatkozik, amelyik előtt áll.",
+    "jogszabalyhely": "KRESZ 13. § (1) a)",
+    "kep": "tablak/kotelezo-irany-tobb.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 19. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "legkisebb-sebesseg-vege",
+    "abra": "25",
+    "nev": "Kötelező legkisebb sebesség vége",
+    "csoport": "utasítás",
+    "jelentes": "Feloldja a kötelező legkisebb sebességet.",
+    "hataly": "A táblánál ér véget.",
+    "jogszabalyhely": "KRESZ 13. § (1) d)",
+    "kep": "tablak/legkisebb-sebesseg-vege.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 25. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "kerekparut-vege",
+    "abra": "26/a",
+    "nev": "Kerékpárút vége",
+    "csoport": "utasítás",
+    "jelentes": "A kerékpárút véget ér.",
+    "hataly": "A táblánál ér véget.",
+    "jogszabalyhely": "KRESZ 13. § (1) f)",
+    "kep": "tablak/kerekparut-vege.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 26/a. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "gyalog-kerekparut",
+    "abra": "26/d",
+    "nev": "Gyalog- és kerékpárút",
+    "csoport": "utasítás",
+    "jelentes": "Gyalogosok és kétkerekű kerékpárok közös útja. Járművel legfeljebb 20 km/óra. Autóval főszabály szerint tilos.",
+    "hataly": "A „Gyalog- és kerékpárút vége” tábláig.",
+    "jogszabalyhely": "KRESZ 13. § (1) i); 26. § (1) d/3.",
+    "kep": "tablak/gyalog-kerekparut.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 26/d. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "gyalogos-ovezet-vege",
+    "abra": "26/i",
+    "nev": "Gyalogos övezet (zóna) vége",
+    "csoport": "utasítás",
+    "jelentes": "A gyalogos övezet véget ér.",
+    "hataly": "A táblánál ér véget.",
+    "jogszabalyhely": "KRESZ 13. § (1) h/1.",
+    "kep": "tablak/gyalogos-ovezet-vege.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 26/i. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "gyalogos-kerekparos-ovezet",
+    "abra": "26/j",
+    "nev": "Gyalogos és kerékpáros övezet (zóna)",
+    "csoport": "utasítás",
+    "jelentes": "Gyalogosok és kerékpárosok övezete, más járműnek tilos. Kiegészítő tábla szerinti időn kívül az ott lakók legfeljebb 10 km/órával mehetnek.",
+    "hataly": "Az övezet végét jelző tábláig, a kereszteződések után is.",
+    "jogszabalyhely": "KRESZ 13. § (1) i/1.",
+    "kep": "tablak/gyalogos-kerekparos-ovezet.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 26/j. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "holanc-vege",
+    "abra": "26/m",
+    "nev": "Hólánc használata kötelező vége",
+    "csoport": "utasítás",
+    "jelentes": "Innen már nem kötelező a hólánc.",
+    "hataly": "A táblánál ér véget.",
+    "jogszabalyhely": "KRESZ 13. § (1) k/1.",
+    "kep": "tablak/holanc-vege.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 26/m. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "teher-elozni-tilos",
+    "abra": "33",
+    "nev": "Tehergépkocsival előzni tilos",
+    "csoport": "tilalom",
+    "jelentes": "3500 kg-nál nehezebb tehergépkocsival, valamint vontatóval, mezőgazdasági vontatóval és lassú járművel tilos előzni. Személygépkocsira nem vonatkozik.",
+    "hataly": "A táblától a következő útkereszteződés kezdetéig, kivéve ha kiegészítő tábla rövidebb távolságot jelöl, vagy feloldó tábla előbb megszünteti.",
+    "jogszabalyhely": "KRESZ 14. § (1) g), (6)",
+    "kep": "tablak/teher-elozni-tilos.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 33. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "teher-elozes-vege",
+    "abra": "58",
+    "nev": "Tehergépkocsira vonatkozó előzési tilalom vége",
+    "csoport": "tilalom",
+    "jelentes": "Feloldja a „Tehergépkocsival előzni tilos” táblát.",
+    "hataly": "A feloldott tilalom ennél a táblánál ér véget.",
+    "jogszabalyhely": "KRESZ 14. § (7)",
+    "kep": "tablak/teher-elozes-vege.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 58. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "kotelezo-megallas",
+    "abra": "34",
+    "nev": "Kötelező megállás",
+    "csoport": "tilalom",
+    "jelentes": "A táblánál meg kell állni. A felirat a megállás okát írja ki, például vámvizsgálat.",
+    "hataly": "A táblával megjelölt helyen.",
+    "jogszabalyhely": "KRESZ 14. § (1) h)",
+    "kep": "tablak/kotelezo-megallas.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 34. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "hosszusagkorlatozas",
+    "abra": "37",
+    "nev": "Hosszúságkorlátozás",
+    "csoport": "tilalom",
+    "jelentes": "Rakománnyal együtt a jelzettnél hosszabb járművel vagy szerelvénnyel tilos közlekedni.",
+    "hataly": "Arra az útra vonatkozik, amelynek az elején áll. Kiegészítő tábla időszakot vagy kivételt is megadhat.",
+    "jogszabalyhely": "KRESZ 14. § (1) k)",
+    "kep": "tablak/hosszusagkorlatozas.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 37. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "tengelyterheles",
+    "abra": "39",
+    "nev": "Tengelyterhelés-korlátozás",
+    "csoport": "tilalom",
+    "jelentes": "Olyan járművel tilos, amelynek bármelyik tengelyén nagyobb a terhelés a jelzettnél.",
+    "hataly": "Arra az útra vonatkozik, amelynek az elején áll. Kiegészítő tábla időszakot vagy kivételt is megadhat.",
+    "jogszabalyhely": "KRESZ 14. § (1) m)",
+    "kep": "tablak/tengelyterheles.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 39. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "motorral-tilos",
+    "abra": "42",
+    "nev": "Motorkerékpárral behajtani tilos",
+    "csoport": "tilalom",
+    "jelentes": "Kétkerekű és oldalkocsis motorkerékpárral, valamint motoros triciklivel tilos behajtani.",
+    "hataly": "Arra az útra vonatkozik, amelynek az elején áll. Kiegészítő tábla időszakot vagy kivételt is megadhat.",
+    "jogszabalyhely": "KRESZ 14. § (1) p)",
+    "kep": "tablak/motorral-tilos.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 42. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "busszal-tilos",
+    "abra": "42/a",
+    "nev": "Autóbusszal behajtani tilos",
+    "csoport": "tilalom",
+    "jelentes": "Autóbusszal tilos behajtani, kivéve a menetrend szerint közlekedőt.",
+    "hataly": "Arra az útra vonatkozik, amelynek az elején áll. Kiegészítő tábla időszakot vagy kivételt is megadhat.",
+    "jogszabalyhely": "KRESZ 14. § (1) q)",
+    "kep": "tablak/busszal-tilos.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 42/a. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "teherrel-tilos",
+    "abra": "43",
+    "nev": "Tehergépkocsival behajtani tilos",
+    "csoport": "tilalom",
+    "jelentes": "Tehergépkocsival, vontatóval, mezőgazdasági vontatóval és lassú járművel tilos. Kivétel a legfeljebb 3500 kg-os, zárt kocsiszekrényű tehergépkocsi. Súlyhatár is szerepelhet rajta.",
+    "hataly": "Arra az útra vonatkozik, amelynek az elején áll. Kiegészítő tábla időszakot vagy kivételt is megadhat.",
+    "jogszabalyhely": "KRESZ 14. § (1) r)",
+    "kep": "tablak/teherrel-tilos.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 43. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "traktorral-tilos",
+    "abra": "45",
+    "nev": "Mezőgazdasági vontatóval behajtani tilos",
+    "csoport": "tilalom",
+    "jelentes": "Mezőgazdasági vontatóval és lassú járművel tilos behajtani.",
+    "hataly": "Arra az útra vonatkozik, amelynek az elején áll. Kiegészítő tábla időszakot vagy kivételt is megadhat.",
+    "jogszabalyhely": "KRESZ 14. § (1) s)",
+    "kep": "tablak/traktorral-tilos.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 45. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "szerelvennyel-tilos",
+    "abra": "46",
+    "nev": "Járműszerelvénnyel behajtani tilos",
+    "csoport": "tilalom",
+    "jelentes": "Járműszerelvénnyel tilos, kivéve ha egytengelyes vagy félpótkocsit vontat.",
+    "hataly": "Arra az útra vonatkozik, amelynek az elején áll. Kiegészítő tábla időszakot vagy kivételt is megadhat.",
+    "jogszabalyhely": "KRESZ 14. § (1) t)",
+    "kep": "tablak/szerelvennyel-tilos.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 46. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "segedmotorral-tilos",
+    "abra": "48",
+    "nev": "Segédmotoros kerékpárral behajtani tilos",
+    "csoport": "tilalom",
+    "jelentes": "Segédmotoros kerékpárral tilos behajtani.",
+    "hataly": "Arra az útra vonatkozik, amelynek az elején áll. Kiegészítő tábla időszakot vagy kivételt is megadhat.",
+    "jogszabalyhely": "KRESZ 14. § (1) u)",
+    "kep": "tablak/segedmotorral-tilos.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 48. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "kerekparral-tilos",
+    "abra": "49",
+    "nev": "Kerékpárral behajtani tilos",
+    "csoport": "tilalom",
+    "jelentes": "Kerékpárral tilos behajtani.",
+    "hataly": "Arra az útra vonatkozik, amelynek az elején áll. Kiegészítő tábla időszakot vagy kivételt is megadhat.",
+    "jogszabalyhely": "KRESZ 14. § (1) v)",
+    "kep": "tablak/kerekparral-tilos.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 49. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "kezikocsival-tilos",
+    "abra": "50",
+    "nev": "Kézikocsival bemenni tilos",
+    "csoport": "tilalom",
+    "jelentes": "Kézikocsival tilos bemenni.",
+    "hataly": "Arra az útra vonatkozik, amelynek az elején áll. Kiegészítő tábla időszakot vagy kivételt is megadhat.",
+    "jogszabalyhely": "KRESZ 14. § (1) w)",
+    "kep": "tablak/kezikocsival-tilos.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 50. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "allativontatasu-tilos",
+    "abra": "51",
+    "nev": "Állati erővel vont járművel behajtani tilos",
+    "csoport": "tilalom",
+    "jelentes": "Állati erővel vont járművel tilos behajtani.",
+    "hataly": "Arra az útra vonatkozik, amelynek az elején áll. Kiegészítő tábla időszakot vagy kivételt is megadhat.",
+    "jogszabalyhely": "KRESZ 14. § (1) x)",
+    "kep": "tablak/allativontatasu-tilos.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 51. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "veszelyes-anyaggal-tilos",
+    "abra": "52",
+    "nev": "Veszélyes anyagot szállító járművel behajtani tilos",
+    "csoport": "tilalom",
+    "jelentes": "A narancssárga táblával megjelölt, veszélyes anyagot szállító járművel tilos behajtani.",
+    "hataly": "Arra az útra vonatkozik, amelynek az elején áll. Kiegészítő tábla időszakot vagy kivételt is megadhat.",
+    "jogszabalyhely": "KRESZ 14. § (1) y)",
+    "kep": "tablak/veszelyes-anyaggal-tilos.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 52. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "ovezet-30-vege",
+    "abra": "53/b",
+    "nev": "Korlátozott sebességű övezet vége",
+    "csoport": "tilalom",
+    "jelentes": "A sebességkorlátozás övezete véget ér.",
+    "hataly": "A táblánál ér véget.",
+    "jogszabalyhely": "KRESZ 14. § (1) z/1.",
+    "kep": "tablak/ovezet-30-vege.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 53/b. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "korl-forgalmu-ovezet",
+    "abra": "53/c",
+    "nev": "Korlátozott forgalmú övezet (zóna)",
+    "csoport": "tilalom",
+    "jelentes": "A jelzett súlyhatárnál nagyobb megengedett össztömegű tehergépkocsival, vontatóval, mezőgazdasági vontatóval és lassú járművel tilos.",
+    "hataly": "Az övezet végét jelző tábláig, a kereszteződések után is.",
+    "jogszabalyhely": "KRESZ 14. § (1) z/2.",
+    "kep": "tablak/korl-forgalmu-ovezet.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 53/c. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "kornyezetvedelmi-ovezet",
+    "abra": "53/e",
+    "nev": "Környezetvédelmi övezet (zóna)",
+    "csoport": "tilalom",
+    "jelentes": "Gépkocsival tilos közlekedni. Kiegészítő tábla írja ki, melyik színű környezetvédelmi matricára vonatkozik.",
+    "hataly": "Az övezet végét jelző tábláig, a kereszteződések után is.",
+    "jogszabalyhely": "KRESZ 14. § (1) z/3.",
+    "kep": "tablak/kornyezetvedelmi-ovezet.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 53/e. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "korl-varakozasi-ovezet",
+    "abra": "61/a",
+    "nev": "Korlátozott várakozási övezet",
+    "csoport": "megállás és várakozás",
+    "jelentes": "Az övezetben csak a kiegészítő táblán megadott ideig, illetve feltételekkel várakozhatsz.",
+    "hataly": "A „Korlátozott várakozási övezet vége” tábláig, a kereszteződések után is.",
+    "jogszabalyhely": "KRESZ 15. § (1) c)",
+    "kep": "tablak/korl-varakozasi-ovezet.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 61/a. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "korl-varakozasi-ovezet-vege",
+    "abra": "61/b",
+    "nev": "Korlátozott várakozási övezet vége",
+    "csoport": "megállás és várakozás",
+    "jelentes": "A korlátozott várakozási övezet véget ér.",
+    "hataly": "A táblánál ér véget.",
+    "jogszabalyhely": "KRESZ 15. § (1) c)",
+    "kep": "tablak/korl-varakozasi-ovezet-vege.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 61/b. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "varakozasi-ovezet",
+    "abra": "112/d",
+    "nev": "Várakozási övezet (zóna)",
+    "csoport": "megállás és várakozás",
+    "jelentes": "Az övezetben szabad várakozni, vagy a kiegészítő táblán megadott feltétellel, például fizetéssel.",
+    "hataly": "A „Várakozási övezet (zóna) vége” tábláig.",
+    "jogszabalyhely": "KRESZ 17. § (1) e/2.",
+    "kep": "tablak/varakozasi-ovezet.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 112/d. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "mozgaskorlatozott-parkolo",
+    "abra": "115/a",
+    "nev": "Várakozóhely mozgáskorlátozottaknak",
+    "csoport": "megállás és várakozás",
+    "jelentes": "Csak a mozgáskorlátozott személyt szállító jármű várakozhat itt. Jogosulatlanul parkoló járművet elszállíthatnak.",
+    "hataly": "A táblával jelölt várakozóhelyre.",
+    "jogszabalyhely": "KRESZ 17. § (1) e); 59. § (1) d)",
+    "kep": "tablak/mozgaskorlatozott-parkolo.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 115/a. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "taxiallomas",
+    "abra": "109/a",
+    "nev": "Taxiállomás",
+    "csoport": "tájékoztatás",
+    "jelentes": "Személytaxik várakozóhelye. Más járművel előtte 15, utána 5 méteren belül megállni is tilos, ha útburkolati jelből más nem következik.",
+    "hataly": "A tábla helyére vonatkozik.",
+    "jogszabalyhely": "KRESZ 17. § (1) d/1.; 40. § (5) h)",
+    "kep": "tablak/taxiallomas.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 109/a. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "elszallitas",
+    "abra": "63/b",
+    "nev": "Elszállításra utaló kiegészítő tábla",
+    "csoport": "megállás és várakozás",
+    "jelentes": "Az itt szabálytalanul várakozó járművet elszállíthatják.",
+    "hataly": "A felette lévő tábla hatálya alatt.",
+    "jogszabalyhely": "KRESZ 15. § (9)",
+    "kep": "tablak/elszallitas.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 63/b. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "kerekbilincs",
+    "abra": "63/c",
+    "nev": "Kerékbilincsre utaló kiegészítő tábla",
+    "csoport": "megállás és várakozás",
+    "jelentes": "A várakozás szabályait megszegő járműre kerékbilincset tehetnek.",
+    "hataly": "A felette lévő tábla hatálya alatt.",
+    "jogszabalyhely": "KRESZ 15. § (10)",
+    "kep": "tablak/kerekbilincs.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 63/c. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "kanyar-jobbra",
+    "abra": "65",
+    "nev": "Veszélyes útkanyarulat jobbra",
+    "csoport": "veszély",
+    "jelentes": "Veszélyes kanyar következik jobbra.",
+    "hataly": "A veszély helye előtt áll: lakott területen 50–100, lakott területen kívül 150–250, autópályán 250–500 méterrel. Kiegészítő tábla ennél rövidebb távolságot is jelölhet.",
+    "jogszabalyhely": "KRESZ 16. § (1) a), (2)",
+    "kep": "tablak/kanyar-jobbra.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 65. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "tobb-kanyar",
+    "abra": "66",
+    "nev": "Egymás utáni veszélyes útkanyarulatok",
+    "csoport": "veszély",
+    "jelentes": "Két vagy több veszélyes kanyar követi egymást. Ezen a táblán az első balra visz.",
+    "hataly": "A veszély helye előtt áll: lakott területen 50–100, lakott területen kívül 150–250, autópályán 250–500 méterrel. Kiegészítő tábla ennél rövidebb távolságot is jelölhet.",
+    "jogszabalyhely": "KRESZ 16. § (1) b), (2)",
+    "kep": "tablak/tobb-kanyar.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 66. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "emelkedo",
+    "abra": "69",
+    "nev": "Veszélyes emelkedő",
+    "csoport": "veszély",
+    "jelentes": "Jelentősebb emelkedő. A szám a legnagyobb emelkedés százaléka.",
+    "hataly": "A veszély helye előtt áll: lakott területen 50–100, lakott területen kívül 150–250, autópályán 250–500 méterrel. Kiegészítő tábla ennél rövidebb távolságot is jelölhet.",
+    "jogszabalyhely": "KRESZ 16. § (1) c), (2)",
+    "kep": "tablak/emelkedo.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 69. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "komp",
+    "abra": "73",
+    "nev": "Kompátkelés vagy nyitható híd",
+    "csoport": "veszély",
+    "jelentes": "Komp vagy nyitható híd következik.",
+    "hataly": "A veszély helye előtt áll: lakott területen 50–100, lakott területen kívül 150–250, autópályán 250–500 méterrel. Kiegészítő tábla ennél rövidebb távolságot is jelölhet.",
+    "jogszabalyhely": "KRESZ 16. § (1) f), (2)",
+    "kep": "tablak/komp.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 73. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "rakpart",
+    "abra": "74",
+    "nev": "Rakpart vagy meredek part",
+    "csoport": "veszély",
+    "jelentes": "Az út közvetlenül vízpart vagy szakadék mellett vezet.",
+    "hataly": "A veszély helye előtt áll: lakott területen 50–100, lakott területen kívül 150–250, autópályán 250–500 méterrel. Kiegészítő tábla ennél rövidebb távolságot is jelölhet.",
+    "jogszabalyhely": "KRESZ 16. § (1) g), (2)",
+    "kep": "tablak/rakpart.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 74. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "kavics",
+    "abra": "78",
+    "nev": "Kavicsfelverődés",
+    "csoport": "veszély",
+    "jelentes": "A laza úttestről a kerekek kavicsot verhetnek fel.",
+    "hataly": "A veszély helye előtt áll: lakott területen 50–100, lakott területen kívül 150–250, autópályán 250–500 méterrel. Kiegészítő tábla ennél rövidebb távolságot is jelölhet.",
+    "jogszabalyhely": "KRESZ 16. § (1) k), (2)",
+    "kep": "tablak/kavics.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 78. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "koomlas",
+    "abra": "79",
+    "nev": "Kőomlás",
+    "csoport": "veszély",
+    "jelentes": "Nagyobb kövek kerülhetnek az úttestre.",
+    "hataly": "A veszély helye előtt áll: lakott területen 50–100, lakott területen kívül 150–250, autópályán 250–500 méterrel. Kiegészítő tábla ennél rövidebb távolságot is jelölhet.",
+    "jogszabalyhely": "KRESZ 16. § (1) l), (2)",
+    "kep": "tablak/koomlas.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 79. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "melyrepules",
+    "abra": "81",
+    "nev": "Mélyrepülés",
+    "csoport": "veszély",
+    "jelentes": "Az út fölött alacsonyan szálló repülőgép tűnhet fel.",
+    "hataly": "A veszély helye előtt áll: lakott területen 50–100, lakott területen kívül 150–250, autópályán 250–500 méterrel. Kiegészítő tábla ennél rövidebb távolságot is jelölhet.",
+    "jogszabalyhely": "KRESZ 16. § (1) n), (2)",
+    "kep": "tablak/melyrepules.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 81. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "oldalszel",
+    "abra": "82",
+    "nev": "Oldalszél",
+    "csoport": "veszély",
+    "jelentes": "Gyakori az erős oldalszél. Fogd biztosan a kormányt.",
+    "hataly": "A veszély helye előtt áll: lakott területen 50–100, lakott területen kívül 150–250, autópályán 250–500 méterrel. Kiegészítő tábla ennél rövidebb távolságot is jelölhet.",
+    "jogszabalyhely": "KRESZ 16. § (1) o), (2)",
+    "kep": "tablak/oldalszel.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 82. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "haziallat",
+    "abra": "85",
+    "nev": "Állatok (háziállatok)",
+    "csoport": "veszély",
+    "jelentes": "Háziállatok jelenhetnek meg az úttesten.",
+    "hataly": "A veszély helye előtt áll: lakott területen 50–100, lakott területen kívül 150–250, autópályán 250–500 méterrel. Kiegészítő tábla ennél rövidebb távolságot is jelölhet.",
+    "jogszabalyhely": "KRESZ 16. § (1) r), (2)",
+    "kep": "tablak/haziallat.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 85. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "villamos-veszely",
+    "abra": "93",
+    "nev": "Villamos",
+    "csoport": "veszély",
+    "jelentes": "Az utat villamospálya keresztezi.",
+    "hataly": "A veszély helye előtt áll: lakott területen 50–100, lakott területen kívül 150–250, autópályán 250–500 méterrel. Kiegészítő tábla ennél rövidebb távolságot is jelölhet.",
+    "jogszabalyhely": "KRESZ 16. § (1) y), (2)",
+    "kep": "tablak/villamos-veszely.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 93. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "gyalogosok",
+    "abra": "95/a",
+    "nev": "Gyalogosok",
+    "csoport": "veszély",
+    "jelentes": "Az úttesten gyalogosok közlekedésére kell fokozottan számítani.",
+    "hataly": "A veszély helye előtt áll: lakott területen 50–100, lakott területen kívül 150–250, autópályán 250–500 méterrel. Kiegészítő tábla ennél rövidebb távolságot is jelölhet.",
+    "jogszabalyhely": "KRESZ 16. § (1) z/1., (2)",
+    "kep": "tablak/gyalogosok.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 95/a. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "kerekparosok",
+    "abra": "95/b",
+    "nev": "Kerékpárosok",
+    "csoport": "veszély",
+    "jelentes": "Kerékpárosokra és motoros rolleresekre kell fokozottan számítani.",
+    "hataly": "A veszély helye előtt áll: lakott területen 50–100, lakott területen kívül 150–250, autópályán 250–500 méterrel. Kiegészítő tábla ennél rövidebb távolságot is jelölhet.",
+    "jogszabalyhely": "KRESZ 16. § (1) z/2., (2)",
+    "kep": "tablak/kerekparosok.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 95/b. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "utzar",
+    "abra": "95/d",
+    "nev": "Útzár",
+    "csoport": "veszély",
+    "jelentes": "A rendőrség útzárral zárta le az utat.",
+    "hataly": "A veszély helye előtt áll: lakott területen 50–100, lakott területen kívül 150–250, autópályán 250–500 méterrel. Kiegészítő tábla ennél rövidebb távolságot is jelölhet.",
+    "jogszabalyhely": "KRESZ 16. § (1) z/4., (2)",
+    "kep": "tablak/utzar.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 95/d. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "korforgalom-elojelzo",
+    "abra": "95/e",
+    "nev": "Körforgalom (veszélyt jelző)",
+    "csoport": "veszély",
+    "jelentes": "A következő kereszteződésben körforgalom van.",
+    "hataly": "A veszély helye előtt áll: lakott területen 50–100, lakott területen kívül 150–250, autópályán 250–500 méterrel. Kiegészítő tábla ennél rövidebb távolságot is jelölhet.",
+    "jogszabalyhely": "KRESZ 16. § (1) z/5., (2)",
+    "kep": "tablak/korforgalom-elojelzo.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 95/e. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "torlodas",
+    "abra": "95/f",
+    "nev": "Torlódás",
+    "csoport": "veszély",
+    "jelentes": "Feltorlódott járművek akadályozhatják az utat.",
+    "hataly": "A veszély helye előtt áll: lakott területen 50–100, lakott területen kívül 150–250, autópályán 250–500 méterrel. Kiegészítő tábla ennél rövidebb távolságot is jelölhet.",
+    "jogszabalyhely": "KRESZ 16. § (1) z/6., (2)",
+    "kep": "tablak/torlodas.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 95/f. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "eso-kiegeszito",
+    "abra": "97/b",
+    "nev": "Esőzésre utaló kiegészítő tábla",
+    "csoport": "tilalom",
+    "jelentes": "Sebességkorlátozás alatt: a korlátozás csak esőben vagy nedves úton érvényes. Veszélyt jelző tábla alatt: esőben nagyobb a baleseti veszély.",
+    "hataly": "A felette lévő táblával együtt.",
+    "jogszabalyhely": "KRESZ 14. § (1) d); 16. § (5)",
+    "kep": "tablak/eso-kiegeszito.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 97/b. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "ho-kiegeszito",
+    "abra": "97/a",
+    "nev": "Hóesésre utaló kiegészítő tábla",
+    "csoport": "tilalom",
+    "jelentes": "Sebességkorlátozás alatt: a korlátozás csak hóesésben vagy nedves úton érvényes. Veszélyt jelző tábla alatt: hóesésben nagyobb a baleseti veszély.",
+    "hataly": "A felette lévő táblával együtt.",
+    "jogszabalyhely": "KRESZ 14. § (1) d); 16. § (5)",
+    "kep": "tablak/ho-kiegeszito.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 97/a. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "alagut",
+    "abra": "103/b",
+    "nev": "Alagút",
+    "csoport": "tájékoztatás",
+    "jelentes": "Alagút következik. A felirat a hosszát mutatja. Az alagútban és a be- és kijáratánál megállni tilos.",
+    "hataly": "Az „Alagút vége” tábláig.",
+    "jogszabalyhely": "KRESZ 17. § (1) a/2.; 40. § (5) f)",
+    "kep": "tablak/alagut.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 103/b. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "zsakutca-kerekparos",
+    "abra": "106/a",
+    "nev": "Zsákutca kerékpáros továbbhaladási lehetőséggel",
+    "csoport": "tájékoztatás",
+    "jelentes": "Autóval zsákutca, kerékpárral tovább lehet haladni.",
+    "hataly": "Arra az útra vonatkozik, amelynek az elején áll.",
+    "jogszabalyhely": "KRESZ 17. § (1) c/1.",
+    "kep": "tablak/zsakutca-kerekparos.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 106/a. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "villamosmegallo",
+    "abra": "109",
+    "nev": "Villamosmegállóhely",
+    "csoport": "tájékoztatás",
+    "jelentes": "Villamosmegálló. Ha az utasok az úttestről szállnak fel és le, az álló villamosnál meg kell állnod.",
+    "hataly": "A tábla helyére vonatkozik.",
+    "jogszabalyhely": "KRESZ 17. § (1) d); 35. § (2)",
+    "kep": "tablak/villamosmegallo.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 109. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "maganut",
+    "abra": "109/b",
+    "nev": "Magánút",
+    "csoport": "tájékoztatás",
+    "jelentes": "A „Mindkét irányból behajtani tilos” tábla alatt: az út a közforgalom elől el van zárva.",
+    "hataly": "A felette lévő táblával együtt.",
+    "jogszabalyhely": "KRESZ 17. § (1) d/2.",
+    "kep": "tablak/maganut.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 109/b. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "besorolas",
+    "abra": "116",
+    "nev": "Besorolás rendjét jelző tábla",
+    "csoport": "tájékoztatás",
+    "jelentes": "Megmutatja, melyik sávba kell sorolnod a továbbhaladási irányodhoz.",
+    "hataly": "A következő kereszteződés előtti sávokra.",
+    "jogszabalyhely": "KRESZ 17. § (1) f)",
+    "kep": "tablak/besorolas.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 116. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "busz-sav-tabla",
+    "abra": "117",
+    "nev": "Autóbusz forgalmi sáv",
+    "csoport": "tájékoztatás",
+    "jelentes": "Az autóbuszsáv kezdetét és helyét mutatja. Autóval csak kereszteződés előtti felkészüléskor vagy keresztezéskor szabad ráhajtani.",
+    "hataly": "A sáv végéig.",
+    "jogszabalyhely": "KRESZ 17. § (1) g); 36. § (8)",
+    "kep": "tablak/busz-sav-tabla.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 117. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "kerekparsav-tabla",
+    "abra": "117/a",
+    "nev": "Kerékpársáv",
+    "csoport": "tájékoztatás",
+    "jelentes": "A kerékpársáv helyét és irányát mutatja. Autóval nem haladhatsz rajta.",
+    "hataly": "A „Kerékpársáv vége” tábláig.",
+    "jogszabalyhely": "KRESZ 17. § (1) g/1.; 25. § (3)",
+    "kep": "tablak/kerekparsav-tabla.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 117/a. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "kapaszkodosav",
+    "abra": "118",
+    "nev": "Kapaszkodósáv",
+    "csoport": "tájékoztatás",
+    "jelentes": "Emelkedőn a lassabban haladó járművek kiegészítő sávja kezdődik. A táblán sebességérték is lehet: aki ennél lassabb, annak kötelező használnia.",
+    "hataly": "A „Kapaszkodósáv vége” tábláig.",
+    "jogszabalyhely": "KRESZ 17. § (1) h); 36. § (9)",
+    "kep": "tablak/kapaszkodosav.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 118. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "kapaszkodosav-vege",
+    "abra": "120",
+    "nev": "Kapaszkodósáv vége",
+    "csoport": "tájékoztatás",
+    "jelentes": "A kapaszkodósáv megszűnik.",
+    "hataly": "A tábla helyére vonatkozik.",
+    "jogszabalyhely": "KRESZ 17. § (1) i); 36. § (7)",
+    "kep": "tablak/kapaszkodosav-vege.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 120. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "lako-piheno-vege",
+    "abra": "123",
+    "nev": "Lakó-pihenő övezet vége",
+    "csoport": "tájékoztatás",
+    "jelentes": "A lakó-pihenő övezet véget ér.",
+    "hataly": "A táblánál ér véget.",
+    "jogszabalyhely": "KRESZ 17. § (1) k)",
+    "kep": "tablak/lako-piheno-vege.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 123. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "terelout",
+    "abra": "146",
+    "nev": "Terelőút",
+    "csoport": "tájékoztatás",
+    "jelentes": "Az út lezárása miatt erre vezet a terelőút.",
+    "hataly": "A táblán jelzett irányban.",
+    "jogszabalyhely": "KRESZ 17. § (1) z)",
+    "kep": "tablak/terelout.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 146. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "kanyar-nyiltabla",
+    "abra": "159",
+    "nev": "Kanyart jelző nyíltábla",
+    "csoport": "tájékoztatás",
+    "jelentes": "A nyilak a kanyar irányába mutatnak. A veszélyt jelző táblán felül is állhat a kanyarban.",
+    "hataly": "A kanyarban.",
+    "jogszabalyhely": "KRESZ 20. § (2)",
+    "kep": "tablak/kanyar-nyiltabla.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 159. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "ajanlott-sebesseg",
+    "abra": "160",
+    "nev": "Célszerű sebesség jelzése",
+    "csoport": "tájékoztatás",
+    "jelentes": "Ezzel a sebességgel érdemes haladni, hogy a lámpáknál egyenletesen mehess. Nem kötelező, és a sebességhatárt nem írja felül.",
+    "hataly": "A lámpás kereszteződésekig.",
+    "jogszabalyhely": "KRESZ 20. § (5)",
+    "kep": "tablak/ajanlott-sebesseg.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 160. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "gyermekszallitas",
+    "abra": "160/a",
+    "nev": "Gyermekszállítás",
+    "csoport": "tájékoztatás",
+    "jelentes": "Gyermekeket szállító busz elején és hátulján van. Ha a busz párhuzamos közlekedésre nem alkalmas úton áll, és mind a négy irányjelzője villog, tilos kikerülni és szemből is elhaladni mellette.",
+    "hataly": "Az így megjelölt álló busz környezetében.",
+    "jogszabalyhely": "KRESZ 20. § (6)",
+    "kep": "tablak/gyermekszallitas.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 160/a. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "veszelyes-anyag",
+    "abra": "162–163",
+    "nev": "Veszélyes anyagot szállító jármű jelzése",
+    "csoport": "tájékoztatás",
+    "jelentes": "Narancssárga tábla a jármű elején és hátulján. Balesetnél a rajta lévő számokat is mondd be a rendőrségnek.",
+    "hataly": "Az így megjelölt járműre.",
+    "jogszabalyhely": "KRESZ 42/A. §; 58. § (2)",
+    "kep": "tablak/veszelyes-anyag.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 162–163. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "utelzaras",
+    "abra": "–",
+    "nev": "Úttest lezárása",
+    "csoport": "tájékoztatás",
+    "jelentes": "Piros-fehér korlát, sávozott tábla, terelőfűzér vagy terelőbója: az úttestet vagy egy részét lezárták.",
+    "hataly": "A lezárt útrészen.",
+    "jogszabalyhely": "KRESZ 20. § (3)",
+    "kep": "tablak/utelzaras.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 20. § (3) leírása alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "parkolo-jel",
+    "abra": "155–156",
+    "nev": "Várakozóhely felfestése",
+    "csoport": "útburkolati jel",
+    "jelentes": "Egy gépkocsi várakozóhelyét jelöli ki. A felfestésen belül állj.",
+    "hataly": "A felfestett helyen.",
+    "jogszabalyhely": "KRESZ 18. § (1) j)",
+    "kep": "tablak/parkolo-jel.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 155–156. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "megallo-jel",
+    "abra": "158",
+    "nev": "Megállóhely felfestése",
+    "csoport": "útburkolati jel",
+    "jelentes": "Autóbusz, trolibusz megállóhelye vagy taxiállomás. A felfestett területen más jármű nem állhat meg.",
+    "hataly": "A felfestett helyen.",
+    "jogszabalyhely": "KRESZ 18. § (1) l); 40. § (5) h)",
+    "kep": "tablak/megallo-jel.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 158. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "kerekparsav-jel",
+    "abra": "–",
+    "nev": "Kerékpársáv felfestése",
+    "csoport": "útburkolati jel",
+    "jelentes": "Folytonos sárga vonal választja el, kereszteződésnél szaggatott. Autóval nem haladhatsz és nem állhatsz meg rajta.",
+    "hataly": "A felfestett sávban.",
+    "jogszabalyhely": "KRESZ 18. § (4); 25. § (3); 40. § (5) l)",
+    "kep": "tablak/kerekparsav-jel.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 18. § (4) leírása alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "kerekparos-felallo",
+    "abra": "153/a",
+    "nev": "Előretolt kerékpáros felállóhely",
+    "csoport": "útburkolati jel",
+    "jelentes": "A lámpánál piros alatt a balra kanyarodó kerékpárosok ide állhatnak, az autók elé. Autóval a hátsó vonalnál állj meg.",
+    "hataly": "A két megállási vonal között.",
+    "jogszabalyhely": "KRESZ 18. § (1) h/1.",
+    "kep": "tablak/kerekparos-felallo.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 153/a. ábrája alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
+  },
+  {
+    "id": "jarda-parkolas-jel",
+    "abra": "–",
+    "nev": "Járdán várakozás határa",
+    "csoport": "útburkolati jel",
+    "jelentes": "A fehér vonalig állhatsz fel a járdára.",
+    "hataly": "A felfestett szakaszon.",
+    "jogszabalyhely": "KRESZ 18. § (5); 40. § (8)",
+    "kep": "tablak/jarda-parkolas-jel.svg",
+    "forras": {
+      "cim": "saját rajz a KRESZ 18. § (5) leírása alapján",
+      "url": null,
+      "szerzo": "saját készítés",
+      "licenc": "szabadon felhasználható (CC0)",
+      "licencUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.hu"
+    }
   }
 ]

@@ -1,0 +1,530 @@
+[
+  {
+    "id": "utasok-001",
+    "tema": "utasok",
+    "szoveg": "Mikor szállhat ki az utas az autóból?",
+    "valaszok": [
+      {
+        "szoveg": "Csak álló járműből.",
+        "magyarazat": "Fel- és leszállni kizárólag álló járműnél szabad."
+      },
+      {
+        "szoveg": "Lassú haladás közben is.",
+        "magyarazat": "Mozgó járműből tilos kiszállni."
+      },
+      {
+        "szoveg": "Bármikor, ha a vezető engedi.",
+        "magyarazat": "A vezető engedélye sem pótolja, hogy a járműnek állnia kell."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 23. § (1)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-002",
+    "tema": "utasok",
+    "szoveg": "Az utasod vezetés közben a kormányhoz nyúl. Szabad ezt?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, az utas nem zavarhatja a vezetőt.",
+        "magyarazat": "A vezető zavarása az utas számára tilos."
+      },
+      {
+        "szoveg": "Igen, ha csak viccel.",
+        "magyarazat": "A szándék nem számít."
+      },
+      {
+        "szoveg": "Igen, 50 km/óra alatt.",
+        "magyarazat": "Sebességtől függetlenül tilos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 23. § (2) a)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-003",
+    "tema": "utasok",
+    "szoveg": "Kihajolhat az utas menet közben az ablakon?",
+    "valaszok": [
+      {
+        "szoveg": "Nem.",
+        "magyarazat": "A jármű ablakán vagy ajtaján kihajolni tilos."
+      },
+      {
+        "szoveg": "Igen, ha be van kötve.",
+        "magyarazat": "Az öv ettől nem oldja fel a tilalmat."
+      },
+      {
+        "szoveg": "Csak lakott területen.",
+        "magyarazat": "A tilalom mindenhol érvényes."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 23. § (2) d)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-004",
+    "tema": "utasok",
+    "szoveg": "Az utasod a forgalom felőli ajtót nyitná ki. Mikor teheti meg?",
+    "valaszok": [
+      {
+        "szoveg": "Ha ezzel senkit és semmit nem veszélyeztet.",
+        "magyarazat": "Az ajtónyitás előtt körül kell nézni. Ez az utasra is érvényes."
+      },
+      {
+        "szoveg": "Bármikor, ha már álltok.",
+        "magyarazat": "Állva is veszélyeztethet egy arra haladó kerékpárost."
+      },
+      {
+        "szoveg": "Csak a vezető nyithat ajtót.",
+        "magyarazat": "Az utas is kinyithatja, ha biztonságos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 23. § (3)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-005",
+    "tema": "utasok",
+    "szoveg": "Hány embert vihetsz az autódban?",
+    "valaszok": [
+      {
+        "szoveg": "Legfeljebb annyit, amennyi a forgalmi engedélyben szerepel, veled együtt.",
+        "magyarazat": "A vezetőt is bele kell számolni."
+      },
+      {
+        "szoveg": "Annyit, amennyi befér.",
+        "magyarazat": "A hatósági engedély határozza meg."
+      },
+      {
+        "szoveg": "A forgalmiban szereplő számot, rajtad felül.",
+        "magyarazat": "A vezető is beleszámít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 46. § (2)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-006",
+    "tema": "utasok",
+    "szoveg": "A szállítható létszámnál mikor számít két gyermek egy személynek?",
+    "valaszok": [
+      {
+        "szoveg": "Ha 10 év alattiak, és nem kötelező gyermekülés az általuk elfoglalt ülésen.",
+        "magyarazat": "Mindkét feltételnek teljesülnie kell."
+      },
+      {
+        "szoveg": "Ha testvérek.",
+        "magyarazat": "A rokonság nem számít."
+      },
+      {
+        "szoveg": "Ha 14 év alattiak.",
+        "magyarazat": "A korhatár 10 év."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 46. § (2)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-007",
+    "tema": "utasok",
+    "szoveg": "Hányan ülhetnek a vezető mellett, az autó első ülésén?",
+    "valaszok": [
+      {
+        "szoveg": "Egy személy.",
+        "magyarazat": "A gépkocsi első ülésén csak egy személy szállítható."
+      },
+      {
+        "szoveg": "Két gyermek is.",
+        "magyarazat": "Két gyermek sem ülhet ott."
+      },
+      {
+        "szoveg": "Ahányan kényelmesen elférnek.",
+        "magyarazat": "A szabály egy személyt enged."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 46. § (3)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-008",
+    "tema": "utasok",
+    "szoveg": "Utánfutón vinnéd a barátodat, lassan. Szabad?",
+    "valaszok": [
+      {
+        "szoveg": "Nem.",
+        "magyarazat": "Pótkocsin személyt szállítani főszabály szerint tilos."
+      },
+      {
+        "szoveg": "Igen, 40 km/óra alatt.",
+        "magyarazat": "Sebességtől függetlenül tilos."
+      },
+      {
+        "szoveg": "Igen, ha kapaszkodik.",
+        "magyarazat": "Ez nem ad kivételt."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 46. § (6)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-009",
+    "tema": "utasok",
+    "szoveg": "Kötelező hátul bekötni magad, ha van öv az ülésen?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, lakott területen is.",
+        "magyarazat": "Ha az ülésen van öv, az ott utazónak be kell csatolnia."
+      },
+      {
+        "szoveg": "Csak lakott területen kívül.",
+        "magyarazat": "Az övhasználat nem függ az út helyétől."
+      },
+      {
+        "szoveg": "Nem, csak elöl.",
+        "magyarazat": "Ha az ülésen van öv, hátul is kötelező."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 48. § (4)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-010",
+    "tema": "utasok",
+    "szoveg": "Hogyan szállíthatsz autóban 3 évnél fiatalabb gyermeket?",
+    "valaszok": [
+      {
+        "szoveg": "Csak gyermekbiztonsági rendszerben rögzítve.",
+        "magyarazat": "Az életkor miatt az övvel való rögzítés önmagában nem elég. A gyermekülés saját hevederét is be kell kötni."
+      },
+      {
+        "szoveg": "Hátul, egy felnőtt ölében.",
+        "magyarazat": "Az ölben tartás nem rögzítés."
+      },
+      {
+        "szoveg": "Hátul, felnőtt biztonsági övvel.",
+        "magyarazat": "3 év alatt gyermekbiztonsági rendszer kell."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 48. § (7)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-011",
+    "tema": "utasok",
+    "szoveg": "Olyan régi autóba, amelybe a kialakítása miatt nem szerelhető gyermekülés, beültetnél egy 2 éves gyermeket. Szabad?",
+    "valaszok": [
+      {
+        "szoveg": "Nem.",
+        "magyarazat": "Ilyen autóban 3 évnél fiatalabb gyermek nem szállítható."
+      },
+      {
+        "szoveg": "Igen, hátul ölben.",
+        "magyarazat": "3 év alatt ebben az autóban nem utazhat."
+      },
+      {
+        "szoveg": "Igen, elöl, övvel.",
+        "magyarazat": "Elöl a 150 cm-nél kisebb nagyobb gyermek sem ülhet ilyen autóban."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 48. § (8) a)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-012",
+    "tema": "utasok",
+    "szoveg": "Taxiban a hátsó ülésen utazik a gyermek. Kötelező a gyermekülés?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, a taxi hátsó ülésén ez alól kivétel van.",
+        "magyarazat": "A kivétel csak utast szállító taxira és személygépkocsis személyszállításra, a hátsó ülésre szól."
+      },
+      {
+        "szoveg": "Igen, minden autóban.",
+        "magyarazat": "A rendelet a taxira kivételt ad."
+      },
+      {
+        "szoveg": "Nem, taxiban elöl sem.",
+        "magyarazat": "A kivétel csak a hátsó ülésre vonatkozik."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 48. § (8) c)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-013",
+    "tema": "utasok",
+    "szoveg": "Motorkerékpáron utas is ül. Kinek kell bukósisak?",
+    "valaszok": [
+      {
+        "szoveg": "Mindkettőnek, becsatolva.",
+        "magyarazat": "A sisak a zárt utastér nélküli motoron a vezetőnek és az utasnak is kötelező."
+      },
+      {
+        "szoveg": "Csak a vezetőnek.",
+        "magyarazat": "Az utasnak is viselnie kell."
+      },
+      {
+        "szoveg": "Csak lakott területen kívül.",
+        "magyarazat": "Mindenhol kötelező."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 48. § (9)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-014",
+    "tema": "utasok",
+    "szoveg": "Mikor túlterhelt egy autó?",
+    "valaszok": [
+      {
+        "szoveg": "Ha a tényleges össztömege meghaladja a megengedett legnagyobb össztömeget.",
+        "magyarazat": "Az utasok és a csomagok tömege is beleszámít."
+      },
+      {
+        "szoveg": "Ha a csomagtartó megtelt.",
+        "magyarazat": "A tömeg számít, nem a térfogat."
+      },
+      {
+        "szoveg": "Ha négynél több utas van.",
+        "magyarazat": "Nem a létszám alapján dől el."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 47. § (1)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-015",
+    "tema": "utasok",
+    "szoveg": "A hátsó ülésen magasra rakott dobozoktól nem látsz ki. Mi a szabály?",
+    "valaszok": [
+      {
+        "szoveg": "Így nem indulhatsz el, a rakomány nem akadályozhat a kilátásban.",
+        "magyarazat": "A rakomány a vezetésben és a fényjelzők láthatóságában sem akadályozhat."
+      },
+      {
+        "szoveg": "Elindulhatsz, mert van külső tükör.",
+        "magyarazat": "A szabad kilátást nem akadályozhatja a rakomány."
+      },
+      {
+        "szoveg": "Csak éjszaka tilos.",
+        "magyarazat": "Mindig tilos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 47. § (2) a)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-016",
+    "tema": "utasok",
+    "szoveg": "Hogyan kell elhelyezned a nehéz csomagokat?",
+    "valaszok": [
+      {
+        "szoveg": "Rögzítve és egyenletesen, hogy ne csússzanak el.",
+        "magyarazat": "A rakomány nem ronthatja számottevően a jármű stabilitását, és nem eshet le."
+      },
+      {
+        "szoveg": "A tetőre, hogy a csomagtér üres maradjon.",
+        "magyarazat": "A magasra tett teher rontja a stabilitást."
+      },
+      {
+        "szoveg": "Lazán, mert úgyis összeér.",
+        "magyarazat": "A rakományt rögzíteni kell."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 47. § (2) c)–d)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-017",
+    "tema": "utasok",
+    "szoveg": "A személygépkocsi tetőcsomagtartóján mennyivel nyúlhat túl a rakomány előre és hátra?",
+    "valaszok": [
+      {
+        "szoveg": "Előre és hátra is legfeljebb 40–40 cm-rel.",
+        "magyarazat": "Tetőn rakományt csak felszerelt tetőcsomagtartón szabad vinni."
+      },
+      {
+        "szoveg": "Előre 1 méterrel, hátra 2 méterrel.",
+        "magyarazat": "A határ mindkét irányban 40 cm."
+      },
+      {
+        "szoveg": "Semennyivel.",
+        "magyarazat": "40–40 cm megengedett."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 47. § (3)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-018",
+    "tema": "utasok",
+    "szoveg": "Az autó hátuljára szerelt tartón kerékpárt viszel. Mire kell ügyelned?",
+    "valaszok": [
+      {
+        "szoveg": "A lámpák és a rendszám látszódjon, és hátra legfeljebb 1 métert nyúljon ki.",
+        "magyarazat": "Oldalra legfeljebb 0,4 métert nyúlhat, a szélessége legfeljebb 2,5 méter lehet."
+      },
+      {
+        "szoveg": "Elég, ha a lámpák látszanak.",
+        "magyarazat": "A rendszámnak is látszania kell."
+      },
+      {
+        "szoveg": "Hátra legfeljebb 2 métert nyúljon ki.",
+        "magyarazat": "Az autó hátsó részéhez rögzített rakománynál 1 méter a határ."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 47. § (7)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-019",
+    "tema": "utasok",
+    "szoveg": "A rakomány túlnyúlik a járművön. Hogyan kell megjelölnöd nappal?",
+    "valaszok": [
+      {
+        "szoveg": "Legalább 40×40 cm-es piros vagy piros-fehér csíkos zászlóval vagy táblával.",
+        "magyarazat": "Éjszaka és korlátozott látási viszonyoknál lámpa és fényvisszaverő is kell."
+      },
+      {
+        "szoveg": "Sehogy, ha 1 méternél kevesebb.",
+        "magyarazat": "A túlnyúló rakományt meg kell jelölni."
+      },
+      {
+        "szoveg": "Sárga zászlóval.",
+        "magyarazat": "Piros vagy piros-fehér csíkos jelölés kell."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 47. § (6)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-020",
+    "tema": "utasok",
+    "szoveg": "Milyen utánfutót vontathatsz az autóddal?",
+    "valaszok": [
+      {
+        "szoveg": "Csak olyat, amelynek a vontatását a hatósági engedélybe bejegyezték.",
+        "magyarazat": "Az autó papírjai döntik el, mit vontathat."
+      },
+      {
+        "szoveg": "Bármilyet, ha van vonóhorog.",
+        "magyarazat": "A vonóhorog önmagában nem elég."
+      },
+      {
+        "szoveg": "Bármilyet, ha rövidebb az autónál.",
+        "magyarazat": "A hossz nem váltja ki az engedélyt."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 48. § (11)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-021",
+    "tema": "utasok",
+    "szoveg": "Az utasok közvetlenül az úttestről szállnak fel a buszra. Mikor léphetnek le a járdáról?",
+    "valaszok": [
+      {
+        "szoveg": "Ha a busz a megállóban megállt.",
+        "magyarazat": "Előbb az úttestre lépni tilos."
+      },
+      {
+        "szoveg": "Amint meglátják a buszt.",
+        "magyarazat": "Meg kell várni, amíg megáll."
+      },
+      {
+        "szoveg": "Ha a vezető dudál.",
+        "magyarazat": "A megállás a feltétel."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 23. § (4)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "utasok-022",
+    "tema": "utasok",
+    "szoveg": "Utazhat valaki az autód csomagterében, ha nincs több hely?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, csak az utasoknak kialakított helyen.",
+        "magyarazat": "Személyt csak a járműnek erre a célra kialakított részén szabad szállítani."
+      },
+      {
+        "szoveg": "Igen, rövid távon.",
+        "magyarazat": "A távolság nem számít."
+      },
+      {
+        "szoveg": "Igen, ha a csomagtérajtó nyitva van.",
+        "magyarazat": "Ez sem teszi szabályossá."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 46. § (1)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  }
+]

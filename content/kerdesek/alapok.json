@@ -1,0 +1,530 @@
+[
+  {
+    "id": "alapok-001",
+    "tema": "alapok",
+    "szoveg": "Bevásárlóközpont szabadon használható magánútján vezetsz. Érvényes ott a KRESZ?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, mert az út nincs elzárva a közforgalom elől.",
+        "magyarazat": "A rendelet a közutakra és a közforgalom elől el nem zárt magánutakra is vonatkozik."
+      },
+      {
+        "szoveg": "Nem, mert magánterület.",
+        "magyarazat": "Az számít, hogy el van-e zárva a közforgalom elől."
+      },
+      {
+        "szoveg": "Csak a sebességhatárok érvényesek.",
+        "magyarazat": "A rendelet egésze érvényes."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 1. § (1)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-002",
+    "tema": "alapok",
+    "szoveg": "Mi a közlekedés egyik alapszabálya mindenki számára?",
+    "valaszok": [
+      {
+        "szoveg": "Másokat nem veszélyeztethetsz, és indokolatlanul nem akadályozhatsz, nem zavarhatsz.",
+        "magyarazat": "Ez minden résztvevőre vonatkozik, gyalogosra is."
+      },
+      {
+        "szoveg": "A gyorsabbnak van elsőbbsége.",
+        "magyarazat": "Ilyen szabály nincs."
+      },
+      {
+        "szoveg": "Aki siet, eltérhet a jelzésektől.",
+        "magyarazat": "A jelzések mindenkire vonatkoznak."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 3. § (1) c)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-003",
+    "tema": "alapok",
+    "szoveg": "Melyik kell ahhoz, hogy autóval részt vehess a forgalomban?",
+    "valaszok": [
+      {
+        "szoveg": "Érvényes hatósági engedély, rendszám, megfelelő műszaki állapot és kötelező biztosítás.",
+        "magyarazat": "Ezek együtt szükségesek."
+      },
+      {
+        "szoveg": "Elég, ha az autó műszakilag jó.",
+        "magyarazat": "Érvényes engedély, rendszám és biztosítás is kell."
+      },
+      {
+        "szoveg": "Elég, ha van rendszáma.",
+        "magyarazat": "Önmagában nem elég."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 5. § (1)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-004",
+    "tema": "alapok",
+    "szoveg": "Indulás előtt kiderül, hogy az autó fékje nem működik. A tulajdonos azt mondja, indulj el így is. Mi a szabály?",
+    "valaszok": [
+      {
+        "szoveg": "Nem indulhatsz el, és az utasítást meg kell tagadnod.",
+        "magyarazat": "A vezető köteles megtagadni az indulásra vonatkozó utasítást, ha a jármű nem felel meg a feltételeknek."
+      },
+      {
+        "szoveg": "Elindulhatsz, mert a tulajdonos felel érte.",
+        "magyarazat": "A vezető sem indulhat el ilyen járművel."
+      },
+      {
+        "szoveg": "Lassan elindulhatsz.",
+        "magyarazat": "Az elindulás tilos, a sebességtől függetlenül."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 5. § (3)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-005",
+    "tema": "alapok",
+    "szoveg": "A rendszámtábla sárral van beborítva, nem olvasható. Mi a teendőd?",
+    "valaszok": [
+      {
+        "szoveg": "Megtisztítod, mert jól olvashatónak kell lennie.",
+        "magyarazat": "A rendszámot olvasható állapotban kell tartani, letakarni, megváltoztatni tilos."
+      },
+      {
+        "szoveg": "Semmi, az időjárás miatt ez megengedett.",
+        "magyarazat": "Az olvashatóság mindig követelmény."
+      },
+      {
+        "szoveg": "Elég, ha a hátsó olvasható.",
+        "magyarazat": "Minden előírt rendszámnak olvashatónak kell lennie."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 5. § (5)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-006",
+    "tema": "alapok",
+    "szoveg": "Külföldön kiállított vezetői engedéllyel vezetsz. Magadnál kell lennie?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, vezetés közben.",
+        "magyarazat": "A külföldi hatóság által kiállított engedélyt a vezetőnek vezetés közben magánál kell tartania."
+      },
+      {
+        "szoveg": "Nem, elég a nyilvántartás.",
+        "magyarazat": "A magyar nyilvántartás ezt nem váltja ki."
+      },
+      {
+        "szoveg": "Csak autópályán.",
+        "magyarazat": "Az út fajtája nem számít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 4. § (3)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-007",
+    "tema": "alapok",
+    "szoveg": "Mi az úttest?",
+    "valaszok": [
+      {
+        "szoveg": "Az útnak a közúti járművek közlekedésére szolgáló része.",
+        "magyarazat": "Az útnak része a járda, a leállósáv és az útpadka is, de azok nem az úttesthez tartoznak."
+      },
+      {
+        "szoveg": "Az út a járdával együtt.",
+        "magyarazat": "A járda az útnak a gyalogosok közlekedésére szolgáló része."
+      },
+      {
+        "szoveg": "Csak a két záróvonal közötti rész.",
+        "magyarazat": "Az úttest fogalma nem ettől függ."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 1. számú függelék I. b)–c)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-008",
+    "tema": "alapok",
+    "szoveg": "Mi a különbség a leállósáv és az útpadka között?",
+    "valaszok": [
+      {
+        "szoveg": "A leállósávnak burkolata van, az útpadkának nincs.",
+        "magyarazat": "A leállósáv az úttesttel egy szintben van, és burkolati jel választja el."
+      },
+      {
+        "szoveg": "Nincs különbség.",
+        "magyarazat": "A rendelet külön fogalomként kezeli őket."
+      },
+      {
+        "szoveg": "A leállósáv csak városban van.",
+        "magyarazat": "A meghatározás nem a helytől függ."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 1. számú függelék I. f)–g)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-009",
+    "tema": "alapok",
+    "szoveg": "Mitől osztottpályás egy út?",
+    "valaszok": [
+      {
+        "szoveg": "A két irányt elválasztott, két külön úttest szolgálja.",
+        "magyarazat": "Az elválasztás lehet járdasziget, növényzet, zárt villamospálya vagy hasonló."
+      },
+      {
+        "szoveg": "Attól, hogy záróvonal van középen.",
+        "magyarazat": "A záróvonal csak burkolati jel, nem két külön úttest."
+      },
+      {
+        "szoveg": "Attól, hogy két sáv megy egy irányba.",
+        "magyarazat": "Ez párhuzamos közlekedésre alkalmassá teszi, de nem osztottpályássá."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 1. számú függelék I. j)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-010",
+    "tema": "alapok",
+    "szoveg": "Melyik számít útkereszteződésnek?",
+    "valaszok": [
+      {
+        "szoveg": "Utak azonos szintű kereszteződése, betorkollása vagy elágazása.",
+        "magyarazat": "A T alakú betorkollás is útkereszteződés."
+      },
+      {
+        "szoveg": "Csak a négy ágú kereszteződés.",
+        "magyarazat": "Az elágazás és a betorkollás is az."
+      },
+      {
+        "szoveg": "A felüljáró alatt átvezető út.",
+        "magyarazat": "Ott az utak nem azonos szintben találkoznak."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 1. számú függelék I. k)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-011",
+    "tema": "alapok",
+    "szoveg": "Egy földút utolsó 30 métere a főút előtt aszfaltozott. Minek számít?",
+    "valaszok": [
+      {
+        "szoveg": "Továbbra is földútnak.",
+        "magyarazat": "A csatlakozás előtt legfeljebb 50 méter szilárd burkolattal rendelkező földút is földút marad."
+      },
+      {
+        "szoveg": "Szilárd burkolatú útnak.",
+        "magyarazat": "Ehhez 50 méternél hosszabb burkolat kellene."
+      },
+      {
+        "szoveg": "Főútvonalnak.",
+        "magyarazat": "Főútvonal csak az, amit tábla jelöl."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 1. számú függelék I. sz)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-012",
+    "tema": "alapok",
+    "szoveg": "Melyik NEM gépjármű a KRESZ szerint?",
+    "valaszok": [
+      {
+        "szoveg": "A segédmotoros kerékpár.",
+        "magyarazat": "A mezőgazdasági vontató, a lassú jármű, a motoros roller és a villamos sem gépjármű."
+      },
+      {
+        "szoveg": "A motorkerékpár.",
+        "magyarazat": "A motorkerékpár gépjármű."
+      },
+      {
+        "szoveg": "Az autóbusz.",
+        "magyarazat": "Az autóbusz gépkocsi, tehát gépjármű."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 1. számú függelék II. b)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-013",
+    "tema": "alapok",
+    "szoveg": "Legfeljebb hány ülése lehet egy személygépkocsinak a vezetőével együtt?",
+    "valaszok": [
+      {
+        "szoveg": "9",
+        "magyarazat": "Kilencnél több ülésnél már autóbusz."
+      },
+      {
+        "szoveg": "5",
+        "magyarazat": "A határ ennél magasabb."
+      },
+      {
+        "szoveg": "8",
+        "magyarazat": "A vezető ülésével együtt 9 a határ."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 1. számú függelék II. d)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-014",
+    "tema": "alapok",
+    "szoveg": "Mi a különbség az össztömeg és a megengedett legnagyobb össztömeg között?",
+    "valaszok": [
+      {
+        "szoveg": "Az első a tényleges tömeg utasokkal és rakománnyal, a második a hatóság által megengedett határ.",
+        "magyarazat": "Az össztömeg nem haladhatja meg a megengedett legnagyobbat."
+      },
+      {
+        "szoveg": "A kettő ugyanaz.",
+        "magyarazat": "Az egyik mért érték, a másik határérték."
+      },
+      {
+        "szoveg": "Az első az üres autó tömege.",
+        "magyarazat": "Az üres jármű tömege a sajáttömeg."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 1. számú függelék II. u)–v)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-015",
+    "tema": "alapok",
+    "szoveg": "Melyik a könnyű pótkocsi?",
+    "valaszok": [
+      {
+        "szoveg": "Amelynek megengedett legnagyobb össztömege legfeljebb 750 kg.",
+        "magyarazat": "E fölött nehéz pótkocsi."
+      },
+      {
+        "szoveg": "Amelyik üresen legfeljebb 750 kg.",
+        "magyarazat": "A megengedett legnagyobb össztömeg számít."
+      },
+      {
+        "szoveg": "Amelynek egy tengelye van.",
+        "magyarazat": "A tengelyek száma nem döntő."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 1. számú függelék II. n)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-016",
+    "tema": "alapok",
+    "szoveg": "Vezetési órán te ülsz a volánnál, melletted az oktató. Ki számít vezetőnek?",
+    "valaszok": [
+      {
+        "szoveg": "Az oktató.",
+        "magyarazat": "A gépkocsivezetés oktatása és az azt követő gyakorlati vizsga során az oktató minősül vezetőnek."
+      },
+      {
+        "szoveg": "Te, mert te kormányzol.",
+        "magyarazat": "Az oktatásra külön szabály vonatkozik."
+      },
+      {
+        "szoveg": "Mindketten.",
+        "magyarazat": "A rendelet az oktatót nevezi meg."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 1. számú függelék III. a)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-017",
+    "tema": "alapok",
+    "szoveg": "Mitől meddig tart a lakott terület?",
+    "valaszok": [
+      {
+        "szoveg": "A „Lakott terület kezdete” táblától a „Lakott terület vége” tábláig.",
+        "magyarazat": "A táblák döntenek, nem a házak."
+      },
+      {
+        "szoveg": "Az első háztól az utolsóig.",
+        "magyarazat": "A beépítettség nem határozza meg."
+      },
+      {
+        "szoveg": "A közvilágítás végéig.",
+        "magyarazat": "A világításnak nincs köze hozzá."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 1. számú függelék III. f)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-018",
+    "tema": "alapok",
+    "szoveg": "Elsőbbséget kell adnod egy autónak. Mit nem szabad okoznod?",
+    "valaszok": [
+      {
+        "szoveg": "Azt, hogy hirtelen sebességet vagy irányt kelljen változtatnia.",
+        "magyarazat": "Az elsőbbség továbbhaladási jog. A hirtelen fékezésre kényszerítés megsérti."
+      },
+      {
+        "szoveg": "Azt, hogy láthasson téged.",
+        "magyarazat": "A látható helyzet nem sérti az elsőbbségét."
+      },
+      {
+        "szoveg": "Azt, hogy előtted haladjon át.",
+        "magyarazat": "Éppen ezt kell lehetővé tenned."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 1. számú függelék III. b)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-019",
+    "tema": "alapok",
+    "szoveg": "Babakocsit toló ember az úton: járműnek vagy gyalogosnak számít?",
+    "valaszok": [
+      {
+        "szoveg": "Gyalogosnak.",
+        "magyarazat": "A gyermekkocsi és a talicska nem jármű."
+      },
+      {
+        "szoveg": "Járművezetőnek.",
+        "magyarazat": "A gyermekkocsi nem minősül járműnek."
+      },
+      {
+        "szoveg": "Kerékpárosnak.",
+        "magyarazat": "A gyermekkocsi nem kerékpár."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 1. számú függelék II. a)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-020",
+    "tema": "alapok",
+    "szoveg": "Vezetés közben lezuhan a rakományod egy része az úttestre. Mi a kötelességed?",
+    "valaszok": [
+      {
+        "szoveg": "Elhárítod a veszélyt, addig pedig figyelmezteted a többieket.",
+        "magyarazat": "Aki a közútra veszélyes tárgyat juttat, annak a veszély elhárításáról is gondoskodnia kell."
+      },
+      {
+        "szoveg": "Továbbmész, és később bejelented.",
+        "magyarazat": "A veszélyt neked kell elhárítanod."
+      },
+      {
+        "szoveg": "Csak akkor állsz meg, ha értékes.",
+        "magyarazat": "A kötelezettség a közlekedés biztonsága miatt áll fenn."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 63. § (1)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-021",
+    "tema": "alapok",
+    "szoveg": "Sáros földútról hajtanál fel az aszfaltútra. Mit kell tenned előtte?",
+    "valaszok": [
+      {
+        "szoveg": "Eltávolítod az autóra tapadt sarat.",
+        "magyarazat": "A szilárd burkolatú utat nem szabad beszennyezni."
+      },
+      {
+        "szoveg": "Dudálsz.",
+        "magyarazat": "Hangjelzésre ez nem ad okot."
+      },
+      {
+        "szoveg": "Semmit, a sár lekopik.",
+        "magyarazat": "A felhordott sár csúszásveszélyes, ezért tilos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 63. § (2)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "alapok-022",
+    "tema": "alapok",
+    "szoveg": "Mire való a tábla alatti kiegészítő tábla?",
+    "valaszok": [
+      {
+        "szoveg": "Segít értelmezni a felette lévő táblát, például távolságot vagy időszakot ad meg.",
+        "magyarazat": "A kiegészítő tábla a felette lévő tábla jelzését pontosítja."
+      },
+      {
+        "szoveg": "Feloldja a felette lévő tábla jelzését.",
+        "magyarazat": "Pontosítja, nem törli."
+      },
+      {
+        "szoveg": "Csak tájékoztat, nem kell figyelembe venni.",
+        "magyarazat": "Meghatározhatja a tábla hatályát, ezért figyelni kell rá."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 10. § (2)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  }
+]

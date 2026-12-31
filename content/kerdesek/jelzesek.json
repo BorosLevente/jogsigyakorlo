@@ -664,5 +664,518 @@
     "jogszabalyhely": "KRESZ 9. § (3) b)",
     "ellenorizve": "2026-12-31",
     "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-027",
+    "tema": "jelzesek",
+    "szoveg": "A mögötted haladó rendőrautó kék villogóval, hangszórón megállásra szólít fel. Hol állsz meg?",
+    "kep": {
+      "helyzet": "rendor-mogotted"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Az első alkalmas helyen, az úttest jobb szélén, irányjelzéssel.",
+        "magyarazat": "A megállásnál is a megállás szabályai érvényesek: jobbra húzódsz, jelzel, és nem akadályozod a forgalmat."
+      },
+      {
+        "szoveg": "Azonnal, erős fékezéssel, a sávod közepén.",
+        "magyarazat": "Hirtelen fékezni csak akkor szabad, ha a biztonság megköveteli. A mögötted jövőket is veszélyeztetnéd."
+      },
+      {
+        "szoveg": "Sehol, az úti célodig továbbmehetsz.",
+        "magyarazat": "A felszólításra meg kell állni."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 6. § (2) a) ab); 40. § (1)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-028",
+    "tema": "jelzesek",
+    "szoveg": "Mögötted rendőrautó közeledik kék fénnyel és szirénával. Megállásra utaló kar-, tárcsa-, lámpajelzést, feliratot vagy hangos felszólítást nem látsz, hallasz. Mit teszel?",
+    "valaszok": [
+      {
+        "szoveg": "Félrehúzódsz, és ha kell, megállsz, hogy elmehessen.",
+        "magyarazat": "Ez önmagában szabad utat kérő jelzés. Ha megállásra is felszólít, meg kell állnod."
+      },
+      {
+        "szoveg": "Változatlanul haladsz, mert nem neked szól.",
+        "magyarazat": "Minden járműnek elsőbbséget kell adnia, és segítenie kell az akadálytalan továbbhaladást."
+      },
+      {
+        "szoveg": "Gyorsítasz, hogy ne tartsd fel.",
+        "magyarazat": "Félre kell húzódnod, nem versenyezned vele."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 42. § (1); 6. § (2) a)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-029",
+    "tema": "jelzesek",
+    "szoveg": "Lakott területen kívül állít meg a rendőr, és melletted járható útpadka van. Hol állsz meg?",
+    "valaszok": [
+      {
+        "szoveg": "Lehetőleg az úttesten kívül, az útpadkán.",
+        "magyarazat": "Lakott területen kívül a lehetőséghez képest az úttesten kívül kell megállni."
+      },
+      {
+        "szoveg": "Az úttesten, a felezővonal mellett.",
+        "magyarazat": "Így akadályoznád a forgalmat."
+      },
+      {
+        "szoveg": "A szembejövő sáv szélén.",
+        "magyarazat": "Megállni főszabály szerint a menetirány szerinti jobb oldalon lehet."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 40. § (4)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-030",
+    "tema": "jelzesek",
+    "szoveg": "A rendőrautóból hangszórón arra utasítanak, hogy a következő parkolóig hajts tovább, és ott állj meg. Mit teszel?",
+    "valaszok": [
+      {
+        "szoveg": "Az utasításnak megfelelően jársz el.",
+        "magyarazat": "A hangszórón adott, a követendő magatartásra vonatkozó utasítást követni kell."
+      },
+      {
+        "szoveg": "Azonnal megállsz ott, ahol vagy.",
+        "magyarazat": "Az utasítás most azt írja elő, hogy a parkolóban állj meg."
+      },
+      {
+        "szoveg": "Az első kereszteződésnél lekanyarodsz.",
+        "magyarazat": "Az utasítástól nem térhetsz el."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 6. § (2) b)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-031",
+    "tema": "jelzesek",
+    "szoveg": "Autópályán a rendőr egyértelmű jelzéssel a leállósávra irányít, és ott megállít. Megállhatsz ott?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, mert a rendőr jelzése erősebb a többi szabálynál.",
+        "magyarazat": "Az általános szabályok csak annyiban irányadók, amennyiben nem ellentétesek a rendőr jelzésével."
+      },
+      {
+        "szoveg": "Nem, a leállósávon semmilyen esetben sem lehet megállni.",
+        "magyarazat": "A tilalom alól vannak kivételek, és a rendőr jelzése megelőzi az általános szabályt."
+      },
+      {
+        "szoveg": "Csak akkor, ha elromlott az autód.",
+        "magyarazat": "A műszaki hiba is kivétel, de nem az egyetlen."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 6. § (3); 37. § (4)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-032",
+    "tema": "jelzesek",
+    "szoveg": "Éjszaka az út szélén álló rendőr piros fényű lámpát forgat körbe. Mit jelent?",
+    "valaszok": [
+      {
+        "szoveg": "Meg kell állnod.",
+        "magyarazat": "Nem kereszteződésben a piros vagy fehér fény körbeforgatása megállásra szólít fel."
+      },
+      {
+        "szoveg": "Csak veszélyre figyelmeztet, lassítva mehetsz.",
+        "magyarazat": "Ez megállító jelzés."
+      },
+      {
+        "szoveg": "Gyorsabb haladásra szólít fel.",
+        "magyarazat": "Gyorsításra más jelzés szolgál."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 6. § (2) a) aa)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-033",
+    "tema": "jelzesek",
+    "szoveg": "Az út szélén álló rendőr sípol, és rád néz. Lehet ez megállító jelzés?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, síppal is megállíthat.",
+        "magyarazat": "A síp a kar, a tárcsa és a körbeforgatott fény mellett az egyik lehetséges megállító jelzés."
+      },
+      {
+        "szoveg": "Nem, a síp csak a gyalogosoknak szól.",
+        "magyarazat": "A rendelet a járművek megállítására adott jelzések között sorolja fel."
+      },
+      {
+        "szoveg": "Nem, tárcsa nélkül nincs jelentősége.",
+        "magyarazat": "A síp tárcsa nélkül is jelzés."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 6. § (2) a) aa)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-034",
+    "tema": "jelzesek",
+    "szoveg": "Baleset helyszínén tűzoltó irányítja a forgalmat a rendőrével azonos karjelzésekkel. Követned kell?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, ugyanúgy, mint a rendőrét.",
+        "magyarazat": "A szolgálatban lévő tűzoltó, katonai forgalomszabályozó, katasztrófavédelmi és közlekedési ellenőr, vám- és pénzügyőr jelzésére is ez a szabály."
+      },
+      {
+        "szoveg": "Nem, csak a rendőr jelzése kötelező.",
+        "magyarazat": "A rendelet több más szolgálat jelzéseit is a rendőrével azonosan kezeli."
+      },
+      {
+        "szoveg": "Csak ha a lámpa nem működik.",
+        "magyarazat": "A jelzése a lámpától függetlenül irányadó."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 6. § (4)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-035",
+    "tema": "jelzesek",
+    "szoveg": "A rendőr karjára merőlegesen érkezel, előtted zebra van a kereszteződésnél. Hol állsz meg?",
+    "valaszok": [
+      {
+        "szoveg": "A zebra előtt.",
+        "magyarazat": "Rendőri irányításnál is a zebra vagy a megállás helyét jelző vonal előtt kell megállni."
+      },
+      {
+        "szoveg": "A zebrán.",
+        "magyarazat": "A zebrát szabadon kell hagyni."
+      },
+      {
+        "szoveg": "A rendőr mellett.",
+        "magyarazat": "Ezek a jelek hiányában is a kereszteződés előtt kell megállni."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 6. § (1) a)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-036",
+    "tema": "jelzesek",
+    "szoveg": "A tábla előtt „Egyéb veszély” tábla áll jelzőőrt mutató kiegészítő táblával. Mire számítasz?",
+    "valaszok": [
+      {
+        "szoveg": "Előrébb jelzőőr vagy polgárőr irányíthatja a forgalmat.",
+        "magyarazat": "A jelzőőrnek ezzel a táblával előre jeleznie kell, hogy irányítja a forgalmat."
+      },
+      {
+        "szoveg": "Rendőrségi sebességmérésre.",
+        "magyarazat": "A kiegészítő tábla a jelzőőrre utal."
+      },
+      {
+        "szoveg": "Vasúti őrházra.",
+        "magyarazat": "Nem erre utal."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 7. § (2)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-037",
+    "tema": "jelzesek",
+    "szoveg": "Rendőr ellenőrzi a járműveket. Mit tilos tenned?",
+    "valaszok": [
+      {
+        "szoveg": "Megakadályozni vagy megzavarni az ellenőrzést.",
+        "magyarazat": "A közúti ellenőrzést megakadályozni, megzavarni vagy az eredményét befolyásolni tilos, és az utasításokat követni kell."
+      },
+      {
+        "szoveg": "Elkérni a nevét.",
+        "magyarazat": "A rendelet ezt nem tiltja."
+      },
+      {
+        "szoveg": "Megkérdezni, miért állított meg.",
+        "magyarazat": "A kérdés nem akadályozza az ellenőrzést."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 3. § (1) b), (3)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-038",
+    "tema": "jelzesek",
+    "szoveg": "Az útkereszteződésben a lámpa teljesen sötét, és rendőr sincs. Mi szerint haladsz át?",
+    "valaszok": [
+      {
+        "szoveg": "A táblák, ezek hiányában a jobbkéz-szabály szerint.",
+        "magyarazat": "A táblák csak akkor nem irányadók, ha a fényjelző készülék irányítja a forgalmat."
+      },
+      {
+        "szoveg": "Aki előbb ér oda, az megy.",
+        "magyarazat": "Az érkezés sorrendje nem ad elsőbbséget."
+      },
+      {
+        "szoveg": "A kereszteződésbe tilos behajtani.",
+        "magyarazat": "Az általános szabályok szerint át lehet haladni."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 9. § (9); 12. § (1)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-039",
+    "tema": "jelzesek",
+    "szoveg": "A lámpa alatt „Kötelező haladási irány” tábla van. Kire vonatkozik?",
+    "valaszok": [
+      {
+        "szoveg": "Azokra a járművekre, amelyekre az a lámpa is.",
+        "magyarazat": "A fényjelző készülékkel együtt elhelyezett haladási irány tábla ugyanazokra vonatkozik, mint a lámpa."
+      },
+      {
+        "szoveg": "Csak a buszokra.",
+        "magyarazat": "Ilyen szűkítést kiegészítő tábla adhat."
+      },
+      {
+        "szoveg": "Minden sávra, függetlenül a lámpától.",
+        "magyarazat": "Külön sávlámpánál csak az adott sávra vonatkozik."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 10. § (5)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-040",
+    "tema": "jelzesek",
+    "szoveg": "Az úton kétlámpás készülék van: felül piros, alul sárga. A sárga folyamatosan világít. Mire való, és mit teszel?",
+    "valaszok": [
+      {
+        "szoveg": "Villamos vagy megkülönböztetett jármű átengedésére való. Megállsz, ha biztonságosan tudsz.",
+        "magyarazat": "Az ilyen készülék villogó sárga, folyamatos sárga, majd piros jelzést ad."
+      },
+      {
+        "szoveg": "Csak a gyalogosoknak szól, továbbmész.",
+        "magyarazat": "A fényjelzéssel szemben közlekedő járművekre vonatkozik."
+      },
+      {
+        "szoveg": "Hibás a lámpa, mert nincs zöldje.",
+        "magyarazat": "Ezen a típuson nincs zöld lámpa."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 9. § (1) c), (4) c)–d)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-041",
+    "tema": "jelzesek",
+    "szoveg": "Egyetlen sárga lámpa villog az út mellett. Mit jelent?",
+    "valaszok": [
+      {
+        "szoveg": "Veszélyes hely, fokozott óvatossággal haladhatsz tovább.",
+        "magyarazat": "A villogó sárga a veszélyes helyre hívja fel a figyelmet."
+      },
+      {
+        "szoveg": "Meg kell állni, amíg villog.",
+        "magyarazat": "A folyamatos sárga kötelez megállásra, a villogó nem."
+      },
+      {
+        "szoveg": "Szabad az út, nem kell figyelned.",
+        "magyarazat": "Fokozott óvatosság szükséges."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 9. § (4) f)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-042",
+    "tema": "jelzesek",
+    "szoveg": "A kereszteződésben nincs külön gyalogoslámpa. Mi szerint megy át a gyalogos?",
+    "valaszok": [
+      {
+        "szoveg": "A járművek lámpája szerint.",
+        "magyarazat": "Külön gyalogoslámpa hiányában a háromlámpás készülék jelzései a gyalogosokra is irányadók."
+      },
+      {
+        "szoveg": "Bármikor átmehet.",
+        "magyarazat": "A járműlámpa rá is érvényes."
+      },
+      {
+        "szoveg": "Csak rendőr jelenlétében mehet át.",
+        "magyarazat": "Ilyen feltétel nincs."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 8. § (4)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-043",
+    "tema": "jelzesek",
+    "szoveg": "A gyalogoslámpán a gyalogos mellett kerékpár is látszik. Kire vonatkozik?",
+    "valaszok": [
+      {
+        "szoveg": "Az úttestet keresztező kerékpárúton haladó kerékpárosra is.",
+        "magyarazat": "Ugyanúgy kell követnie, mint a gyalogosnak."
+      },
+      {
+        "szoveg": "Csak a kerékpárját toló emberre.",
+        "magyarazat": "A kerékpárúton hajtó kerékpárosra is vonatkozik."
+      },
+      {
+        "szoveg": "A melletted haladó összes járműre.",
+        "magyarazat": "Az úttesten haladó járművekre nem ez a lámpa vonatkozik."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 8. § (3)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-044",
+    "tema": "jelzesek",
+    "szoveg": "A lámpádon zöld, jobbra mutató nyíl világít, más zöld nincs. Merre mehetsz?",
+    "valaszok": [
+      {
+        "szoveg": "Csak jobbra.",
+        "magyarazat": "A nyíl alakú zöld csak a jelzett irányban ad szabad utat."
+      },
+      {
+        "szoveg": "Jobbra és egyenesen.",
+        "magyarazat": "Egyenesen a felfelé mutató nyíl vagy a kör alakú zöld engedné."
+      },
+      {
+        "szoveg": "Bármerre.",
+        "magyarazat": "Ezt a kör alakú zöld jelentené."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 9. § (4) b)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-045",
+    "tema": "jelzesek",
+    "szoveg": "Egy bejáratnál fekete-fehér sorompó áll. Mit jelent?",
+    "valaszok": [
+      {
+        "szoveg": "A lezárt területre engedély nélkül tilos behajtani.",
+        "magyarazat": "A fekete-fehér sorompó nem vasúti sorompó, hanem lezárást jelez."
+      },
+      {
+        "szoveg": "Vasúti átjáró következik.",
+        "magyarazat": "A vasúti sorompó rúdján piros fényvisszaverő vagy lámpa van."
+      },
+      {
+        "szoveg": "Csak teherautók nem hajthatnak be.",
+        "magyarazat": "A tilalom minden járműre vonatkozik."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 20. § (4)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-046",
+    "tema": "jelzesek",
+    "szoveg": "Mit jelez ez a berendezés az úttesten?",
+    "kep": {
+      "tabla": "utelzaras"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Az úttest vagy egy részének lezárását.",
+        "magyarazat": "A piros-fehér korláton kívül sávozott tábla, terelőfűzér vagy terelőbója is jelezheti."
+      },
+      {
+        "szoveg": "Vasúti átjárót.",
+        "magyarazat": "Annak más jelzései vannak."
+      },
+      {
+        "szoveg": "Kijelölt rakodóhelyet.",
+        "magyarazat": "A rakodóhelyet kiegészítő tábla jelöli."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 20. § (3)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "jelzesek-047",
+    "tema": "jelzesek",
+    "szoveg": "Lámpás kereszteződések előtt ezt látod. Mit jelent?",
+    "kep": {
+      "tabla": "ajanlott-sebesseg"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Ezzel a sebességgel célszerű menned, hogy egyenletesen haladhass.",
+        "magyarazat": "Ajánlott érték. A sebességhatárt ettől még be kell tartani."
+      },
+      {
+        "szoveg": "Legalább ennyivel kötelező menned.",
+        "magyarazat": "A legkisebb sebességet kék, kerek tábla írja elő."
+      },
+      {
+        "szoveg": "Ennyivel mindig szabad menned.",
+        "magyarazat": "A táblák és az általános határ továbbra is érvényesek."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 20. § (5)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
   }
 ]

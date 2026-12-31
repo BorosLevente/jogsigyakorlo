@@ -45,7 +45,9 @@ export function LeckeOldal() {
       <p><Link to="/leckek">← Leckék</Link> <span className="halvany">· {temaCim(lecke.tema)}</span></p>
       <h1>{lecke.cim}</h1>
       <div className="kartya lecke" dangerouslySetInnerHTML={{ __html: html }} />
-      <p className="halvany">Jogszabályhely: {lecke.jogszabalyhely}. Ellenőrizve: {lecke.ellenorizve}</p>
+      <p className="halvany">
+        {lecke.ellenorizve ? `Jogszabályhely: ${lecke.jogszabalyhely}. Ellenőrizve: ${lecke.ellenorizve}` : `Forrás: ${lecke.jogszabalyhely}. Általános szakmai ismeret, nem jogszabály: az autósiskolai tananyaggal vesd össze.`}
+      </p>
       <div className="gombsor">
         <button className={kesz ? 'gomb kesz' : 'gomb'} aria-pressed={kesz} onClick={() => haladasTar.modosit((x) => leckeJeloles(x, lecke.id, !kesz, Date.now()))}>
           {kesz ? '✓ Megtanultam (visszavonás)' : 'Megtanultam'}

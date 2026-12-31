@@ -496,5 +496,197 @@
     "jogszabalyhely": "KRESZ 21. § (7); 43. § (1)",
     "ellenorizve": "2026-12-30",
     "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-021",
+    "tema": "gyalogos",
+    "szoveg": "Az úton nincs járda, leállósáv, útpadka és kerékpárút sem. Hol mehet a gyalogos?",
+    "valaszok": [
+      {
+        "szoveg": "Az úttesten, a szélén.",
+        "magyarazat": "Ezért ilyen helyen gyalogosokra kell számítanod."
+      },
+      {
+        "szoveg": "Sehol, ott tilos gyalogolni.",
+        "magyarazat": "A rendelet megengedi az úttesten."
+      },
+      {
+        "szoveg": "Az úttest közepén.",
+        "magyarazat": "Az úttest szélén, egysorban kell mennie."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 21. § (1)–(2)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-022",
+    "tema": "gyalogos",
+    "szoveg": "A gyalogos telefonját nézve hirtelen lelép eléd. Szabályos a viselkedése?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, váratlanul nem léphet az úttestre.",
+        "magyarazat": "Neked ettől még a tőled telhető módon el kell kerülnöd a balesetet."
+      },
+      {
+        "szoveg": "Igen, a gyalogosnak mindig elsőbbsége van.",
+        "magyarazat": "Csak a rendeletben meghatározott helyzetekben van."
+      },
+      {
+        "szoveg": "Igen, ha dudálsz neki.",
+        "magyarazat": "A dudálás nem változtat a szabályon."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 21. § (6)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-023",
+    "tema": "gyalogos",
+    "szoveg": "A járda szélén fekete-fehér lánckorlát van. Mit jelez a gyalogosnak?",
+    "valaszok": [
+      {
+        "szoveg": "Ott tilos az úttestre lépnie.",
+        "magyarazat": "Ennek ellenére számíts szabálytalan gyalogosra is."
+      },
+      {
+        "szoveg": "Ott kell átmennie.",
+        "magyarazat": "A korlát éppen tiltja."
+      },
+      {
+        "szoveg": "Ott várhatja a buszt.",
+        "magyarazat": "A korlát nem megállót jelez."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 20. § (1)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-024",
+    "tema": "gyalogos",
+    "szoveg": "Főútvonalon felügyelet nélküli, 5 éves gyermeket látsz a járdán. Mi a szabály, és mit teszel?",
+    "valaszok": [
+      {
+        "szoveg": "Ennyi idősen ott felügyelet kell. Lassítasz, és számítasz rá, hogy lelép.",
+        "magyarazat": "6 éven aluli gyermeket főútvonalon felügyelet nélkül hagyni tilos."
+      },
+      {
+        "szoveg": "Semmi, mert a járdán van.",
+        "magyarazat": "A gyermek mozgása kiszámíthatatlan."
+      },
+      {
+        "szoveg": "Hosszan dudálsz.",
+        "magyarazat": "A gyermek megijedhet. Lassítani kell."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 21. § (11)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-025",
+    "tema": "gyalogos",
+    "szoveg": "A gyalog- és kerékpárúton ki viseljen gondot a másikra?",
+    "valaszok": [
+      {
+        "szoveg": "A gyalogos és a kerékpáros is.",
+        "magyarazat": "Egyik sem akadályozhatja és nem veszélyeztetheti a másikat."
+      },
+      {
+        "szoveg": "Csak a gyalogos.",
+        "magyarazat": "A kerékpárosra is érvényes."
+      },
+      {
+        "szoveg": "Csak a kerékpáros.",
+        "magyarazat": "A gyalogosra is érvényes."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 21. § (13)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-026",
+    "tema": "gyalogos",
+    "szoveg": "Zárt gyalogoscsoport vonul előtted az úttest jobb szélén. Szabályos ez?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, a zárt csoport a menetirány szerinti jobb szélen haladhat.",
+        "magyarazat": "Előzéskor tarts nagy oldaltávolságot. Gyermekcsoport csak akkor mehet az úttesten, ha nincs járható járda, leállósáv, útpadka vagy kerékpárút."
+      },
+      {
+        "szoveg": "Nem, csak a járdán mehetnek.",
+        "magyarazat": "A zárt csoport az úttesten is haladhat."
+      },
+      {
+        "szoveg": "Nem, a bal szélen kellene menniük.",
+        "magyarazat": "Csoportra a jobb szél az előírás."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 22. § (1), (4)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-027",
+    "tema": "gyalogos",
+    "szoveg": "Lakó-pihenő övezeten át rövidítenél. Szabad személygépkocsival?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, csak az ott lakók és a hozzájuk látogatók hajthatnak be.",
+        "magyarazat": "A behajtók köre a rendeletben fel van sorolva, az átmenő forgalom nincs köztük."
+      },
+      {
+        "szoveg": "Igen, 20 km/óra alatt.",
+        "magyarazat": "Ez a sebességhatár a jogosan behajtókra vonatkozik."
+      },
+      {
+        "szoveg": "Igen, ha nincs gyalogos.",
+        "magyarazat": "A behajtás feltétele nem ez."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 39/A. § (1)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "gyalogos-028",
+    "tema": "gyalogos",
+    "szoveg": "Az úttest szélén tehéncsordát hajtanak. Mit teszel?",
+    "valaszok": [
+      {
+        "szoveg": "Lassítasz, ha kell, megállsz, és nagy távolsággal, óvatosan haladsz el.",
+        "magyarazat": "Az állatokat az úttest szélén lehet hajtani, a viselkedésük kiszámíthatatlan."
+      },
+      {
+        "szoveg": "Dudálsz, hogy félreálljanak.",
+        "magyarazat": "A hang megijesztheti őket."
+      },
+      {
+        "szoveg": "Gyorsan elhaladsz mellettük.",
+        "magyarazat": "A hirtelen mozgás veszélyes."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 62. § (1); 32. § (4)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
   }
 ]

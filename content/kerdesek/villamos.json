@@ -1,0 +1,374 @@
+[
+  {
+    "id": "villamos-001",
+    "tema": "villamos",
+    "szoveg": "Ráhajthatsz autóval a villamossínekre?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, ha jól látod a közeledő villamost, és nem zavarod a forgalmát.",
+        "magyarazat": "Ez akkor igaz, ha más szabály vagy burkolati jel nem tiltja."
+      },
+      {
+        "szoveg": "Soha.",
+        "magyarazat": "A rendelet feltételekkel megengedi."
+      },
+      {
+        "szoveg": "Igen, a villamos majd megvár.",
+        "magyarazat": "A villamosforgalmat nem zavarhatod."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 38. § (1)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "villamos-002",
+    "tema": "villamos",
+    "szoveg": "Az úttest közepén két villamosvágány van, a sávok nincsenek felfestve. Ráhajthatsz a szemből jövő villamosok vágányára?",
+    "kep": {
+      "helyzet": "sinek-szembe"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Nem, csak kanyarodáskor vagy megforduláskor.",
+        "magyarazat": "Az ellentétes irányú vágányra ezeken kívül nem szabad ráhajtani."
+      },
+      {
+        "szoveg": "Igen, előzéshez bármikor.",
+        "magyarazat": "Az előzés nem tartozik a kivételek közé."
+      },
+      {
+        "szoveg": "Igen, ha 30 km/óra alatt mész.",
+        "magyarazat": "Sebességtől függetlenül tilos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 38. § (2)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "villamos-003",
+    "tema": "villamos",
+    "szoveg": "Az út közepén villamosvágányok vannak, mellettük két felfestett sáv megy az irányodba. Haladhatsz a síneken?",
+    "valaszok": [
+      {
+        "szoveg": "Nem, ha burkolati jel nem vezet rá.",
+        "magyarazat": "Felfestett sávoknál, párhuzamos közlekedésre alkalmas úton a villamospályára nem szabad ráhajtani, csak kanyarodáskor és megforduláskor."
+      },
+      {
+        "szoveg": "Igen, ha a sávokban dugó van.",
+        "magyarazat": "A torlódás nem ad kivételt."
+      },
+      {
+        "szoveg": "Igen, legfeljebb 100 méteren.",
+        "magyarazat": "Ilyen távolsági szabály nincs."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 38. § (2)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "villamos-004",
+    "tema": "villamos",
+    "szoveg": "A terelővonal a villamossínekre vezeti az autókat. Ráhajthatsz?",
+    "valaszok": [
+      {
+        "szoveg": "Igen, de a villamost nem zavarhatod.",
+        "magyarazat": "Ha a burkolati jel oda vezet, a ráhajtás tilalma nem érvényes, és ezt a részt sávként kell figyelembe venni."
+      },
+      {
+        "szoveg": "Nem, a sínekre soha nem szabad.",
+        "magyarazat": "Burkolati jel esetén kivétel van."
+      },
+      {
+        "szoveg": "Igen, és elsőbbséged van a villamossal szemben.",
+        "magyarazat": "A villamosforgalmat nem zavarhatod."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 38. § (6)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "villamos-005",
+    "tema": "villamos",
+    "szoveg": "Forgalmi sávnak számít az úttestnek a villamospálya által elfoglalt része?",
+    "valaszok": [
+      {
+        "szoveg": "Főszabály szerint nem.",
+        "magyarazat": "Akkor számít, ha burkolati jel vezeti oda a járműveket."
+      },
+      {
+        "szoveg": "Igen, mindig.",
+        "magyarazat": "A párhuzamos közlekedésnél nem minősül sávnak."
+      },
+      {
+        "szoveg": "Csak éjszaka.",
+        "magyarazat": "A napszak nem számít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 38. § (5)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "villamos-006",
+    "tema": "villamos",
+    "szoveg": "Egyenesen haladsz a kereszteződésben, a veled azonos irányból érkező villamos elkanyarodna előtted. Kinek van elsőbbsége?",
+    "valaszok": [
+      {
+        "szoveg": "Neked.",
+        "magyarazat": "Az egyenesen haladó járműnek a vele azonos irányból érkező, bekanyarodó villamossal szemben is elsőbbsége van."
+      },
+      {
+        "szoveg": "A villamosnak, mert mindig neki van.",
+        "magyarazat": "A villamosnak nincs mindig elsőbbsége."
+      },
+      {
+        "szoveg": "Aki előbb jelez.",
+        "magyarazat": "A jelzés nem ad elsőbbséget."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 38. § (4)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "villamos-007",
+    "tema": "villamos",
+    "szoveg": "Egyenesen haladsz, a villamos kereszteződésen kívül, a pályája mentén az utadba kanyarodik. Mi a főszabály?",
+    "valaszok": [
+      {
+        "szoveg": "Az irányt változtató villamosnak kell elsőbbséget adnia neked.",
+        "magyarazat": "Az irányváltoztatás szabálya a villamosra is érvényes."
+      },
+      {
+        "szoveg": "Mindig neked kell megállnod.",
+        "magyarazat": "Az irányváltoztatás szabálya szerint nem."
+      },
+      {
+        "szoveg": "Kézjelekkel egyeztek meg.",
+        "magyarazat": "A szabály egyértelmű."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 38. § (3); 29. § (1)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "villamos-008",
+    "tema": "villamos",
+    "szoveg": "Zárt pályáról az úttestre hajt a villamos, és keresztezi az utadat. Kinek van elsőbbsége?",
+    "valaszok": [
+      {
+        "szoveg": "A villamosnak.",
+        "magyarazat": "Kivétel a vele azonos irányban vagy szemben haladó, irányt nem változtató jármű."
+      },
+      {
+        "szoveg": "Neked, mert te az úttesten vagy.",
+        "magyarazat": "A zárt pályáról ráhajtó villamosra külön szabály van."
+      },
+      {
+        "szoveg": "Aki jobbról jön.",
+        "magyarazat": "Itt nem a jobbkéz-szabály dönt."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 24. § (1)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "villamos-009",
+    "tema": "villamos",
+    "szoveg": "Egyenrangú kereszteződésben balról villamos jön. Kinek van elsőbbsége?",
+    "kep": {
+      "helyzet": "villamos-balrol"
+    },
+    "valaszok": [
+      {
+        "szoveg": "A villamosnak.",
+        "magyarazat": "Egyenrangú utaknál a balról érkező villamosnak is elsőbbséget kell adni."
+      },
+      {
+        "szoveg": "Neked, mert balról jön.",
+        "magyarazat": "Ez más járműnél lenne így."
+      },
+      {
+        "szoveg": "Aki gyorsabb.",
+        "magyarazat": "A sebesség nem számít."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 28. § (1) b)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "villamos-010",
+    "tema": "villamos",
+    "szoveg": "Villamos áll a megállóban, az utasok az úttestre szállnak le. Mikor mehetsz tovább?",
+    "kep": {
+      "tabla": "villamosmegallo"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Ha a villamos elindult.",
+        "magyarazat": "Meg kell állnod a megállóhely előtt, és csak a villamos elindulása után mehetsz."
+      },
+      {
+        "szoveg": "Ha már nem látsz leszálló utast.",
+        "magyarazat": "A villamos elindulását kell megvárnod."
+      },
+      {
+        "szoveg": "Lépésben azonnal.",
+        "magyarazat": "A megállás kötelező."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 35. § (2)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "villamos-011",
+    "tema": "villamos",
+    "szoveg": "A villamos előtted közeledik egy megállóhoz, ahol az utasok az úttestre szállnak le. Megelőzheted közvetlenül a megálló előtt?",
+    "valaszok": [
+      {
+        "szoveg": "Nem.",
+        "magyarazat": "Ott a villamost előzni tilos."
+      },
+      {
+        "szoveg": "Igen, jobbról.",
+        "magyarazat": "A villamost általában jobbról kell előzni, de itt tilos."
+      },
+      {
+        "szoveg": "Igen, balról.",
+        "magyarazat": "A megálló előtt balról sem szabad."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 34. § (8) b)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "villamos-012",
+    "tema": "villamos",
+    "szoveg": "Mire figyelmeztet ez a tábla?",
+    "kep": {
+      "tabla": "villamos-veszely"
+    },
+    "valaszok": [
+      {
+        "szoveg": "Az utat villamospálya keresztezi.",
+        "magyarazat": "A villamos ott oldalról is érkezhet."
+      },
+      {
+        "szoveg": "Villamosmegálló van előtted.",
+        "magyarazat": "A megállót kék tábla jelzi."
+      },
+      {
+        "szoveg": "Villamospótló busz jár.",
+        "magyarazat": "Erre nem ez a tábla utal."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 16. § (1) y)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "villamos-013",
+    "tema": "villamos",
+    "szoveg": "Megállhatsz a villamosmegálló járdaszigete és a közelebbi járda között?",
+    "valaszok": [
+      {
+        "szoveg": "Nem.",
+        "magyarazat": "Ezen az úttestrészen tilos megállni."
+      },
+      {
+        "szoveg": "Igen, 5 percig.",
+        "magyarazat": "Megállni sem szabad."
+      },
+      {
+        "szoveg": "Igen, ha maradsz az autóban.",
+        "magyarazat": "A megállás ettől függetlenül tilos."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 40. § (5) g), j)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "villamos-014",
+    "tema": "villamos",
+    "szoveg": "A villamos fehér fénypontokat mutató külön lámpát kap. Kire vonatkozik?",
+    "valaszok": [
+      {
+        "szoveg": "Csak a villamosra.",
+        "magyarazat": "Autóval a szokásos lámpát kell követned."
+      },
+      {
+        "szoveg": "Minden járműre.",
+        "magyarazat": "A villamosforgalom külön jelzője."
+      },
+      {
+        "szoveg": "A gyalogosokra.",
+        "magyarazat": "A gyalogosoknak más lámpa van."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KRESZ 53. § (2)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  },
+  {
+    "id": "villamos-015",
+    "tema": "villamos",
+    "szoveg": "Balra kanyarodáshoz a sínekre kellene besorolnod, de mögötted villamos jön. Mit teszel?",
+    "valaszok": [
+      {
+        "szoveg": "Szabadon hagyod a villamos elhaladásához szükséges helyet.",
+        "magyarazat": "Ha a besorolás zavarná a villamost, a helyét szabadon kell hagyni."
+      },
+      {
+        "szoveg": "Besorolsz a sínekre, és ott vársz.",
+        "magyarazat": "Ezzel zavarnád a villamost."
+      },
+      {
+        "szoveg": "Jobbra sorolsz, és onnan fordulsz balra.",
+        "magyarazat": "A besorolás iránya nem változik, csak a villamos helyét kell szabadon hagyni."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KRESZ 31. § (2)",
+    "ellenorizve": "2026-12-31",
+    "statusz": "ellenőrzött"
+  }
+]

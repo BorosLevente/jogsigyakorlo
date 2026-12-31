@@ -598,5 +598,533 @@
     "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek",
     "ellenorizve": null,
     "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-026",
+    "tema": "muszaki",
+    "szoveg": "Mit csinál a kipörgésgátló (ASR)?",
+    "valaszok": [
+      {
+        "szoveg": "Megakadályozza, hogy a hajtott kerekek gyorsításkor kipörögjenek.",
+        "magyarazat": "Fékezéssel vagy a motor nyomatékának csökkentésével avatkozik be."
+      },
+      {
+        "szoveg": "Fékezéskor akadályozza meg a kerekek blokkolását.",
+        "magyarazat": "Ez a blokkolásgátló (ABS) feladata."
+      },
+      {
+        "szoveg": "Tartja a beállított sebességet.",
+        "magyarazat": "Ez a tempomat."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – korszerű vezetést támogató rendszerek",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-027",
+    "tema": "muszaki",
+    "szoveg": "Mire való az elektronikus menetstabilizáló (ESP)?",
+    "valaszok": [
+      {
+        "szoveg": "Megcsúszáskor kerekenkénti fékezéssel segít irányban tartani az autót.",
+        "magyarazat": "A fizika határait nem tudja átlépni, ezért a sebességet így is meg kell választanod."
+      },
+      {
+        "szoveg": "Kiegyenlíti a gumik nyomását.",
+        "magyarazat": "A nyomást más rendszer figyeli."
+      },
+      {
+        "szoveg": "Automatikusan sávot vált.",
+        "magyarazat": "Nem ez a feladata."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – korszerű vezetést támogató rendszerek",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-028",
+    "tema": "muszaki",
+    "szoveg": "Miben több az adaptív tempomat (ACC) az egyszerű tempomatnál?",
+    "valaszok": [
+      {
+        "szoveg": "A követési távolságot is tartja az előtted haladóhoz.",
+        "magyarazat": "A vezetés felelőssége ettől még a tiéd."
+      },
+      {
+        "szoveg": "Kormányoz helyetted.",
+        "magyarazat": "Az ACC a sebességet és a távolságot szabályozza."
+      },
+      {
+        "szoveg": "Jeges úton is biztonságos.",
+        "magyarazat": "Csúszós úton a tempomat használata veszélyes."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – korszerű vezetést támogató rendszerek",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-029",
+    "tema": "muszaki",
+    "szoveg": "Hogyan fékezel vészhelyzetben ABS-es autóval?",
+    "valaszok": [
+      {
+        "szoveg": "Erősen, folyamatosan nyomod a féket, és közben kormányzol.",
+        "magyarazat": "A pedál remeghet, ez a rendszer működésének jele."
+      },
+      {
+        "szoveg": "Pumpálod a pedált.",
+        "magyarazat": "Ezt az ABS végzi el, a pumpálás csökkenti a fékhatást."
+      },
+      {
+        "szoveg": "A pedál remegésekor azonnal felengeded.",
+        "magyarazat": "A remegés normális."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – korszerű vezetést támogató rendszerek",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-030",
+    "tema": "muszaki",
+    "szoveg": "Menet közben kigyullad a töltésjelző lámpa. Mit jelent?",
+    "valaszok": [
+      {
+        "szoveg": "Nem töltődik az akkumulátor.",
+        "magyarazat": "Lehet generátor- vagy szíjhiba. Az akkumulátor lemerülhet, keress szervizt."
+      },
+      {
+        "szoveg": "Tele van az akkumulátor.",
+        "magyarazat": "A lámpa hibát jelez."
+      },
+      {
+        "szoveg": "Kevés az üzemanyag.",
+        "magyarazat": "Annak más jelzője van."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – a villamos berendezések",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-031",
+    "tema": "muszaki",
+    "szoveg": "Mi a generátor feladata?",
+    "valaszok": [
+      {
+        "szoveg": "Járó motornál áramot termel, és tölti az akkumulátort.",
+        "magyarazat": "Induláskor az akkumulátor adja az áramot."
+      },
+      {
+        "szoveg": "Elindítja a motort.",
+        "magyarazat": "Ez az indítómotor feladata."
+      },
+      {
+        "szoveg": "Hűti a motort.",
+        "magyarazat": "Azt a hűtőrendszer végzi."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – a villamos berendezések",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-032",
+    "tema": "muszaki",
+    "szoveg": "Magasra emelkedik a hűtőfolyadék hőfoka. Mit teszel?",
+    "valaszok": [
+      {
+        "szoveg": "Biztonságos helyen megállsz, leállítod a motort, és hagyod lehűlni.",
+        "magyarazat": "A forró rendszert kinyitni égésveszélyes."
+      },
+      {
+        "szoveg": "Azonnal lecsavarod a hűtő kupakját.",
+        "magyarazat": "Forró folyadék és gőz csaphat ki."
+      },
+      {
+        "szoveg": "Gyorsítasz, hogy hűtse a szél.",
+        "magyarazat": "A túlterhelt motor tönkremehet."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – a gépkocsi felépítése, a motorok",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-033",
+    "tema": "muszaki",
+    "szoveg": "Mi a motorolaj fő feladata?",
+    "valaszok": [
+      {
+        "szoveg": "Keni a mozgó alkatrészeket, csökkenti a súrlódást és a kopást.",
+        "magyarazat": "Hűt és tisztít is."
+      },
+      {
+        "szoveg": "Üzemanyagként elég.",
+        "magyarazat": "Az olaj nem üzemanyag."
+      },
+      {
+        "szoveg": "Mossa a szélvédőt.",
+        "magyarazat": "Arra ablakmosó folyadék van."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – a gépkocsi felépítése, a motorok",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-034",
+    "tema": "muszaki",
+    "szoveg": "Hogyan ellenőrzöd a motorolaj szintjét nívópálcával?",
+    "valaszok": [
+      {
+        "szoveg": "Vízszintes helyen, álló motornál. A szintnek a két jel között kell lennie.",
+        "magyarazat": "A gyártó előírása megadja, mennyi idővel a leállítás után mérj."
+      },
+      {
+        "szoveg": "Járó motornál, lejtőn.",
+        "magyarazat": "Így hibás értéket kapsz."
+      },
+      {
+        "szoveg": "A maximum jel fölé kell tölteni.",
+        "magyarazat": "A túltöltés is károsíthatja a motort."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – a gépkocsi felépítése, a motorok",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-035",
+    "tema": "muszaki",
+    "szoveg": "Mi a katalizátor feladata?",
+    "valaszok": [
+      {
+        "szoveg": "Csökkenti a kipufogógáz káros anyagait.",
+        "magyarazat": "Csak üzemi hőmérsékleten működik jól."
+      },
+      {
+        "szoveg": "Növeli a motor teljesítményét.",
+        "magyarazat": "Nem ez a célja."
+      },
+      {
+        "szoveg": "Hangosabbá teszi a kipufogót.",
+        "magyarazat": "Nem ez a célja."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – a gépkocsi felépítése, a motorok",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-036",
+    "tema": "muszaki",
+    "szoveg": "Miben különbözik a dízelmotor a benzinestől?",
+    "valaszok": [
+      {
+        "szoveg": "A dízelben a sűrítéstől felforrósodott levegő gyújtja meg az üzemanyagot, a benzinesben szikra.",
+        "magyarazat": "Ezért a dízelmotornak nincs gyújtógyertyája, izzítógyertyája lehet."
+      },
+      {
+        "szoveg": "A dízelnek nem kell olaj.",
+        "magyarazat": "Minden belső égésű motort kenni kell."
+      },
+      {
+        "szoveg": "A benzines motor nem szennyez.",
+        "magyarazat": "Mindkettő bocsát ki káros anyagot."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – a gépkocsi felépítése, a motorok",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-037",
+    "tema": "muszaki",
+    "szoveg": "Mire való a tengelykapcsoló (kuplung)?",
+    "valaszok": [
+      {
+        "szoveg": "Összeköti és szétválasztja a motort és a sebességváltót.",
+        "magyarazat": "Induláskor és váltáskor van rá szükség."
+      },
+      {
+        "szoveg": "Lassítja az autót.",
+        "magyarazat": "Ez a fék feladata."
+      },
+      {
+        "szoveg": "Kormányzáskor segít.",
+        "magyarazat": "Azt a szervokormány teszi."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – az erőátviteli berendezések",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-038",
+    "tema": "muszaki",
+    "szoveg": "Mit jelent automata váltónál a „P” állás?",
+    "valaszok": [
+      {
+        "szoveg": "Parkolás: a váltó rögzíti a hajtást, a rögzítőféket is húzd be.",
+        "magyarazat": "Csak teljesen álló autónál kapcsold."
+      },
+      {
+        "szoveg": "Teljesítmény üzemmód gyors haladáshoz.",
+        "magyarazat": "A P a parkolásé."
+      },
+      {
+        "szoveg": "Hátramenet.",
+        "magyarazat": "Azt az R jelöli."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – az erőátviteli berendezések",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-039",
+    "tema": "muszaki",
+    "szoveg": "Mikor méred a guminyomást?",
+    "valaszok": [
+      {
+        "szoveg": "Hideg abroncsnál, legalább havonta és hosszú út előtt.",
+        "magyarazat": "Menet közben a gumi felmelegszik, és nő benne a nyomás."
+      },
+      {
+        "szoveg": "Autópályázás után azonnal.",
+        "magyarazat": "A meleg gumi magasabb értéket mutat."
+      },
+      {
+        "szoveg": "Csak gumicserekor.",
+        "magyarazat": "Közben is veszít a nyomásából."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – a futómű",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-040",
+    "tema": "muszaki",
+    "szoveg": "Mit okoz a túl alacsony guminyomás?",
+    "valaszok": [
+      {
+        "szoveg": "Rosszabb úttartást, nagyobb fogyasztást, és túlmelegedő gumit.",
+        "magyarazat": "Az abroncs a két szélén jobban kopik."
+      },
+      {
+        "szoveg": "Rövidebb féktávolságot minden úton.",
+        "magyarazat": "Az úttartás és a fékezés is romolhat."
+      },
+      {
+        "szoveg": "Semmit.",
+        "magyarazat": "Balesetveszélyes lehet."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – a futómű",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-041",
+    "tema": "muszaki",
+    "szoveg": "A gumi a közepén kopott el jobban, mint a szélein. Mi a valószínű ok?",
+    "valaszok": [
+      {
+        "szoveg": "Túl nagy nyomással használták.",
+        "magyarazat": "Ilyenkor a középső rész érintkezik jobban az úttal."
+      },
+      {
+        "szoveg": "Túl alacsony nyomással használták.",
+        "magyarazat": "Akkor a két széle kopik jobban."
+      },
+      {
+        "szoveg": "Túl sokat állt az autó.",
+        "magyarazat": "Ez nem okoz ilyen kopást."
+      }
+    ],
+    "helyes": 0,
+    "pont": 3,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – a futómű",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-042",
+    "tema": "muszaki",
+    "szoveg": "Mire figyelj szükségpótkerékkel?",
+    "valaszok": [
+      {
+        "szoveg": "A rajta feltüntetett sebességhatárt betartod, és mielőbb megjavíttatod a rendeset.",
+        "magyarazat": "Csak ideiglenes megoldás, az úttartás romlik."
+      },
+      {
+        "szoveg": "Semmire, ugyanolyan, mint a többi.",
+        "magyarazat": "Keskenyebb és gyengébb."
+      },
+      {
+        "szoveg": "Csak esőben használhatod.",
+        "magyarazat": "Nem az időjárás a feltétel."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – a futómű",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-043",
+    "tema": "muszaki",
+    "szoveg": "Kigyullad a piros fékhibajelző lámpa, pedig a rögzítőfék ki van engedve. Mit jelenthet?",
+    "valaszok": [
+      {
+        "szoveg": "Kevés a fékfolyadék, vagy hibás a fékrendszer. Megállsz.",
+        "magyarazat": "Fékhibával nem szabad továbbmenni."
+      },
+      {
+        "szoveg": "Kopott az ablaktörlő.",
+        "magyarazat": "A piros fékjelzés a fékrendszerre utal."
+      },
+      {
+        "szoveg": "Be kell melegíteni a féket.",
+        "magyarazat": "A figyelmeztetés hibát jelez."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – a fékberendezések",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-044",
+    "tema": "muszaki",
+    "szoveg": "Puhának, rugózónak érzed a fékpedált. Mi lehet az ok?",
+    "valaszok": [
+      {
+        "szoveg": "Levegő vagy szivárgás a hidraulikus fékrendszerben.",
+        "magyarazat": "Azonnal ellenőriztetni kell."
+      },
+      {
+        "szoveg": "Tele van a tank.",
+        "magyarazat": "Nincs hatása a pedálra."
+      },
+      {
+        "szoveg": "Hideg az idő.",
+        "magyarazat": "A rugózó pedál hibára utal."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – a fékberendezések",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-045",
+    "tema": "muszaki",
+    "szoveg": "Leáll a motor gurulás közben. Mi történik a szervokormánnyal?",
+    "valaszok": [
+      {
+        "szoveg": "Megszűnik a rásegítés, de nagyobb erővel még kormányozhatsz.",
+        "magyarazat": "A fékrásegítő hatása is gyorsan elfogy."
+      },
+      {
+        "szoveg": "Azonnal megáll az autó.",
+        "magyarazat": "Tovább gurulhat, irányítani kell."
+      },
+      {
+        "szoveg": "Semmi nem változik.",
+        "magyarazat": "A kormányzás nehezebb lesz."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – a kormányzás",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-046",
+    "tema": "muszaki",
+    "szoveg": "Mit ellenőrzöl tél előtt?",
+    "valaszok": [
+      {
+        "szoveg": "A hűtőfolyadék fagyállóságát, az akkumulátort, a téli gumit és a fagyálló ablakmosót.",
+        "magyarazat": "Hidegben ezek hibája a leggyakoribb."
+      },
+      {
+        "szoveg": "Csak a rádiót.",
+        "magyarazat": "Nem érinti a biztonságot."
+      },
+      {
+        "szoveg": "A nyári gumi mintázatát, hogy azzal menj.",
+        "magyarazat": "Hidegben a téli gumi tapad jobban."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – a gépkocsik üzemeltetése",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
+  },
+  {
+    "id": "muszaki-047",
+    "tema": "muszaki",
+    "szoveg": "Mire való a fejtámla, és hol legyen a felső széle?",
+    "valaszok": [
+      {
+        "szoveg": "Ráfutásos balesetben a nyakadat védi, nagyjából a fejed tetejével egy magasságban.",
+        "magyarazat": "Túl alacsonyra állítva nem véd megfelelően."
+      },
+      {
+        "szoveg": "Kényelmi eszköz, bárhol lehet.",
+        "magyarazat": "Biztonsági eszköz."
+      },
+      {
+        "szoveg": "A tarkód alatt, a nyaknál.",
+        "magyarazat": "Így a fej hátracsapódhat."
+      }
+    ],
+    "helyes": 0,
+    "pont": 1,
+    "jogszabalyhely": "KAV B kategóriás tanterv, témakör: Szerkezeti és üzemeltetési ismeretek – a villamos berendezések",
+    "ellenorizve": null,
+    "statusz": "ellenőrizendő"
   }
 ]
