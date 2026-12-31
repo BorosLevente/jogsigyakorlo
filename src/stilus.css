@@ -184,3 +184,5 @@ summary { cursor: pointer; }
 .lepes h1 { font-size: 1.375rem; }
 .lepes p { font-size: 1.125rem; }
 .lepesek li { margin-bottom: 0.625rem; }
+
+.helyzet { border-left: 3px solid var(--fo); padding-left: 0.75rem; text-align: left; }

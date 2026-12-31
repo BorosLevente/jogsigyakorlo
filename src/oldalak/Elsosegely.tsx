@@ -1,49 +1,75 @@
 import { useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
-import type { Elsosegely as Tartalom } from '../tartalom/sema';
-import { ELSOSEGELY } from '../tartalom';
+import { ELSOSEGELY_FAJL, type Sorozat, type SegelyTetel as Tetel } from '../logika/elsosegely';
 import { leckeJeloles, tablaValasz } from '../logika/haladas';
 import { kever } from '../logika/kever';
 import { esedekesE } from '../logika/leitner';
-import { haladasTar } from '../logika/tarolo';
+import { szinkronMost, useSzinkronFut } from '../logika/szinkron-futtato';
+import { allapotTar, elsosegelyTar, haladasTar, kapcsolatTar } from '../logika/tarolo';
 
 // A haladás a meglévő táblakártya- és leckerekordokba kerül elsosegely- előtaggal,
 // így a mentett adat és a szinkron formátuma változatlan.
-type Tetel = Tartalom['tetelek'][number];
-type Sorozat = Tetel['sorozat'];
-const SOROZATOK: [Sorozat, string][] = [['A', '„A” tételek'], ['B', '„B” tételek'], ['gyakorló', 'Gyakorló kártyák (nem hivatalos)']];
+const SOROZATOK: [Sorozat, string, string][] = [
+  ['A', '„A” tételek', 'Baleseti helyzetek: mondd el, mit tennél.'],
+  ['B', '„B” tételek', 'Ismertetés vagy bemutatás.'],
+  ['könyv', 'További témák a könyvből', 'Nem vizsgatételek.'],
+];
 
 const Figyelmeztetes = () => (
   <p className="figyelem">Vészhelyzetben hívd a 112-t. Ez az oldal tanuláshoz készült, a tanfolyamot és a gyakorlást nem helyettesíti.</p>
 );
 
-function Forras({ idk, ellenorizve }: { idk: string[]; ellenorizve: string }) {
-  return (
-    <div className="halvany">
-      Forrás:
-      <ul>
-        {ELSOSEGELY.forrasok.filter((f) => idk.includes(f.id)).map((f) => (
-          <li key={f.id}><a href={f.url} target="_blank" rel="noreferrer">{f.cim}</a></li>
-        ))}
-      </ul>
-      Ellenőrizve: {ellenorizve}
-    </div>
-  );
-}
+const Forras = ({ oldal, elteres }: { oldal: string; elteres?: string }) => (
+  <>
+    {elteres && <p className="figyelem">{elteres}</p>}
+    <p className="halvany">Könyv: {oldal}</p>
+  </>
+);
 
 const Pontok = ({ t }: { t: Tetel }) => (
   <>
     <ul className="lepesek">{t.pontok.map((p) => <li key={p}>{p}</li>)}</ul>
-    <Forras idk={t.forrasok} ellenorizve={t.ellenorizve} />
+    <Forras oldal={t.oldal} elteres={t.elteres} />
   </>
 );
+
+/** Ha a tartalom még nincs az eszközön, megmondja, miért, és mit lehet tenni. */
+function NincsTartalom() {
+  const kapcsolat = kapcsolatTar.hasznal();
+  const { hiba, hibasFajlok } = allapotTar.hasznal();
+  const fut = useSzinkronFut();
+  return (
+    <>
+      <h1>Elsősegély</h1>
+      <Figyelmeztetes />
+      <section className="kartya">
+        {!kapcsolat ? (
+          <>
+            <p>Ez a rész egy jogvédett könyv alapján készült, ezért csak a privát repódból töltődik be. Add meg a tokent ezen az eszközön, utána internet nélkül is működik.</p>
+            <div className="gombsor"><Link className="gomb" to="/beallitasok">Beállítások</Link></div>
+          </>
+        ) : fut ? <p role="status">Betöltés…</p> : (
+          <>
+            <p className="figyelem" role="alert">
+              {hiba ? hiba.uzenet
+                : hibasFajlok.includes(ELSOSEGELY_FAJL) ? `A privát repódban lévő ${ELSOSEGELY_FAJL} hibás, ezért nem tudjuk megnyitni.`
+                : `Nincs ${ELSOSEGELY_FAJL} a(z) ${kapcsolat.repo} repóban.`}
+            </p>
+            <div className="gombsor"><button className="gomb" onClick={() => void szinkronMost()}>Újra</button></div>
+          </>
+        )}
+      </section>
+    </>
+  );
+}
 
 export function Elsosegely() {
   const [parameterek] = useSearchParams();
   const h = haladasTar.hasznal();
+  const adat = elsosegelyTar.hasznal()?.tartalom;
   const esedekes = (lapok: Tetel[]) => lapok.filter((t) => esedekesE(h.tablak[t.id], Date.now()));
   const [pakli, setPakli] = useState<Tetel[] | null>(() => {
-    const mai = parameterek.get('mod') === 'mai' ? kever(esedekes(ELSOSEGELY.tetelek)) : [];
+    const mai = parameterek.get('mod') === 'mai' ? kever(esedekes(adat?.tetelek ?? [])) : [];
     return mai.length ? mai : null;
   });
   const [index, setIndex] = useState(0);
@@ -78,7 +104,9 @@ export function Elsosegely() {
         <div className="sor allapot"><span>{index + 1}/{pakli.length}</span><button className="csendes" onClick={() => setPakli(null)}>Kilépés</button></div>
         <div className="kartya tanulo">
           <h1>{t.cim}</h1>
-          {fordult ? <div className="hatlap"><Pontok t={t} /></div> : <p className="halvany">Mondd el, mit tennél, aztán fordítsd meg.</p>}
+          {t.jelzes && <p className="halvany">Vizsgán: {t.jelzes}</p>}
+          {t.helyzet && <p className="helyzet">{t.helyzet}</p>}
+          {fordult ? <div className="hatlap"><Pontok t={t} /></div> : <p className="halvany">Mondd el hangosan, aztán fordítsd meg.</p>}
         </div>
         {fordult ? (
           <div className="gombsor leptetes">
@@ -92,14 +120,16 @@ export function Elsosegely() {
     );
   }
 
+  if (!adat) return <NincsTartalom />;
+
   return (
     <>
       <h1>Elsősegély</h1>
       <Figyelmeztetes />
       <section className="kartya">
-        <h2>Gyakorlatok lépésenként</h2>
+        <h2>Kötelező gyakorlatok</h2>
         <ul className="lista valaszthato">
-          {ELSOSEGELY.gyakorlatok.map((g) => (
+          {adat.gyakorlatok.map((g) => (
             <li key={g.id}>
               <Link to={`/elsosegely/${g.id}`} className="sor">
                 <span>{g.cim}</span>
@@ -109,27 +139,35 @@ export function Elsosegely() {
           ))}
         </ul>
       </section>
-      {SOROZATOK.map(([sorozat, cim]) => {
-        const lapok = ELSOSEGELY.tetelek.filter((t) => t.sorozat === sorozat);
+      {SOROZATOK.map(([sorozat, cim, leiras]) => {
+        const lapok = adat.tetelek.filter((t) => t.sorozat === sorozat);
+        if (!lapok.length) return null;
         const mai = esedekes(lapok);
+        const csoportok = [...new Set(lapok.map((t) => t.csoport))];
         return (
           <section key={sorozat} className="kartya">
             <h2>{cim}</h2>
-            {lapok.length === 0 ? (
-              <p>Még nincs feltöltve. Ide a vizsgádhoz kapott tételsor kerül, ha elküldöd.</p>
-            ) : (
-              <>
-                <p className="halvany">{lapok.length} kártya · {mai.length} mai ismétlés</p>
-                <div className="gombsor">
-                  <button className="gomb" onClick={() => indit(lapok)}>Mind átnézése ({lapok.length})</button>
-                  {mai.length > 0 && <button className="gomb masodlagos" onClick={() => indit(mai)}>Mai ismétlés ({mai.length})</button>}
-                </div>
-                {lapok.map((t) => <details key={t.id} className="hiba"><summary>{t.cim}</summary><Pontok t={t} /></details>)}
-              </>
-            )}
+            <p className="halvany">{leiras} {lapok.length} kártya, {mai.length} mai ismétlés.</p>
+            <div className="gombsor">
+              <button className="gomb" onClick={() => indit(lapok)}>Mind átnézése ({lapok.length})</button>
+              {mai.length > 0 && <button className="gomb masodlagos" onClick={() => indit(mai)}>Mai ismétlés ({mai.length})</button>}
+            </div>
+            {csoportok.map((cs) => (
+              <div key={cs}>
+                {csoportok.length > 1 && <h3>{cs}</h3>}
+                {lapok.filter((t) => t.csoport === cs).map((t) => (
+                  <details key={t.id} className="hiba">
+                    <summary>{t.cim}</summary>
+                    {t.helyzet && <p className="helyzet">{t.helyzet}</p>}
+                    <Pontok t={t} />
+                  </details>
+                ))}
+              </div>
+            ))}
           </section>
         );
       })}
+      <p className="halvany">Forrás: {adat.forras.szerzo}: {adat.forras.cim}. {adat.forras.megjegyzes}</p>
     </>
   );
 }
@@ -138,7 +176,9 @@ export function Gyakorlat() {
   const { id } = useParams();
   const h = haladasTar.hasznal();
   const [lepes, setLepes] = useState<number | null>(null);
-  const g = ELSOSEGELY.gyakorlatok.find((x) => x.id === id);
+  const adat = elsosegelyTar.hasznal()?.tartalom;
+  if (!adat) return <NincsTartalom />;
+  const g = adat.gyakorlatok.find((x) => x.id === id);
   if (!g) return <><h1>Nincs ilyen gyakorlat</h1><p><Link to="/elsosegely">Vissza az elsősegélyhez</Link></p></>;
   const kesz = !!h.leckek[g.id]?.kesz;
 
@@ -174,9 +214,8 @@ export function Gyakorlat() {
       <section className="kartya">
         <h2>Lépések</h2>
         <ol className="lepesek">{g.lepesek.map((l) => <li key={l.cim}><strong>{/[?!.]$/.test(l.cim) ? l.cim : `${l.cim}.`}</strong> {l.teendo}</li>)}</ol>
-        <h2>Tipikus hibák</h2>
-        <ul className="lepesek">{g.hibak.map((x) => <li key={x}>{x}</li>)}</ul>
-        <Forras idk={g.forrasok} ellenorizve={g.ellenorizve} />
+        {g.hibak.length > 0 && <><h2>Tipikus hibák</h2><ul className="lepesek">{g.hibak.map((x) => <li key={x}>{x}</li>)}</ul></>}
+        <Forras oldal={g.oldal} elteres={g.elteres} />
       </section>
       <button className={kesz ? 'gomb kesz' : 'gomb'} aria-pressed={kesz} onClick={() => haladasTar.modosit((x) => leckeJeloles(x, g.id, !kesz, Date.now()))}>
         {kesz ? '✓ Megy (visszavonás)' : 'Már megy'}

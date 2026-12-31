@@ -1,5 +1,5 @@
 import { adatFajl, adatFajlOlvas, kanonikus } from './adatfajl';
-import { GithubHiba, type GithubApi } from './github';
+import { GithubHiba, type GithubApi, type TavoliFajl } from './github';
 import { uresHaladas, type Haladas } from './haladas';
 
 export interface SzinkronBe {
@@ -11,7 +11,7 @@ export interface SzinkronBe {
   /** Hamis, ha közben törölték vagy lecserélték a tokent: ekkor már semmit nem írunk. */
   aktiv: () => boolean;
 }
-export interface SzinkronKi { feltoltve: Haladas; hibasFajlok: string[] }
+export interface SzinkronKi { feltoltve: Haladas; hibasFajlok: string[]; /** A repó többi fájlja, hogy ne kelljen újra lekérdezni. */ egyeb: TavoliFajl[] }
 
 /** Letölti a többi eszköz fájljait, összefésül, majd csak a saját eszköz fájlját írja. */
 export async function szinkronizal({ api, eszkoz, olvas, beolvaszt, aktiv }: SzinkronBe): Promise<SzinkronKi | null> {
@@ -19,7 +19,10 @@ export async function szinkronizal({ api, eszkoz, olvas, beolvaszt, aktiv }: Szi
   const kesz = new Map<string, Haladas>();
   await api.ellenoriz();
   for (let proba = 1; ; proba++) {
-    const fajlok = (await api.fajlok()).filter((f) => /^progress\/[^/]+\.json$/.test(f.path));
+    const mind = await api.fajlok();
+    const haladasE = (f: TavoliFajl) => /^progress\/[^/]+\.json$/.test(f.path);
+    const fajlok = mind.filter(haladasE);
+    const egyeb = mind.filter((f) => !haladasE(f));
     const hibasFajlok: string[] = [];
     for (const f of fajlok) {
       if (kesz.has(f.sha)) continue;
@@ -39,10 +42,10 @@ export async function szinkronizal({ api, eszkoz, olvas, beolvaszt, aktiv }: Szi
     const jelen = olvas();
     const fent = (sajat && kesz.get(sajat.sha)) ?? uresHaladas();
     // Az első alkalommal üres haladást is feltöltünk: így derül ki, hogy a tokennek van-e írási joga.
-    if (sajat && kanonikus(fent) === kanonikus(jelen)) return { feltoltve: jelen, hibasFajlok };
+    if (sajat && kanonikus(fent) === kanonikus(jelen)) return { feltoltve: jelen, hibasFajlok, egyeb };
     try {
       await api.ir(sajatUt, adatFajl(jelen), sajat?.sha, `haladás: ${eszkoz}`);
-      return { feltoltve: jelen, hibasFajlok };
+      return { feltoltve: jelen, hibasFajlok, egyeb };
     } catch (e) {
       // Másik eszköz vagy lap épp most írt: újraolvasás után újra próbáljuk.
       if (!(e instanceof GithubHiba) || e.fajta !== 'utkozes' || proba === 3) throw e;

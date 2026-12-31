@@ -1,4 +1,4 @@
-import { ELSOSEGELY, TABLAK } from '../tartalom';
+import { TABLAK } from '../tartalom';
 
 const L = ({ href, children }: { href: string; children: string }) => <a href={href} target="_blank" rel="noreferrer">{children}</a>;
 
@@ -21,14 +21,8 @@ export function Forrasok() {
       </section>
       <section className="kartya">
         <h2>Elsősegély</h2>
-        <ul className="lista">
-          {ELSOSEGELY.forrasok.map((f) => (
-            <li key={f.id}>
-              <L href={f.url}>{f.cim}</L>
-              <p className="halvany">{f.szerzo}. {f.licencUrl ? <L href={f.licencUrl}>{f.licenc}</L> : f.licenc}</p>
-            </li>
-          ))}
-        </ul>
+        <p>dr. Hornyák István: Elsősegélynyújtás mindenkinek. A gyakorlatok és a kártyák ennek alapján, saját megfogalmazással készültek, oldalszámmal. Jogvédett könyv, ezért ez a rész nincs a nyilvános oldalon, csak a privát repódból töltődik be.</p>
+        <p>Ahol a könyv eltér a mostani ajánlástól, a kártya jelzi. Ennek alapja: <L href="https://real.mtak.hu/246229/">Az Európai Újraélesztési Tanács 2025. évi irányelveinek összefoglalója (Orvosi Hetilap, 2026; 167(33): 1294–1308.)</L>, Betlehem József és munkatársai, <L href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</L>.</p>
       </section>
       <section className="kartya">
         <h2>Mi ez az oldal?</h2>

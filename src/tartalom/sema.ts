@@ -82,37 +82,6 @@ export const leckeFejSema = z.strictObject({
   ellenorizve: datum,
 });
 
-const elsosegelyId = azonosito.startsWith('elsosegely-', 'elsosegely- kezdetű azonosító kell');
-/** Orvosi tartalom csak megnevezett forrással kerülhet be. */
-const forrasHivatkozas = z.array(azonosito).min(1, 'legalább egy forrás kell');
-
-export const elsosegelySema = z.strictObject({
-  forrasok: z.array(z.strictObject({ id: azonosito, cim: szoveg, szerzo: szoveg, url: z.url(), licenc: szoveg, licencUrl: z.url().nullable() })),
-  gyakorlatok: z.array(
-    z.strictObject({
-      id: elsosegelyId,
-      cim: szoveg,
-      mikor: szoveg,
-      lepesek: z.array(z.strictObject({ cim: szoveg, teendo: szoveg })).min(2),
-      hibak: z.array(szoveg),
-      forrasok: forrasHivatkozas,
-      ellenorizve: datum,
-    }),
-  ),
-  tetelek: z.array(
-    z.strictObject({
-      id: elsosegelyId,
-      /** Az A és B a vizsgatételeké, a gyakorló sorozat nem hivatalos. */
-      sorozat: z.enum(['A', 'B', 'gyakorló']),
-      cim: szoveg,
-      pontok: z.array(szoveg).min(1),
-      forrasok: forrasHivatkozas,
-      ellenorizve: datum,
-    }),
-  ),
-});
-
-export type Elsosegely = z.infer<typeof elsosegelySema>;
 export type VizsgaKonfig = z.infer<typeof vizsgaKonfigSema>;
 export type Tema = z.infer<typeof temaSema>;
 export type Irany = z.infer<typeof irany>;

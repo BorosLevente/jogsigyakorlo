@@ -30,7 +30,6 @@ npm run build    # ellenőrzés + kész oldal a dist mappába
 | `content/leckek/*.md` | leckék |
 | `content/tablak.json`, `public/tablak/` | táblák adatai és képei |
 | `content/helyzetek.json` | forgalmi helyzetek; a rajzot a program készíti belőlük |
-| `content/elsosegely.json` | elsősegély: gyakorlatok, tételkártyák és forrásaik |
 | `docs/kozos-haladas.md` | a szinkron útmutatója; az oldalon is ez jelenik meg |
 | `src/tartalom/sema.ts` | a tartalom sémája |
 
@@ -99,22 +98,24 @@ A három szakaszcím kötelező.
 
 ## Elsősegély-tétel
 
-Az `A` és `B` vizsgatételek a `content/elsosegely.json` fájl `tetelek` listájába kerülnek:
+Az elsősegély-rész egy jogvédett könyv alapján készült, ezért **nem ebben a repóban van**, hanem a privát `kresz-adat` repó `elsosegely.json` fájljában. Az oldal a tokennel tölti le, és utána internet nélkül is megvan. Ha a fájl változik, a következő szinkronnál frissül. A build leáll, ha `elsosegely.json` kerül ide.
+
+Új kártya a fájl `tetelek` listájába:
 
 ```json
 {
-  "id": "elsosegely-a-01",
-  "sorozat": "A",
+  "id": "elsosegely-b-28",
+  "sorozat": "B",
+  "csoport": "B tételsor",
   "cim": "A tétel címe",
   "pontok": ["Első teendő.", "Második teendő."],
-  "forrasok": ["orvosi-hetilap-2026"],
-  "ellenorizve": "2027-01-05"
+  "oldal": "66–71. oldal"
 }
 ```
 
-- `sorozat`: `A`, `B` vagy `gyakorló` (nem hivatalos kártya).
-- `forrasok`: kötelező, a fájl elején lévő `forrasok` lista azonosítói. Új forrást előbb ott vegyél fel.
-- A tankönyv vagy az autósiskola szövegét ne másold ide, mert a repó nyilvános. Saját szavaiddal írd le.
+- `sorozat`: `A`, `B` vagy `könyv`. Az azonosító `elsosegely-` kezdetű és egyedi legyen.
+- `oldal`: kötelező, hol van a könyvben. Nem kötelező: `helyzet`, `jelzes`, `elteres` (miben mond mást a mostani irányelv).
+- Ha a fájl hibás, az oldal a legutóbbi jó változatot mutatja, és a Beállításokban jelzi.
 
 ## PDF
 

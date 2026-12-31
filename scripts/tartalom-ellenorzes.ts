@@ -2,7 +2,8 @@
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { z } from 'zod';
-import { elsosegelySema, helyzetSema, kerdesSema, leckeFejSema, tablaSema, temaSema, vizsgaKonfigSema } from '../src/tartalom/sema';
+import { helyzetSema, kerdesSema, leckeFejSema, tablaSema, temaSema, vizsgaKonfigSema } from '../src/tartalom/sema';
+import { ELSOSEGELY_FAJL } from '../src/logika/elsosegely';
 import { KOTELEZO_SZAKASZOK, leckeSzetbont } from '../src/tartalom/lecke-olvaso';
 
 const gyoker = join(import.meta.dirname, '..');
@@ -40,7 +41,6 @@ const temak = lista('temak.json', temaSema);
 const tablak = lista('tablak.json', tablaSema);
 const helyzetek = lista('helyzetek.json', helyzetSema);
 const kerdesek = readdirSync(join(tartalom, 'kerdesek')).filter((f) => f.endsWith('.json')).flatMap((f) => lista(`kerdesek/${f}`, kerdesSema));
-const elsosegely = ellenoriz('elsosegely.json', elsosegelySema, json('elsosegely.json'));
 const temaIdk = new Set(temak.map((t) => t.id));
 const tablaIdk = new Set(tablak.map((t) => t.id));
 const helyzetIdk = new Set(helyzetek.map((h) => h.id));
@@ -71,15 +71,6 @@ for (const h of helyzetek) {
   if (h.jarmuvek.filter((j) => j.sajat).length > 1) hiba(h.id, 'legfeljebb egy saját jármű lehet');
 }
 const maiNap = new Date(Date.now() + 86_400_000).toISOString().slice(0, 10);
-if (elsosegely) {
-  const forrasIdk = new Set(elsosegely.forrasok.map((f) => f.id));
-  const elemek = [...elsosegely.gyakorlatok, ...elsosegely.tetelek];
-  egyedi('elsősegély', elemek.map((x) => x.id));
-  for (const x of elemek) {
-    for (const f of x.forrasok) if (!forrasIdk.has(f)) hiba(x.id, `ismeretlen forrás: ${f}`);
-    if (x.ellenorizve > maiNap) hiba(x.id, 'az ellenőrzés dátuma a jövőben van');
-  }
-}
 for (const t of temak) if (!leckek.some((l) => l.tema === t.id) || !kerdesek.some((k) => k.tema === t.id)) hiba(t.id, 'a témához legalább egy lecke és egy kérdés kell');
 for (const k of kerdesek) {
   if (!temaIdk.has(k.tema)) hiba(k.id, `ismeretlen téma: ${k.tema}`);
@@ -105,6 +96,7 @@ const TOKEN = /\b(github_pat_[A-Za-z0-9_]{20,}|gh[pousr]_[A-Za-z0-9]{30,})/;
     else {
       const adat = readFileSync(ut);
       if (/\.pdf$/i.test(nev) || adat.subarray(0, 1024).includes('%PDF-')) hiba(relative(gyoker, ut), 'PDF nem kerülhet a nyilvános repóba');
+      if (nev === ELSOSEGELY_FAJL) hiba(relative(gyoker, ut), 'az elsősegély-tartalom a privát kresz-adat repóba való');
       if (TOKEN.test(adat.toString('latin1'))) hiba(relative(gyoker, ut), 'GitHub-tokennek látszó szöveg');
     }
   }
@@ -114,4 +106,4 @@ if (hibak.length) {
   console.error(`Hibás tartalom (${hibak.length}):\n- ${hibak.join('\n- ')}`);
   process.exit(1);
 }
-console.log(`Tartalom rendben: ${temak.length} téma, ${leckek.length} lecke, ${kerdesek.length} kérdés (${kerdesek.filter((k) => k.statusz === 'ellenőrzött').length} ellenőrzött), ${tablak.length} tábla, ${helyzetek.length} helyzet, ${elsosegely?.gyakorlatok.length ?? 0} elsősegély-gyakorlat, ${elsosegely?.tetelek.length ?? 0} elsősegély-kártya.`);
+console.log(`Tartalom rendben: ${temak.length} téma, ${leckek.length} lecke, ${kerdesek.length} kérdés (${kerdesek.filter((k) => k.statusz === 'ellenőrzött').length} ellenőrzött), ${tablak.length} tábla, ${helyzetek.length} helyzet.`);

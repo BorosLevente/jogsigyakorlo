@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom';
-import { ELSOSEGELY, KERDESEK, LECKEK, TABLAK, TEMAK, VIZSGA } from '../tartalom';
+import { KERDESEK, LECKEK, TABLAK, TEMAK, VIZSGA } from '../tartalom';
 import { esedekesE } from '../logika/leitner';
 import { hatralevoMs, idoSzoveg, lejart } from '../logika/vizsga';
-import { allapotTar, haladasTar, kapcsolatTar, vizsgaTar } from '../logika/tarolo';
+import { allapotTar, elsosegelyTar, haladasTar, kapcsolatTar, vizsgaTar } from '../logika/tarolo';
 
 const datum = new Intl.DateTimeFormat('hu-HU', { dateStyle: 'medium', timeStyle: 'short' });
 
@@ -11,10 +11,11 @@ export function Kezdolap() {
   const folyo = vizsgaTar.hasznal();
   const kapcsolat = kapcsolatTar.hasznal();
   const { hiba } = allapotTar.hasznal();
+  const segely = elsosegelyTar.hasznal();
   const most = Date.now();
   const kerdesDb = KERDESEK.filter((k) => esedekesE(h.kerdesek[k.id], most)).length;
   const tablaDb = TABLAK.filter((t) => esedekesE(h.tablak[t.id], most)).length;
-  const segelyDb = ELSOSEGELY.tetelek.filter((t) => esedekesE(h.tablak[t.id], most)).length;
+  const segelyDb = segely?.tartalom.tetelek.filter((t) => esedekesE(h.tablak[t.id], most)).length ?? 0;
   const vizsgak = [...h.vizsgak].sort((a, b) => b.vege - a.vege).slice(0, 5);
 
   return (

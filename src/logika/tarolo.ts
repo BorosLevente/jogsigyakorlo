@@ -1,9 +1,10 @@
 import { useSyncExternalStore } from 'react';
 import { uresHaladas, type Haladas } from './haladas';
+import { elsosegelyOlvas, type ElsosegelyTartalom } from './elsosegely';
 import type { HibaFajta, Kapcsolat } from './github';
 import type { FolyoVizsga } from './vizsga';
 
-const KULCS = { haladas: 'kresz.haladas', vizsga: 'kresz.vizsga', tema: 'kresz.megjelenes', eszkoz: 'kresz.eszkoz', kapcsolat: 'kresz.kapcsolat', allapot: 'kresz.szinkron' } as const;
+const KULCS = { haladas: 'kresz.haladas', vizsga: 'kresz.vizsga', tema: 'kresz.megjelenes', eszkoz: 'kresz.eszkoz', kapcsolat: 'kresz.kapcsolat', allapot: 'kresz.szinkron', elsosegely: 'kresz.elsosegely' } as const;
 
 /** localStorage-ban tárolt érték, amelyet a React figyel, és a többi megnyitott lap is követ. */
 function tarolt<T>(kulcs: string, alap: () => T, ervenyes: (x: unknown) => boolean, serultMentes = true) {
@@ -121,6 +122,19 @@ export const allapotTar = tarolt<SzinkronAllapot>(
   KULCS.allapot,
   () => ({ utolso: null, hiba: null, lenyomat: null, hibasFajlok: [] }),
   (x) => objektum(x) && Array.isArray(x.hibasFajlok),
+  false,
+);
+
+/** A privát repóból letöltött elsősegély-tartalom, hogy internet nélkül is meglegyen. A token törlésekor ez is törlődik. */
+export const elsosegelyTar = tarolt<{ sha: string; tartalom: ElsosegelyTartalom } | null>(
+  KULCS.elsosegely,
+  () => null,
+  (x) => {
+    if (x === null) return true;
+    if (!objektum(x) || typeof x.sha !== 'string' || !objektum(x.tartalom)) return false;
+    elsosegelyOlvas({ tipus: 'jogsigyakorlo-elsosegely', verzio: 1, ...x.tartalom });
+    return true;
+  },
   false,
 );
 
