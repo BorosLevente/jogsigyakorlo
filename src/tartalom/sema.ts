@@ -47,6 +47,8 @@ export const keresztSema = z.strictObject({
   tablak: z.array(z.strictObject({ kar: irany, tabla: azonosito })).optional(),
   /** Kanyarodó főútvonal: a vastagon jelölt két kar a kiegészítő táblákon. */
   fout: z.array(irany).length(2).optional(),
+  /** Forgalmat irányító rendőr középen: merre néz, és mit jelez. */
+  rendor: z.strictObject({ nez: irany, jel: z.enum(['oldalt', 'fel', 'mogott', 'elott', 'leeresztve']) }).optional(),
   lampak: z.array(z.strictObject({ kar: irany, allas: lampaAllas })).optional(),
   jarmuvek: z
     .array(
@@ -82,6 +84,8 @@ export const szakaszSema = z.strictObject({
   nyitottKerekparsav: z.boolean().optional(),
   zebra: z.int().optional(),
   vasut: z.strictObject({ y: z.int(), feny: z.enum(['piros', 'feher', 'sotet']).optional(), rud: z.enum(['nyitva', 'mozog', 'zarva']).optional() }).optional(),
+  /** A sávok fölötti jelzők, a jobb szélső saját sávtól kezdve. */
+  savjelzok: z.array(z.enum(['zold', 'sarga', 'piros'])).optional(),
   /** A jobb szélső saját sáv itt megszűnik. */
   megszunik: z.int().optional(),
   akadaly: z.strictObject({ y: z.int(), hossz: z.int().positive() }).optional(),

@@ -1,6 +1,7 @@
 import type { Irany, KeresztHelyzet } from '../../tartalom/sema';
 import { tablaKeres } from '../../tartalom';
 import { Csatornafedel, Fa, Gyalogos, Haz, Lampa, szorolo, TablaKep, useAlap, Ut, Vaszon } from './alap';
+import { Rendor, RendorSzembol } from './Rendor';
 import { HOSSZ, Jarmu, Jel, JELHELY } from './Jarmu';
 
 // 560×560-as rajzlap. Minden kar a "lent" karra van megrajzolva, és onnan fordul a helyére.
@@ -51,6 +52,8 @@ function utvonal(h: KeresztHelyzet, j: J): string {
     const eleje = j.korben ? `M${korpont(be)}` : `M${p(K + s, y0, j.honnan)}L${p(K + s, K + KOR, j.honnan)}Q${p(K + s + 4, K + 112, j.honnan)} ${korpont(be)}`;
     return `${eleje}A${GYURU} ${GYURU} 0 ${ut > 180 ? 1 : 0} 0 ${korpont(ki)}Q${p(K - s - 4, K + 112, j.hova)} ${p(K - s, K + KOR, j.hova)}L${veg}`;
   }
+  // A rendőr körül szűkebb ívben, a bal oldalán vagy mögötte fordul.
+  if (h.rendor && fordulat(j) === 90) return `M${p(K + s, y0, j.honnan)}C${p(K + 24, K + 22, j.honnan)} ${p(K - 18, K - 30, j.honnan)} ${p(K - s, K + FEL, j.hova)}L${veg}`;
   const [ax, ay] = forgat(K + s, K, j.honnan);
   const [bx, by] = forgat(K - s, K, j.hova);
   const all = j.honnan === 'lent' || j.honnan === 'fent';
@@ -198,9 +201,14 @@ function Rajz({ h }: { h: KeresztHelyzet }) {
           )}
         </g>
       )}
-      {!h.korforgalom && <Csatornafedel x={K - 8} y={K + 6} />}
+      {!h.korforgalom && !h.rendor && <Csatornafedel x={K - 8} y={K + 6} />}
       <Kornyek h={h} />
       {elol.filter((j) => j.kint === undefined).map((j) => <Ut key={j.jel} d={utvonal(h, j)} sajat={j.sajat} />)}
+      {h.rendor && (() => {
+        const t = h.jarmuvek.some((j) => fordulat(j) === 90) ? 25 : 14;
+        const [x, y] = [K + t, K - t];
+        return <Rendor x={x} y={y} {...h.rendor} />;
+      })()}
       {h.gyalogos?.map((k, i) => {
         const y = h.zebra?.includes(k) ? K + FEL + R + 22 : K + FEL + R + 34;
         const [x1, y1] = forgat(K - FEL + 6, y, k);
@@ -243,6 +251,7 @@ function Rajz({ h }: { h: KeresztHelyzet }) {
           </g>
         );
       })}
+      {h.rendor && <RendorSzembol x={10} y={10} jel={h.rendor.jel} />}
       {h.lampak?.map(({ kar, allas }) => {
         const [x, y] = forgat(K + FEL + 24, K + FEL + (h.zebra?.includes(kar) ? 92 : 56), kar);
         return <Lampa key={kar} x={x} y={y} allas={allas} />;

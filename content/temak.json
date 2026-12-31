@@ -1,5 +1,6 @@
 [
   {"id": "elsobbseg", "cim": "Elsőbbség", "leiras": "Jobbkéz-szabály, táblák, kanyarodás, villamos, gyalogosok"},
+  {"id": "jelzesek", "cim": "Rendőri jelzések és lámpák", "leiras": "Karjelzések, jelzőőr, jelzőlámpa, sávjelzők"},
   {"id": "sebesseg", "cim": "Sebesség", "leiras": "Sebességhatárok, táblák hatálya, követési távolság"},
   {"id": "megallas", "cim": "Megállás és várakozás", "leiras": "Fogalmak, tilalmak, távolságok, járda, övezetek"},
   {"id": "tablak", "cim": "Jelzőtáblák", "leiras": "Utasító, tilalmi, veszélyt jelző és tájékoztató táblák"},

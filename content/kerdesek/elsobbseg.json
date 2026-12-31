@@ -513,6 +513,9 @@
     "id": "elsobbseg-020",
     "tema": "elsobbseg",
     "szoveg": "A rendőr a kereszteződésben szabad utat jelez neked, a lámpa viszont piros. Mit teszel?",
+    "kep": {
+      "helyzet": "rendor-piros-lampa"
+    },
     "valaszok": [
       {
         "szoveg": "A rendőr jelzését követed.",

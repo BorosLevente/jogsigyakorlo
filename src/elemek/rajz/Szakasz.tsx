@@ -187,6 +187,21 @@ function Rajz({ h }: { h: SzakaszHelyzet }) {
         </g>
       )}
       {h.jarmuvek.filter((x) => x.ut).map((x) => <Ut key={x.jel} d={nyil(h, x)} sajat={x.sajat} />)}
+      {h.savjelzok && (
+        <g>
+          <rect x={felezo - 14} y={128} width={jobb - felezo + 40} height={12} fill="#000" opacity={0.25} />
+          <rect x={jobb + 16} y={112} width={14} height={14} rx={2} fill="#6d757b" stroke="#2f3438" />
+          <rect x={felezo - 14} y={115} width={jobb - felezo + 36} height={8} fill="#aab2b8" stroke="#5b646b" />
+          {h.savjelzok.map((s, i) => (
+            <g key={i} transform={`translate(${jobb - sav * (i + 0.5)} 119)`}>
+              <rect x={-25} y={-25} width={50} height={50} rx={6} fill="#14181c" stroke="#dfe4e8" strokeWidth={2} />
+              {s === 'piros' && <path d="M-14-14 14 14M14-14-14 14" stroke="#ff2d20" strokeWidth={7} strokeLinecap="round" />}
+              {s === 'zold' && <path d="M0-16V14M-11 4 0 15 11 4" stroke="#22d65a" strokeWidth={6} fill="none" strokeLinecap="round" strokeLinejoin="round" />}
+              {s === 'sarga' && <path className="index" d="M13-13-12 12M-13-3V13H3" stroke="#ffc21a" strokeWidth={6} fill="none" strokeLinecap="round" strokeLinejoin="round" />}
+            </g>
+          ))}
+        </g>
+      )}
       {h.gyalogosok?.map((g, i) => <Gyalogos key={i} x={g.x} y={g.y} szog={g.irany === 'jobb' ? 90 : -90} v={i} k={g.gyermek ? 0.95 : 1.25} />)}
       {h.jarmuvek.map((x) => {
         const cx = savX(h, x);
